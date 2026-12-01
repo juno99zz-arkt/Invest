@@ -1,441 +1,927 @@
 {
- "week": "2026-12-01",
- "analyzed_at": "2026-12-01 06:38",
+ "week": "2026-12-02",
+ "analyzed_at": "2026-12-02 06:39",
  "analyses": {
-  "APP": {
-   "one_line_thesis": "매출 +55%·영업이익률 78%·FCF 마진 64%의 초고수익 모바일·전자상거래 광고 플랫폼이지만, 11/20 이후 +17% 급등(348.29→408.90달러)은 새 공시·가이던스 변화 없이 기술주 반등과 블랙프라이데이·사이버먼데이 전자상거래 기대감, 목표가 상향이 겹친 결과입니다. 향후 12개월 EPS 기준 20.0배인 지금은 기준 시나리오 가치(약 374달러)를 오히려 웃돌아 '관찰'을 유지하고, 매수 기준가는 펀더멘털이 거의 변하지 않았으므로 318달러(직전 317달러)로 사실상 그대로 둡니다.",
+  "ADBE": {
+   "one_line_thesis": "현금창출 논리는 회사 공시 기준으로 그대로입니다. TTM FCF 마진 40.8%, FCF 수익률 12.2%, 희석주식 연 6.9% 감소이고, 주가 223.14달러는 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배로 buy_below 225달러보다 0.8% 낮습니다. 그러나 12월 1일 CEO 교체가 정규 CFO·디지털미디어 부문장 선임 8-K 없이 진행됐고(SEC 제출 목록상 9/10 이후 8-K 없음), FY27 가이던스는 7일 뒤(12/9)에 나옵니다. 따라서 보류 사유는 가격이 아니라 비가격 위험입니다. 10% 비중은 유지하고, 추가 매수는 '가이던스 확인 AND 가격 조건'이 모두 충족될 때만 합니다.",
    "quality": {
     "score": 4,
-    "moat": "MAX 중개 경매가 상위 광고형 게임 대부분에 들어가 있어 방대한 경매 데이터를 AXON 모델 학습에 다시 쓰는 '공급·데이터·모델' 순환이 해자의 실체입니다. 3분기(2026-09) 매출총이익률 약 89%·영업이익률 78.2%로 광고 업계 최상위 수익성을 유지하고 있습니다. 다만 Apple·Google 플랫폼 위에 서 있고, 경영진 스스로 모델 혁신 속도가 떨어지면 수수료율이 줄어든다고 인정하는 '매년 갱신해야 하는' 기술 우위입니다.",
-    "growth_durability": "3분기 매출 21.85억달러(+55%, 전 분기 대비 +14%), 4분기 가이던스 매출 23.65~23.95억달러(+43~44%)·조정 EBITDA 마진 84~85%로 성장은 견조합니다. 11월 말 주가를 밀어올린 재료는 전자상거래 확장(외부 보도상 광고 픽셀 연동 매장 1.9만 개 이상, Jefferies 는 4분기 말 전자상거래 광고 점유율 8.1% 추정)과 연말 쇼핑 시즌 광고 지출 기대인데, 회사는 여전히 전자상거래 매출을 분리 공개하지 않아 독립적으로 확인할 수 없습니다. 차세대 AXON 모델은 3분기 '부분 출시' 상태이며 전면 출시 일정은 없습니다.",
-    "summary": "현재 숫자는 최상위권이고 직전 분석 이후 사업 지표에 악화도 개선도 새로 확인된 것이 없습니다. 장기 성장(경영진 목표 연 30%)은 게임 침투율이 70%를 넘은 상태에서 전자상거래가 큰 사업이 되는지에 달려 있으며, 이번 랠리는 그 기대를 선반영한 성격이 강합니다."
+    "moat": "Photoshop·Illustrator·Premiere의 전문가 워크플로 표준, 사실상 산업 규격인 PDF/Acrobat, 기업 마케팅 스택(AEP 등)의 교체비용이 해자의 실체입니다. TTM 총이익률 89.3%는 가격결정력이 아직 남아 있다는 근거입니다. MAX(11/9~12)에서 발표한 Disney 다년 AI 파트너십, Google Workspace·Gemini 연계, 외부 에이전트의 Photoshop·Premiere 직접 편집 허용은 AI 플랫폼이 Adobe의 유통 채널도 된다는 증거입니다. 반면 Wells Fargo CIO 설문(10/12, 'AI 평가 주기에서 예산 점유율을 잃는 쪽'), HSBC가 지적한 ArtCraft 무료 오픈소스 클론, 11/30 Anthropic CEO의 '외부 도구를 사내 도구로 대체' 발언이 해자 가장자리에 대한 의심을 계속 키우고 있습니다.",
+    "growth_durability": "회사 공식 수치는 9월 10일 3분기 발표 그대로입니다. 매출 67.6억달러(+12.9%), 총 ARR 275.0억달러(+11.2%, Semrush 포함), AI-first ARR 6.5억달러 이상, FY26 ending ARR 목표 +10.2%입니다. 4분기 매출 가이던스 68.0~68.5억달러는 전년 61.9억달러 대비 +9.8~10.6%이며, Piper Sandler(12/1)는 Semrush를 뺀 유기 성장률을 8.1%로 계산합니다. FY27 매출 성장은 Piper 7.7%, 컨센서스 9.1%로 추정되고, Citi는 순신규 ARR 15억달러(ARR 약 5.3%)를 예상합니다. 회사가 인정한 월 단위 계약 증가와 Acrobat 주 단위 계약 시험은 ARR 예측 가능성에 대한 경고로 남아 있습니다.",
+    "summary": "구독·표준 지위를 가진 고수익 사업이라는 점은 변함없습니다. 쟁점은 유기 성장이 8% 안팎을 지키느냐 하나입니다. 11/21 이후 이를 확인하거나 반박하는 회사 수치는 없고, 나온 것은 외부 추정과 업종 내러티브뿐이라 질 점수 4를 유지합니다. 판정은 12월 9일 순신규 ARR과 FY27 유기 ARR 목표로 내립니다."
    },
    "financial_health": {
-    "score": 4,
-    "cash_flow": "회사 재무 업데이트 기준 최근 4분기 영업현금흐름 합 약 49.0억달러, 설비투자 1천만달러 미만으로 TTM FCF 48.7억달러, TTM 매출 76.1억달러 대비 FCF 마진 64.1%입니다(dossier 와 일치). 다만 1~9월 영업현금흐름 35.9억달러가 순이익 39.1억달러보다 작고(매출채권 증가·현금 세금), 3분기 EPS 4.30달러 중 약 0.12달러는 투자 평가이익이었습니다. 시가총액이 1,355억달러로 커지면서 FCF 수익률은 4.2%→3.6%로 낮아졌습니다.",
-    "debt": "3분기 말 현금 31.7억달러, 차입금 35.2억달러로 순부채 약 3.4억달러(순부채/EBITDA 0.06배), 회사채 만기는 2029년 12월 이전에 없습니다. Reuters 가 11/17 보도한 Criteo 인수 협상(Criteo 시가총액 약 10억달러)이 성사돼도 규모상 재무 부담은 작습니다.",
-    "dilution": "1~9월 자사주 730만주를 29억달러에 매입했고 10월 승인액 증액으로 잔여 36억달러(현 시가총액의 약 2.7%)입니다. 발행주식은 1년 새 −2.1% 감소했습니다. 반면 주식보상비용은 3분기 8,420만달러로 전년의 2.5배이고, 주가 상승으로 같은 매입액의 소각 효과는 작아졌습니다.",
-    "summary": "무차입에 가까운 대차대조표와 순소각 구조는 그대로입니다. 감점 요인은 주식보상 급증, 영업현금흐름이 순이익을 밑도는 이익의 질, 창업자 의결권 61.6%의 이중 의결권 구조와 네바다 이전입니다. 11월 이후 SEC 에 제출된 8-K 는 11/4 실적 공시가 마지막이어서 새 재무 이벤트는 없습니다."
+    "score": 5,
+    "cash_flow": "TTM 영업현금흐름 108.1억달러에서 설비투자 2.1억달러를 빼면 FCF 105.9억달러이고, TTM 매출 259.7억달러 대비 FCF 마진은 40.8%입니다. 9/22 10-Q 이후 새 분기 공시는 없습니다(SEC 제출 목록 확인). 시가총액 약 868.5억달러(223.14달러 기준) 대비 FCF 수익률은 12.2%이고, 주식보상 20.7억달러를 빼도 9.8%입니다. Piper Sandler도 FCF 배수 기준으로 커버리지 내 최저가 종목 중 하나로 봅니다.",
+    "debt": "총차입 약 66.5억달러에서 현금·단기투자 56.4억달러(3분기 말)를 빼면 순부채는 약 10억달러이고, 순부채/EBITDA 0.12배로 사실상 무차입입니다. 'Firefly Foundry' 상표 가처분(11/15, N.D. Cal. 5:26-cv-02121)은 'Foundry'가 들어간 표장 사용을 소송 기간 중 금지합니다. 법원은 10일 안에 중단 방식·시점을 합의하도록 했지만, 12/2까지 합의서나 공동 의견서 내용은 공개 보도로 확인되지 않았습니다. 공급·판매 중단 보도도 없습니다. 보증금은 설정되지 않았고 손해배상은 정해지지 않아, 명칭 변경 비용 수준의 위험으로 봅니다.",
+    "dilution": "희석주식은 1년간 6.9% 감소했고(2025-08→2026-08), 잔여 매입 승인액 245.5억달러는 현재 시가총액의 약 28%입니다. TTM 자사주 매입 92.9억달러는 FCF의 약 88%입니다. 223.14달러에서는 편입가 242.27달러보다 같은 금액으로 약 8.6% 더 많은 주식을 소각할 수 있습니다. 11/17 Form 4(임시 CFO RSU 귀속) 이후 내부자 공시는 없습니다.",
+    "summary": "재무 건전성에는 흠이 거의 없습니다. 무차입에 가까운 대차대조표, SBC 차감 후 9.8% FCF 수익률, 연 6~7% 주식 수 감소가 하방을 받칩니다. 남은 약점은 거버넌스입니다. 6월 이후 임시 CFO 체제와 디지털미디어 부문장 공석이 CEO 교체일(12/1)을 넘겼고, 신임 CEO의 첫 가이던스를 임시 CFO가 내게 됐습니다."
    },
    "valuation": {
-    "score": 2,
-    "current_view": "주가 408.90달러(12/1 기준)는 향후 12개월 추정 EPS 20.41달러 기준 20.0배, 다음 회계연도(FY27) EPS 20.78달러 기준 19.7배, 올해(FY26) EPS 16.29달러 기준 25.1배, 트레일링 GAAP 26.1배이며 TTM FCF 수익률 3.6%입니다. 직전 분석(11/21, 17.2배) 이후 FY27 EPS 추정치는 20.72→20.78달러(+0.3%)로 거의 그대로인데 주가만 +17% 올라, 상승분은 사실상 전부 멀티플 확대입니다. 다음 해 EPS 성장 기대 +20%는 Meta(약 18~19배)와 비슷해 성장 대비로 더 이상 싸지 않습니다.",
-    "upside_scenario": "차세대 모델 전면 출시와 전자상거래 매출 20% 이상 확대로 FY27 EPS 가 컨센서스 상단(23.11달러)을 넘는 23.5달러가 되고 2025년 같은 24배를 받으면 약 564달러(+38%)입니다. 애널리스트 평균 목표가 459달러(31명, 매수 우위 1.55), Jefferies 500달러·RBC 520달러·StoneX 469달러가 이 방향의 기대를 보여 줍니다. 정당화 조건은 4분기 가이던스 상단 달성, 2027년 1분기 가이던스 +30% 이상, 전자상거래 성과 수치 공개입니다.",
-    "summary": "질 대비 터무니없이 비싸지는 않지만, 같은 펀더멘털에 3주 만에 멀티플이 17배→20배로 올라 가격이 이미 낙관을 반영합니다. 기준 시나리오(FY27 EPS 20.8달러 × 18배 = 374달러) 대비 현재가는 −8.5%로 위에 있고 가중 기대수익은 약 −7%라 신규 편입 기준(10%)에 크게 못 미칩니다."
+    "score": 5,
+    "current_view": "핵심 근거는 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배입니다(주가 223.14달러). FY26 non-GAAP EPS 가이던스 중간값 24.475달러 기준으로는 9.1배, 트레일링 GAAP 기준 12.5배이고, Citi 암시 EPS 약 22.85달러 기준으로도 9.8배입니다. 편입가 대비 −7.9%, 52주 고점 대비 −37.6%이며, 11월 한 달 −9.5%로 2008년 이후 가장 나쁜 11월이었습니다. 2026년 최저 종가는 6월의 193.41달러(선행 약 7.5배)입니다. 애널리스트 평균 목표가는 266.91달러(33명, 평균 의견 2.97 '보유')입니다.",
+    "upside_scenario": "시나리오는 11/21 분석과 같습니다. 새 회사 수치·가이던스가 없어 바꿀 근거가 없기 때문입니다. 기준(FY27 EPS 26.5달러 × 10배 = 265달러)은 +18.8%, 강세(ARR 9~10% 유지·재가속, EPS 28.5달러 × 12.5배 = 356달러)는 +59.5%입니다. 정당화 조건은 12월 9일 FY27 유기 ARR 목표 8% 이상, EPS 가이던스 중간값 26.5달러 이상, non-GAAP 영업이익률 43% 이상이고, 단기 계약 확대가 순신규 ARR을 깎지 않았다는 확인이 더해져야 합니다.",
+    "summary": "절대 밸류에이션(선행 8.1배, FCF 수익률 12.2%)은 최상위권입니다. 25/50/25 가중 기대 가격 261.75달러 대비 기대수익은 +17.3%로 평상시 최소 기준 10%를 넘습니다(11/21의 217.71달러 기준 +20.2%에서 가격 반등만큼 줄었음). 다만 이 PER은 아직 하향 전인 컨센서스 기준이어서, 12월 '하드 리셋'이 나오면 실제 PER은 9~10배가 됩니다."
    },
    "catalysts": [
     {
-     "event": "2026년 4분기 실적 및 2027년 1분기 가이던스",
-     "timing": "2027년 2월 10일 전후(예상)",
+     "event": "FY26 4분기 실적 및 신임 CEO 첫 FY27 가이던스",
+     "timing": "2026-12-09(수) 장 마감 후, 오후 2시 PT 콜 (11/30 Business Wire 공지로 확정, 한국 12/10 07:00)",
      "impact": "불확실",
-     "detail": "4분기 가이던스(매출 23.65~23.95억달러, 조정 EBITDA 19.95~20.25억달러)는 이미 출시된 모델 업데이트만 반영해 달성 가능성이 높습니다. 블랙프라이데이·사이버먼데이 기대가 주가에 들어간 만큼 4분기는 상단 초과가, 1분기 가이던스는 경영진이 예고한 계절적 둔화 폭이 핵심입니다."
+     "detail": "추가 매수·유지·붕괴를 가르는 단 하나의 분기점입니다. 4분기 가이던스는 매출 68.0~68.5억달러, non-GAAP EPS 6.30~6.35달러이고 컨센서스는 EPS 6.32~6.33달러입니다. FY26 ARR +10.2% 달성 여부, 4분기 순신규 ARR(3분기의 약 2배 필요), 단기 계약의 ARR 산정 영향, FY27 유기 ARR 8% 이상·EPS 중간값 26.5달러 이상·영업이익률 43% 이상 여부를 확인합니다."
     },
     {
-     "event": "Criteo 인수 협상 결론",
-     "timing": "Reuters 보도상 연내 발표 가능(2026년 12월)",
+     "event": "정규 CFO·디지털미디어 부문장 선임(Item 5.02 8-K)",
+     "timing": "12/1 CEO 취임일까지 미선임 확인, 이후 시점 미정",
+     "impact": "부정",
+     "detail": "SEC 제출 목록상 12/2 현재 마지막 8-K는 9/10(Item 2.02)이고, 이후 제출물은 Form 4뿐입니다. 대시보드 경고 (b)의 기한(12/1)이 선임 없이 지났으므로, 첫 가이던스가 임시 CFO(Steven Day) 체제에서 보수적으로 나올 가능성이 높아졌습니다. 실적 전후로 선임 8-K가 나오면 FY27 계획의 신뢰도가 올라갑니다."
+    },
+    {
+     "event": "'Firefly Foundry' 상표 가처분 이행",
+     "timing": "11/15 명령, 10일 내(약 11/25) 합의·공동 의견서. 12/2까지 내용 미공개",
+     "impact": "부정",
+     "detail": "'Foundry'가 들어간 표장 사용을 소송 기간 중 금지합니다. 공개 보도로는 이행 합의 내용, 새 명칭, Disney 계약 영향이 확인되지 않았습니다. 다만 제품 공급·판매 중단 보도도 없어 위험 재평가 조건은 충족되지 않았습니다. Adobe는 2025년 10월에도 'AI Foundry'를 'Firefly Foundry'로 한 차례 바꾼 적이 있습니다."
+    },
+    {
+     "event": "소프트웨어 디레이팅·AI 대체 내러티브",
+     "timing": "11/30 Anthropic CEO 발언 후 업종 하락(ADBE −3.6%), 12/1 −1.45%, 상시",
      "impact": "불확실",
-     "detail": "Reuters(11/17)는 소식통을 인용해 AppLovin 이 Criteo 인수 협상 대상 중 하나라고 보도했으며 양사 모두 확인하지 않았습니다. 리테일 미디어·전자상거래 데이터 확보로 소비자 광고 사업을 키울 수 있지만, 통합 위험과 이질적 저마진 사업 편입으로 마진 희석이 생길 수 있습니다."
+     "detail": "11/30 하락에는 회사 고유 뉴스(실적·전망·거래·의견 변경)가 없었고 업종 전체가 함께 내렸습니다. 내러티브가 이어지면 멀티플이 2026년 저점(약 7.5배) 아래로 밀릴 수 있습니다. 반대로 가이던스가 무난하면 비관 포지션이 되돌려질 여지도 큽니다."
     },
     {
-     "event": "차세대 AXON 모델 전면 출시",
-     "timing": "시점 미정(경영진이 약속하지 않음)",
+     "event": "저가 자사주 매입",
+     "timing": "분기별 상시 (잔여 승인 245.5억달러)",
      "impact": "긍정",
-     "detail": "3분기 초과 성장은 부분 출시분에서 나왔고 회사는 이번 세대를 2023년 Axon 2.0 에 비견합니다. 전면 출시는 상방 요인이지만 2분기처럼 개선 속도가 약하면 실적이 밑돌 수 있습니다."
+     "detail": "남은 승인액은 시가총액의 약 28%이고, TTM 매입액 92.9억달러는 FCF의 약 88%입니다. FCF 수익률 12.2%에서 소각하면 성장이 둔화돼도 주당 이익 증가를 받쳐 줍니다."
     },
     {
-     "event": "아동 데이터·핑거프린팅 관련 소송 진행",
-     "timing": "상시(2026년 10월 이후)",
-     "impact": "부정",
-     "detail": "샌디에이고 카운티 소송(10/5 제기, 아동 대상 성인 광고·데이터 수집), 네덜란드 집단소송, 2026년 2~8월 매수자 대상 증권 집단소송이 진행 중입니다. 11/21~12/1 사이 새 규제·조사·소송 공시나 보도는 확인되지 않았고, SEC 조사는 회사가 2026년 8월 '집행 권고 없이 종결'됐다고 밝혔습니다."
-    },
-    {
-     "event": "12월 FOMC 와 고베타 기술주 변동성",
-     "timing": "2026년 12월 중순",
-     "impact": "부정",
-     "detail": "11/20 나스닥 급락일 −8.1%, 11/25 엔비디아발 기술주 매도 때 장중 −6.7% 등 APP 는 시장보다 2~3배 크게 움직이는 고베타 종목입니다. 이번 +17% 반등도 상당 부분 기술주 반등의 되돌림이어서 같은 경로로 되밀릴 수 있습니다."
-    },
-    {
-     "event": "자사주 매입(잔여 승인 36억달러)",
-     "timing": "분기별 상시",
+     "event": "MAX 2026 파트너십·에이전트 제품 수익화",
+     "timing": "2026-11-09~11-12 발표, 상당수 베타",
      "impact": "긍정",
-     "detail": "3분기 주가 하락 때 평균 약 339달러에 14억달러를 매입했습니다. 현재가 400달러대에서는 같은 금액의 소각 효과가 약 15% 줄어듭니다."
+     "detail": "Disney 다년 계약, Google Workspace·Gemini 연계, 외부 에이전트의 직접 편집 기능으로 유통 접점이 늘었지만 매출 기여 수치는 아직 없습니다. 12월 실적에서 AI-first ARR(현재 6.5억달러 이상)과 프리미엄 MAU의 유료 전환으로 확인해야 합니다."
     }
    ],
    "bear_case": {
-    "summary": "가장 강한 약세 논리는 '성장이 신뢰에 기대고 있다'는 점이며, 이번 급등으로 그 신뢰가 다시 가격에 들어갔습니다. 게임 광고는 침투율 70% 이상으로 천장에 가깝고, 남은 성장은 매출이 공개되지 않는 전자상거래에 달려 있는데 독립 측정(Haus)의 승률은 2026년 들어 평균 수준(50%)으로 내려왔습니다. 2025년 공매도 보고서가 제기한 핑거프린팅·아동 데이터 의혹은 샌디에이고 카운티 소송으로 살아 있고, Apple·Google 이 문제 삼으면 경제성 자체가 바뀔 수 있습니다. 11월 말 주가 근거(연말 쇼핑 광고 지출, 픽셀 연동 매장 수)는 대부분 외부 추정이나 자동 생성 기사에서 나온 것이어서 4분기 실적이 이를 확인하지 못하면 멀티플이 빠르게 되돌려질 수 있습니다.",
+    "summary": "가장 강한 약세 논리는 이렇습니다. AI 경쟁 속에서 Adobe가 가격 인상 대신 사용자 확대(프리미엄 모델)와 유연한 계약(월·주 단위, 사용량 과금)으로 방어하면서 ARR 성장이 구조적으로 5~7%대로 내려가고, 12월 1일 취임한 신임 CEO가 12월 9일 이를 '하드 리셋'으로 공식화한다는 것입니다. Citi(Sell)는 FY27 ARR 약 5.3%, Piper는 FY27 매출 7.7%(컨센서스 9.1%)를 예상하고, Wells Fargo(Underweight)는 3분기 유기 순신규 ARR이 40% 넘게 줄었다고 추정합니다. 11/21 이후 이를 반박할 회사 사실은 없었고, CFO 공석이 취임일을 넘기면서 보수적 가이던스의 동기는 오히려 커졌습니다.",
     "key_risks": [
-     "멀티플 되돌림: FY27 EPS 추정치는 3주간 +0.3%인데 주가는 +17%로, 향후 12개월 EPS 기준 17.2배→20.0배 확대분이 전부 기대에 기대고 있습니다.",
-     "플랫폼 의존: Apple ATT·Google 정책 변경이나 SDK·핑거프린팅 제재가 나오면 타기팅 효율이 구조적으로 떨어집니다.",
-     "규제·소송: 샌디에이고 카운티 소송, 네덜란드 집단소송, 증권 집단소송·파생소송이 진행 중이며 2025년 보도된 주 법무장관 예비 조사의 현황은 확인되지 않습니다(회사는 부인).",
-     "모델 출시 의존: 2분기 '모델 개선이 평소보다 약했다'며 컨센서스를 처음 밑돌았고 차세대 모델 전면 출시 일정이 없습니다.",
-     "이익의 질·지배구조: 주식보상 2.5배 증가, 영업현금흐름 < 순이익, 창업자 의결권 61.6%와 네바다 이전, 2026년 내부자 대량 매도."
+     "하드 리셋: Citi는 FY27 ARR 약 5.3%(순신규 15억달러), Piper는 매출 7.7%, Wells Fargo는 약 7%를 예상합니다. 회사가 FY27 유기 ARR을 8% 미만으로 가이던스하면 논리 붕괴선을 넘습니다.",
+     "ARR의 질 저하: 월 단위 계약 급증, Acrobat 주 단위 계약 시험, 사용량·성과 기반 과금으로 이탈이 쉬워지고 ARR 예측 가능성이 낮아집니다. ARR 정의나 공시 방식이 바뀌면 투명성 후퇴로 이어집니다.",
+     "리더십 공백: CEO 교체(12/1)를 넘기도록 정규 CFO와 디지털미디어 부문장 선임 8-K가 없습니다. 첫 가이던스를 보수적으로 잡을 동기가 크고, 전략 연속성도 불확실합니다(Piper가 지적).",
+     "AI 경쟁·내러티브: Canva·Figma·OpenAI·Google(파트너이자 경쟁자), ArtCraft 무료 클론, AI 기업의 사내 도구 대체 발언이 겹칩니다. 'Firefly Foundry' 명칭 사용 금지 가처분도 진행 중입니다.",
+     "멀티플 하향 고착: 성장이 한 자릿수 중반이면 8~9배가 오히려 적정가가 될 수 있고, 2026년 저점 종가 193.41달러(선행 약 7.5배)까지 하방이 열려 있습니다."
     ],
     "thesis_breakers": [
-     "Apple 또는 Google 이 AppLovin SDK·데이터 수집 방식을 이유로 앱스토어 정책 조치를 하거나, FTC·주 법무장관 등이 핑거프린팅·아동 데이터 위반을 인정하는 집행 조치를 내리는 경우.",
-     "4분기 매출이 가이던스 하단(23.65억달러)에 못 미치거나, 2027년 분기 매출 성장률이 2개 분기 연속 전년 대비 25% 아래로 떨어지는 경우.",
-     "조정 EBITDA 마진이 2개 분기 연속 75% 미만으로 내려가는 경우.",
-     "대형 인수로 순부채/EBITDA 가 1.5배를 넘거나 자사주 매입이 FCF 의 50% 미만으로 줄어 주식수 감소가 멈추는 경우.",
-     "전자상거래 광고주 지출이 전 분기 대비 감소하거나, 회사가 소비자 부문 지표 공개를 계속 거부한 채 독립 측정 승률이 평균(50%) 아래로 떨어지는 경우."
+     "FY27 총 ending ARR 성장 목표가 8% 미만(Semrush 효과 소멸 후 순수 유기 기준)이거나, 실제 총 ARR 성장률이 2개 분기 연속 8% 미만인 경우.",
+     "FY27 non-GAAP EPS 가이던스 중간값이 25달러 미만(FY26 24.45~24.50달러 대비 사실상 정체)인 경우.",
+     "non-GAAP 영업이익률이 40% 미만으로 가이던스되거나, TTM FCF 마진이 32% 미만으로 2개 분기 연속 떨어지는 경우.",
+     "AI-first ARR 성장률이 전년 대비 50% 미만으로 꺾이거나, 프리미엄 MAU 증가에도 순신규 ARR이 2개 분기 더 전년 대비 감소하는 경우.",
+     "자사주 매입이 FCF의 50% 미만으로 줄거나, 대형 현금 인수로 희석주식 감소 추세(현재 연 −6.9%)가 멈추는 경우.",
+     "신임 CEO 체제에서 ARR·MAU 등 핵심 지표 공시가 축소되거나, 단기 계약 확대를 이유로 ARR 정의가 바뀌어 투명성이 후퇴하는 경우."
     ]
    },
-   "thesis_status": "해당없음",
-   "thesis_status_reason": "미보유 신규 후보로 기존 보유 논리가 없습니다. 편입하게 된다면 기준점은 '분기 매출 전년 대비 30% 이상 성장 + 조정 EBITDA 마진 80% 이상 + 자사주 매입으로 주식수 감소 지속 + 규제·플랫폼 조치 없음'이며, 이번 재분석에서 이 네 가지 중 바뀐 것은 없습니다.",
+   "thesis_status": "유효",
+   "thesis_status_reason": "편입 논리('유기 ARR 8% 이상 + non-GAAP 영업이익률 40% 중반 + 연 5% 이상 주식 수 감소')를 바꾸는 회사 공시는 11/21 이후에도 없습니다. SEC 제출 목록상 마지막 제출은 11/17 Form 4이고 9/10 이후 8-K가 없습니다. 11/30 Business Wire 공지는 실적 일정만 확정했습니다. 11월 −9.5%와 11/30 −3.6%는 회사 고유 뉴스 없는 업종 디레이팅으로 보도됐고, 12/1 Piper Sandler는 Neutral·목표가 250달러를 유지했습니다. 가격만 바뀌었고 논리는 바뀌지 않았지만, 회사가 인정한 단기 계약 확대라는 질적 경고는 12월 실적에서 확인합니다.",
    "verdict": "관찰",
-   "verdict_reason": "급등 원인을 확인한 결과, 11/4 실적 이후 SEC 에 새 8-K 가 없고 가이던스·추정치도 거의 그대로이며 규제·조사 관련 새 악재나 호재도 없었습니다. +17%는 11/20 나스닥 급락분의 되돌림, 블랙프라이데이(11/27 약 +5.7%)·사이버먼데이(11/30 약 +4%) 전자상거래 광고 기대, Jefferies·RBC·StoneX 등 목표가 상향이 겹친 멀티플 확대입니다. 사업의 질은 그대로지만 현재가 408.90달러는 기준 시나리오 가치(374달러)보다 높아 가중 기대수익이 약 −7%이고, 전자상거래 매출 비공개·소송·플랫폼 위험도 미해소라 '관찰'을 유지하며 매수 기준가는 올리지 않습니다.",
+   "verdict_reason": "재심사 결론은 '가격 조건은 충족, 보류 사유는 비가격'입니다. 223.14달러는 buy_below 225달러보다 0.8% 낮고 가중 기대수익도 +17.3%여서, 가격 조건(225달러 이하 OR 기대수익 10% 이상)은 두 갈래 모두 충족합니다. 그러나 추가 매수 조건은 '전망 확인 AND 가격 조건'이고, 전망 확인(FY27 유기 ARR 8%+ AND EPS 중간값 26.5달러+ AND 영업이익률 43%+)은 7일 뒤인 12/9 전이라 미충족입니다. 비가격 위험도 그대로입니다. ① FY27 가이던스 미확인, ② 경고 (b) 기한(12/1)이 CFO·디지털미디어 부문장 선임 8-K 없이 지나 리셋 위험이 오히려 커졌음, ③ 경고 (a) 가처분 이행 내용이 공개되지 않았음(공급 중단 신호는 없음). 그래서 '추가 매수 중단' 경고를 유지합니다. 약세 하락률(−27.8%)이 기준 상승률(+18.8%)보다 커서 가이던스 1주 전에 비중을 늘리면 분산만 커집니다. 따라서 10%를 유지하며, 약세 시 계좌 손실은 약 2.8%로 한도 6% 이내입니다. 주가 하락만으로 팔 이유도 없습니다.",
    "conviction": 3,
    "sources": [
     {
-     "title": "AppLovin Announces Third Quarter 2026 Financial Results (AppLovin IR, 2026-11-04)",
-     "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Announces-Third-Quarter-2026-Financial-Results/default.aspx"
+     "title": "SEC EDGAR — Adobe Inc. 제출 목록(최근 11/17 Form 4, 마지막 8-K 9/10 Item 2.02·9.01, 이후 Item 5.02 없음)",
+     "url": "https://data.sec.gov/submissions/CIK0000796343.json"
     },
     {
-     "title": "AppLovin 3Q26 Financial Update (분기별 매출·조정 EBITDA·영업현금흐름)",
-     "url": "https://s21.q4cdn.com/165405286/files/content_files/3Q26-Financial-Update.pdf"
+     "title": "ADOBE INC. Form 8-K EX-99.1: Adobe Reports Record Q3 Results (FY2026 3분기, 4분기·연간 목표 포함)",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm"
     },
     {
-     "title": "AppLovin Form 8-K Exhibit 99.1 — 3Q26 실적 보도자료 (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000068/exhibit991-3q26earningspre.htm"
+     "title": "ADOBE INC. Form 8-K (2026-09-02): Anil Chakravarthy CEO 선임(12/1 발효)",
+     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm"
     },
     {
-     "title": "SEC EDGAR AppLovin 8-K 목록 (11/4 이후 신규 8-K 없음 확인)",
-     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001751008&type=8-K&dateb=&owner=include&count=10"
+     "title": "Adobe to Announce Q4 & FY2026 Earnings Results on Dec. 9, 2026 (Business Wire via Morningstar, 2026-11-30)",
+     "url": "https://www.morningstar.com/news/business-wire/20261130782590/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026"
     },
     {
-     "title": "AppLovin among firms in talks to acquire Criteo, sources say (Reuters, 2026-11-17)",
-     "url": "https://www.reuters.com/legal/transactional/applovin-among-firms-talks-acquire-criteo-sources-say-2026-11-17"
+     "title": "Adobe stock rating reiterated Neutral by Piper Sandler ahead of CEO's first earnings (Investing.com, 2026-12-01)",
+     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-rating-reiterated-neutral-by-piper-sandler-ahead-of-ceos-first-earnings-93CH-5058691"
     },
     {
-     "title": "Cyber Monday Optimism and E-commerce AI Expansion Drive AppLovin to $415 (Finexus, 2026-11-30, 자동 생성 기사 성격)",
-     "url": "https://api.finexus.net/api/news/earnings/130615/html"
+     "title": "Adobe (ADBE) Stock Just Had Its Worst November Since 2008 (24/7 Wall St., 2026-12-01)",
+     "url": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/"
     },
     {
-     "title": "AppLovin Hits $400 as Black Friday Ad Surge Powers 5.7% Breakout (Finexus, 2026-11-27)",
-     "url": "https://api.finexus.net/api/news/earnings/130066/html"
+     "title": "Adobe Inc (ADBE) Shares Fall 3.6% (GuruFocus, 2026-11-30)",
+     "url": "https://www.gurufocus.com/news/9230718/adobe-inc-adbe-shares-fall-36-what-gf-score-of-91-tells-investors"
     },
     {
-     "title": "Jefferies raises AppLovin stock price target on new model potential (Investing.com)",
-     "url": "https://www.investing.com/news/analyst-ratings/jefferies-raises-applovin-stock-price-target-on-new-model-potential-93CH-5028965"
+     "title": "Adobe stock falls as the software derating scare puts creative tools under pressure (Kalkine)",
+     "url": "https://kalkine.com/news/technology/adobe-nasdaqadbe-stock-falls-as-the-software-derating-scare-puts-creative-tools-under-pressure"
     },
     {
-     "title": "AppLovin Stock Price Target Raised at StoneX (MarketBeat, 2026-11-19)",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-applovin-nasdaq-app-stock-price-target-raised-at-stonex-2026-11-19/"
+     "title": "The Foundry Visionmongers Ltd. v. Adobe Inc. — 가처분 결정 (CourtListener)",
+     "url": "https://www.courtlistener.com/opinion/11062666/the-foundry-visionmongers-ltd-v-adobe-inc/"
     },
     {
-     "title": "San Diego sues AppLovin over explicit ads on kids' devices (The Next Web)",
-     "url": "https://thenextweb.com/news/applovin-lawsuit-san-diego-county-children-ads-securities-class-action"
+     "title": "Adobe temporarily blocked from using Firefly Foundry branding (Trademark Lawyer Magazine)",
+     "url": "https://trademarklawyermagazine.com/adobe-temporarily-blocked-from-using-firefly-foundry-branding/"
     },
     {
-     "title": "AppLovin Soars 30% on Record Quarter and Strong Outlook (24/7 Wall St., 2026-11-05)",
-     "url": "https://247wallst.com/investing/2026/11/05/applovin-soars-30-on-record-quarter-and-strong-outlook-magnite-surges-17-trade-desk-falls-2/"
+     "title": "Adobe: Foundry-Namensverbot im Markenstreit (Dr. Web, 2026-11-17)",
+     "url": "https://www.drweb.de/adobe-foundry-namensverbot-markenstreit/"
+    },
+    {
+     "title": "Adobe Falls 4% as Wells Fargo Cuts to Underweight With $225 Target (Yahoo Finance, 2026-10-12)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-falls-4-wells-fargo-132946251.html"
+    },
+    {
+     "title": "HSBC downgrades Adobe stock rating on open-source competition (Investing.com)",
+     "url": "https://www.investing.com/news/analyst-ratings/hsbc-downgrades-adobe-stock-rating-on-opensource-competition-93CH-4945791"
+    },
+    {
+     "title": "Adobe Leadership — Steve Day, Interim Chief Financial Officer (2026년 6월 임시 선임)",
+     "url": "https://www.adobe.com/about-adobe/leaders/steve-day.html"
+    }
+   ],
+   "alert_level": "추가 매수 중단",
+   "data_checks": [
+    {
+     "metric": "FCF 마진(TTM)",
+     "dashboard_value": "40.8%",
+     "verified_value": "40.8% (OCF 108.06억 − CapEx 2.14억 = FCF 105.92억 ÷ TTM 매출 259.7억달러). 9/22 10-Q 이후 새 분기 공시 없음(SEC 제출 목록 확인)",
+     "source": "FY25 4분기·FY26 1~3분기 실적 발표 현금흐름표(8-K EX-99.1), FY26 3분기 10-Q, SEC 제출 목록",
+     "status": "일치"
+    },
+    {
+     "metric": "PER 기준",
+     "dashboard_value": "pe_ntm_est 8.1 / pe_current_fy 9.1 / pe_next_fy 8.1",
+     "verified_value": "현재가 223.14달러, 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배를 핵심 근거로 사용. FY26 가이던스 중간값 24.475달러 기준 9.1배, Citi 암시 EPS 약 22.85달러 기준 9.8배",
+     "source": "FY26 3분기 보도자료 재무 목표, dossier 컨센서스",
+     "status": "일치"
+    },
+    {
+     "metric": "FCF 수익률",
+     "dashboard_value": "12.2%",
+     "verified_value": "12.2% (FCF 105.9억 ÷ 시가총액 약 868.5억달러). SBC 20.7억 차감 시 9.8%. Piper Sandler도 TTM FCF 수익률 약 12%로 언급",
+     "source": "FY26 3분기 현금흐름, 223.14달러 기준 시가총액, Piper Sandler 12/1 노트",
+     "status": "일치"
+    },
+    {
+     "metric": "4분기 가이던스·실적일",
+     "dashboard_value": "다음 실적 2026-12-09",
+     "verified_value": "12/9 장 마감 후 발표·2시 PT 콜(11/30 Business Wire 공지). 4분기 매출 68.0~68.5억달러(+9.8~10.6%, Piper 유기 8.1%), non-GAAP EPS 6.30~6.35달러",
+     "source": "Business Wire 11/30, FY26 3분기 보도자료, Piper Sandler 12/1",
+     "status": "일치"
+    },
+    {
+     "metric": "경영진 선임 공시(Item 5.02)",
+     "dashboard_value": "기한 2026-12-01",
+     "verified_value": "12/2 현재 9/10 이후 8-K 없음. 정규 CFO·디지털미디어 부문장 미선임(임시 CFO Steven Day)",
+     "source": "SEC EDGAR 제출 목록, Adobe 리더십 페이지",
+     "status": "일치"
+    },
+    {
+     "metric": "'Firefly Foundry' 가처분 이행 합의 내용",
+     "dashboard_value": "기한 2026-11-25",
+     "verified_value": "11/15 가처분(5:26-cv-02121, 보증금 없음)은 확인됨. 10일 내 합의서·공동 의견서의 내용(새 명칭·시점·Disney 영향)은 공개 보도로 확인되지 않음. 제품 공급·판매 중단 보도 없음",
+     "source": "CourtListener 결정문, Trademark Lawyer Magazine, Dr. Web(11/17)",
+     "status": "확인불가"
+    }
+   ],
+   "verified_metrics": {
+    "fcf_margin_pct": 40.8,
+    "fcf_yield_pct": 12.2,
+    "pe_ntm": 8.1,
+    "pe_basis_note": "현재가 223.14달러, 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배 (FY26 가이던스 중간값 24.475달러 기준 9.1배)"
+   },
+   "evidence": {
+    "data_verified": "검증 완료",
+    "bear_case_status": "미해소",
+    "estimate_dispersion": "FY27 EPS 추정치는 최저 22.67달러, 평균 27.41달러, 최고 29.19달러로 분산 23.8%입니다. 최저치는 Citi 목표가가 암시하는 약 22.85달러와 거의 같습니다. 방향은 하향 우세입니다. 최근 30일 상향 0건 대 하향 3건, 30일 −0.36%이고, Piper의 FY27 매출 7.7%(컨센서스 9.1%)처럼 하단 쪽 전망이 늘고 있어 12월 리셋이 나오면 평균이 하단으로 이동할 가능성이 큽니다.",
+    "reward_risk": "현재가 223.14달러 기준으로 기준 +18.8%(265달러), 강세 +59.5%(356달러), 약세 −27.8%(161달러)입니다. 기준 대 약세 손익비는 0.68, 강세 대 약세는 2.14입니다. 25/50/25 가중 기대 가격 261.75달러 기준 기대수익은 약 +17.3%이고, 기대수익 10%가 되는 가격은 약 238달러입니다. 약세 시 계좌 손실은 비중 10% × 27.8% = 약 2.8%로 한도 6% 이내입니다.",
+    "conviction_basis": "핵심 수치는 공식 자료와 일치해 검증 완료입니다. 다만 가장 강한 반대 근거(유기 ARR 둔화·하드 리셋)는 반박할 회사 수치가 없어 '미해소'이고, CFO 공석이 CEO 취임일을 넘겨 리더십 불확실성이 오히려 확정됐습니다. 그래서 확신도를 4로 올릴 근거가 없습니다. 반면 회사 공시로 확인된 숫자 악화는 없고, 현금흐름·자사주 소각이 하방을 받쳐 2로 내릴 근거도 없으므로 3을 유지합니다."
+   },
+   "decision_table": {
+    "action": "추가 매수 보류",
+    "buy_below": 225,
+    "price_logic": "11/18~11/21 분석과 같습니다. 기준 FY27 EPS 26.5달러(컨센서스 27.41달러에서 신임 CEO의 보수적 가이던스 위험 약 3% 차감) × 적정 PER 10배 = 265달러에 15% 안전마진을 적용하면 225달러(향후 12개월 EPS 기준 8.2배)입니다. 새 회사 수치·가이던스가 없어 바꾸지 않았습니다. 현재가 223.14달러는 buy_below보다 0.8% 낮고 가중 기대수익은 +17.3%(10%가 되는 가격 약 238달러)라 가격 조건은 충족합니다. 그러나 추가 매수는 '전망 확인 AND 가격 조건'이어서 가격만으로는 사지 않습니다(보류 사유 = 비가격). 12/9 가이던스가 나오면 시나리오 EPS를 가이던스 기준으로 다시 계산하고 buy_below도 갱신합니다.",
+    "scenarios": [
+     {
+      "name": "약세",
+      "eps": 21.5,
+      "pe": 7.5,
+      "price": 161,
+      "horizon": "12개월",
+      "assumption": "신임 CEO가 임시 CFO 체제에서 FY27을 리셋하는 경우입니다. Citi 전망처럼 ARR 성장이 5%대로 내려가고, 단기 계약 확대와 AI 추론 원가로 non-GAAP 영업이익률이 40% 안팎으로 떨어져 EPS가 컨센서스보다 약 22% 낮아지며, 소프트웨어 디레이팅 속에서 멀티플이 2026년 저점 7.5배에 머뭅니다."
+     },
+     {
+      "name": "기준",
+      "eps": 26.5,
+      "pe": 10,
+      "price": 265,
+      "horizon": "12개월",
+      "assumption": "FY27 유기 ARR 7~8%대, non-GAAP 영업이익률 43~44%로 컨센서스보다 약간 낮은 가이던스가 나오는 경우입니다. 자사주 소각으로 EPS는 약 8% 늘고, 리셋 불확실성이 걷히면서 멀티플이 8.1배에서 10배로 소폭 회복됩니다."
+     },
+     {
+      "name": "강세",
+      "eps": 28.5,
+      "pe": 12.5,
+      "price": 356,
+      "horizon": "12개월",
+      "assumption": "프리미엄 MAU 유료 전환, Disney·Google 연계, 에이전트 제품 수익화로 ARR 성장이 9~10%로 유지·재가속하는 경우입니다. AI-first ARR이 10억달러를 넘기고 정규 CFO 선임으로 경영 공백이 해소되면서 'AI 피해주' 할인이 일부 풀립니다."
+     }
+    ],
+    "next_checks": [
+     {
+      "metric": "FY27 총 ending ARR 목표(유기 기준)·non-GAAP EPS·영업이익률 가이던스",
+      "threshold": "ARR 8% 이상 AND EPS 중간값 26.5달러 이상 AND 영업이익률 43% 이상이면 전망 확인 충족. ARR 8% 미만 OR EPS 25달러 미만 OR 영업이익률 40% 미만이면 논리 붕괴",
+      "date": "2026-12-09"
+     },
+     {
+      "metric": "FY26 ending ARR +10.2% 달성, 4분기 순신규 ARR·RPO 성장률, 월 단위 계약 비중과 ARR 정의 변경 여부",
+      "threshold": "목표 달성 + RPO +8% 이상 + ARR 정의 유지면 긍정. 순신규 ARR 전년 대비 감소 또는 정의 변경이면 경고 상향 검토",
+      "date": "2026-12-09"
+     },
+     {
+      "metric": "정규 CFO·디지털미디어 부문장 선임 8-K(Item 5.02) 또는 실적 콜에서의 선임 일정 언급",
+      "threshold": "선임 발표 시 가이던스 신뢰도 상향. 공백이 지속돼도 단독으로 행동을 바꾸지 않되, 가이던스 해석 시 보수성 요인으로 반영",
+      "date": "2026-12-09"
+     },
+     {
+      "metric": "'Firefly Foundry' 가처분 이행 내용(새 명칭·시점, Disney 계약 영향)과 Adobe의 항소 여부 — 실적 콜·10-K 소송 항목",
+      "threshold": "명칭 변경만이면 영향 없음. 제품 공급·판매 중단이나 고객 계약 차질이 공시되면 위험 재평가",
+      "date": "2026-12-09"
+     }
+    ],
+    "change_triggers": [
+     {
+      "condition": "12/9 실적에서 FY27 유기 ARR 목표 8% 미만 OR non-GAAP EPS 가이던스 중간값 25달러 미만 OR 영업이익률 가이던스 40% 미만 OR ARR·MAU 공시 축소·ARR 정의 변경 (하나라도 해당되면 alert를 '논리 붕괴'로 상향, 제외 검토)",
+      "new_action": "축소 검토"
+     },
+     {
+      "condition": "FY27 유기 ARR 목표는 8% 이상이지만 EPS 중간값 25~26.5달러 OR 영업이익률 40~43% OR 4분기 순신규 ARR 전년 대비 감소 OR 가처분이 제품 공급·판매 중단으로 확대 (붕괴는 아니나 기준 시나리오 미달이므로 alert '비중 재검토' 검토, 10% 유지·확대 금지)",
+      "new_action": "추가 매수 보류"
+     },
+     {
+      "condition": "전망 확인 AND 가격 조건: FY27 유기 ARR 8% 이상 AND EPS 중간값 26.5달러 이상 AND 영업이익률 43% 이상이 모두 확인되고, 동시에 (가이던스 반영 후 재산정한 buy_below 이하 OR 가중 기대수익 10% 이상)일 때 alert를 '정상'으로 낮추고 10%에서 15~20%로 분할 확대 (12/2 현재 가격 조건만 충족, 전망 확인 미충족)",
+      "new_action": "추가 매수"
+     },
+     {
+      "condition": "가이던스 확인 전 주가가 262달러 이상(가중 기대 가격 261.75달러 초과, 기대수익 0 이하)으로 반등",
+      "new_action": "축소 검토"
+     }
+    ]
+   }
+  },
+  "HPE": {
+   "one_line_thesis": "Juniper 통합과 AI 서버 호황으로 FY26 매출이 +36%, 비GAAP EPS가 3.97달러가 됐고, FY27 가이던스(EPS 5.05~5.35달러, FCF 55억달러 이상)는 공시로 확인됐습니다. 다만 주가가 실적 후 급락분을 1주일 만에 되돌려 46.67달러(FY27 가이던스 중간값 기준 9.0배)가 됐습니다. 그 사이 '메모리 판가에 기댄 정점 마진'이라는 약세 논리는 바뀐 것이 없어 안전마진이 사라졌으므로 계속 관찰합니다.",
+   "quality": {
+    "score": 3,
+    "moat": "해자는 두 축입니다. 하나는 Juniper 인수(2025년 7월)로 생긴 네트워킹 프랜차이즈(FY26 매출 113억달러 +73.6%, 영업이익률 22.3%)이고, 다른 하나는 기업·소버린·네오클라우드 고객 기반의 서버·스토리지(Cloud & AI, FY26 343억달러)입니다. 네트워킹은 Aruba·Mist AI·Juniper 라우팅의 교체비용 덕에 방어력이 있습니다. 반면 서버는 Dell·Supermicro·ODM과 경쟁하는 범용 하드웨어라 가격결정력이 부품 사이클에 좌우됩니다. 4분기 Cloud & AI 영업이익률 18.4%(전년 9.3%)는 해자보다는 메모리 판가 전가의 결과로 보는 편이 맞습니다.",
+    "growth_durability": "FY26 4분기 매출은 145억달러(+50.3%)이고 서버 매출은 88억달러(+94.7%)였습니다. AI 수주는 57억달러로 AI 매출 25억달러의 2배가 넘고, AI 백로그는 한 분기 만에 68억달러에서 105억달러로 늘었습니다. 그러나 CFO는 서버 성장의 최대 동력이 판가 인상이었다고 밝혔고, FY27 하반기 총마진 '완화'도 예고했습니다. 물량 성장과 가격 효과가 섞여 있다는 뜻입니다. 네트워킹은 4분기 +12.3%로 Juniper 효과가 1년치 반영된 뒤 정상 성장률로 돌아왔고, 수주 전환이 FY27 성장의 구조적 부분입니다.",
+    "summary": "네트워킹이라는 고마진 축이 생겼지만 매출의 약 3/4은 여전히 사이클형 서버·스토리지입니다. 현재 마진이 메모리 슈퍼사이클의 판가 효과로 부풀려졌다는 점은 회사도 인정했습니다. 지난 1주일 사이 이 판단을 바꿀 새 사실(Sunway 소버린 AI 수주, NonStop 신제품)은 규모가 작아 질 점수는 3으로 둡니다."
+   },
+   "financial_health": {
+    "score": 3,
+    "cash_flow": "FY26 영업현금흐름은 66억달러, 설비투자(PP&E·소프트웨어)는 27억달러로 FCF는 45억달러(FY25 9.9억달러), FCF 마진은 9.6%입니다. 현 시가총액 614억달러 기준 FCF 수익률은 7.3%이고, SBC 약 8억달러를 빼면 약 6.0%입니다. FY27 FCF 가이던스 '최소 55억달러' 기준으로는 9.0%입니다. 다만 4분기 영업현금흐름 23억달러는 전년보다 1억달러 줄어, 매출 +50%에도 운전자본이 현금을 묶고 있습니다.",
+    "debt": "2026년 10월 말 현금은 57.5억달러, 총차입은 약 186억달러(단기 36억, 장기 150억달러)로 전년 224억달러에서 줄었습니다. 순차입은 약 129억달러이고, 이 중 상당액은 HPE Financial Services 리스 자산을 뒷받침하는 금융부채입니다. 대시보드 순부채/EBITDA는 1.53배로 Juniper 인수 이후 레버리지가 빠르게 내려왔지만, 순현금 기업은 아닙니다.",
+    "dilution": "50억달러 추가 승인으로 매입 한도는 약 73억달러(시가총액의 약 12%)가 됐고, FY27에는 FCF의 75% 이상을 환원하겠다고 했습니다. 배당도 19% 올려 분기 0.17달러입니다. 그러나 FY26 매입은 12.4억달러에 그쳤고, 주식수는 2025년 7월→2026년 7월 0.71% 늘었습니다. 여기에 2027년 9월 의무전환우선주(약 15억달러) 전환으로 보통주가 약 5% 안팎 늘 수 있습니다(희석 EPS에는 대부분 반영됨).",
+    "summary": "FCF 창출력(FY26 45억달러, FY27 55억달러 이상)과 환원 약속(FCF 75% 이상)은 긍정적입니다. 하지만 순차입 약 129억달러, 운전자본 부담, 아직 순증 중인 주식수 때문에 '견고하다'고 하기는 이르므로 3점을 유지합니다."
+   },
+   "valuation": {
+    "score": 3,
+    "current_view": "주가 46.67달러는 FY27(2026년 11월~2027년 10월, 사실상 향후 12개월) 비GAAP EPS 가이던스 중간값 5.20달러(컨센서스 5.20달러) 기준 9.0배이고, 대시보드 pe_ntm_est 8.9배(EPS 5.27달러)와 일치합니다. GAAP 기준으로는 FY27 가이던스 중간값 3.83달러 대비 12.2배, FY26 GAAP EPS 3.07달러 대비 트레일링 15.2배입니다. 비GAAP와 GAAP의 차이(주당 약 1.37달러)는 Juniper 무형자산 상각·통합비용입니다. 대시보드 forward PE 7.8배는 FY28 컨센서스(5.97달러) 기준이라 쓰지 않습니다. FCF 수익률은 FY26 기준 7.3%, FY27 가이던스 기준 9.0%입니다.",
+    "upside_scenario": "메모리 공급 제약이 이어져 판가가 버티고, 네트워킹 수주와 AI 백로그 105억달러가 FY27 하반기 매출로 전환되면 EPS는 가이던스 상단을 넘는 5.6달러도 가능합니다. 네트워킹 이익 비중 40% 달성으로 12배를 받으면 67달러(+44%)로, 애널리스트 평균 목표가 65.8달러와 비슷합니다. 다만 이를 정당화하려면 Cloud & AI 영업이익률이 가이던스 14% 부근에서 버텨야 합니다.",
+    "summary": "1주일 전(40.18달러, 7.7배)에는 '싸지만 정점 이익'이었고, 지금(9.0배)은 '정점 이익에 적정한 배수'에 가깝습니다. 기준 시나리오 적정가 49.4달러까지 상승 여지가 약 6%뿐이어서 가격 매력 점수를 4에서 3으로 낮춥니다."
+   },
+   "catalysts": [
+    {
+     "event": "UBS Global Technology and AI Conference 발표(Shannon Cross 최고전략책임자)",
+     "timing": "2026년 12월 2일",
+     "impact": "불확실",
+     "detail": "실적 발표 1주일 뒤 처음 나오는 경영진 코멘트입니다. FY27 하반기 마진 '완화' 폭과 메모리 비용 전가 능력을 더 구체적으로 설명하면 급락 후 반등을 굳히는 재료가 되고, 마진 우려를 되풀이하면 반등분이 되돌려질 수 있습니다."
+    },
+    {
+     "event": "메모리 업체 실적(Micron 등)과 DRAM·NAND 계약가격 추이",
+     "timing": "2026년 12월 중순~2027년 1월",
+     "impact": "불확실",
+     "detail": "CEO는 메모리·NAND 공급 제약이 2028년까지 갈 수 있다고 봤습니다. 계약가격이 계속 오르면 서버 판가 효과는 유지되지만 부품원가와 출하 제약이 커지고, 꺾이면 판가로 부풀려진 서버 매출과 마진이 함께 줄어듭니다. HPE 이익의 가장 큰 외부 변수입니다."
+    },
+    {
+     "event": "FY27 1분기 실적 발표",
+     "timing": "2027년 3월 2일(예정)",
+     "impact": "불확실",
+     "detail": "가이던스는 매출 140~146억달러(+51~57%), 비GAAP EPS 1.30~1.40달러입니다. 총마진이 4분기 38.2%에서 얼마나 내려가는지, Cloud & AI 영업이익률이 14%를 지키는지가 정점 이익 논쟁의 첫 실측치입니다."
+    },
+    {
+     "event": "AI 백로그 출하와 소버린 AI 수주(Sunway Group 등)",
+     "timing": "FY27 하반기(2027년 5~10월)에 매출 집중",
+     "impact": "긍정",
+     "detail": "AI 백로그 105억달러, 4분기 AI 수주 57억달러에 이어 11월 말 말레이시아 Sunway Group이 HPE Private Cloud AI를 채택했습니다. 다만 소버린·네오클라우드 AI 시스템은 마진이 낮아, 매출을 키우더라도 총마진을 희석할 수 있습니다."
+    },
+    {
+     "event": "Juniper 비용 시너지(연 8억달러 목표)와 자사주 매입(한도 약 73억달러, FCF 75% 이상 환원)",
+     "timing": "FY27 분기별",
+     "impact": "긍정",
+     "detail": "9배 안팎의 배수에서 FCF 55억달러 중 40억달러 이상을 환원하면 연 4~5%의 주식 소각 여력이 생깁니다. 실제 분기 매입 규모가 FY26 연간(12.4억달러)을 크게 넘는지가 확인 포인트입니다."
+    },
+    {
+     "event": "의무전환우선주 보통주 전환",
+     "timing": "2027년 9월 1일",
+     "impact": "부정",
+     "detail": "약 15억달러 규모 우선주가 보통주로 바뀌면서 보통주가 약 5% 안팎 늘 수 있습니다. 희석 EPS에는 대부분 반영돼 있어 영향은 제한적이지만, 주식수 감소 효과를 상쇄합니다."
+    }
+   ],
+   "bear_case": {
+    "summary": "가장 강한 약세 논리는 'FY26~27 이익이 메모리 슈퍼사이클의 판가 전가로 부풀려진 정점 이익'이라는 것이고, 지난 1주일 동안 이 논리를 약하게 할 새 사실은 나오지 않았습니다. 회사가 Cloud & AI 영업이익률을 4분기 18.4%에서 FY27 약 14%로, 비GAAP 영업이익률을 16.9%에서 14~15%로 낮춰 잡았고, CFO는 하반기 총마진 완화를 예고했습니다. 메모리 가격이 정상화되면 EPS가 3달러대 후반으로 돌아갈 수 있습니다. 반등은 AI 하드웨어 업종 전반의 기술적 반등과 저가 매수 성격이 강했습니다.",
+    "key_risks": [
+     "메모리·NAND 가격이 하락으로 돌아서면 서버 판가와 마진이 동시에 줄어듭니다(CFO도 서버 성장의 최대 동력이 판가였다고 확인).",
+     "FY27 매출이 하반기에 몰려 있어 부품 부족이나 고객 데이터센터 준비 지연으로 출하가 밀릴 위험이 있습니다.",
+     "저마진 AI 시스템(소버린·네오클라우드) 비중이 커지며 총마진이 희석되고, 소수 대형 고객에 매출이 집중됩니다.",
+     "네트워킹 성장률이 Juniper 효과 소멸 후 4분기 +12.3%로 정상화됐습니다. 수주가 매출로 바뀌지 않으면 멀티플 재평가 논리가 약해집니다.",
+     "하드웨어 업종 전체의 멀티플 압축 위험이 있고, 단기 급반등(+16%) 뒤 되돌림 가능성도 큽니다."
+    ],
+    "thesis_breakers": [
+     "Cloud & AI 영업이익률이 분기 기준 12% 미만으로 떨어짐(FY27 가이던스 약 14% 하회)",
+     "FY27 비GAAP EPS 가이던스를 하단 5.05달러 아래로 낮춤",
+     "FY27 상반기 네트워킹 매출 성장률이 한 자릿수에 머물러 수주의 매출 전환이 확인되지 않음",
+     "FY27 FCF 가이던스(55억달러 이상)를 낮추거나, 운전자본 악화로 분기 영업현금흐름이 2분기 연속 전년보다 감소함",
+     "AI 백로그(105억달러)가 순감소하거나 대형 계약의 취소·연기가 공시됨"
+    ]
+   },
+   "thesis_status": "해당없음",
+   "thesis_status_reason": "신규 편입 후보라 기존 보유 논리가 없습니다. 재분석 사유는 주가 급등(40.18→46.67달러, +16%)뿐이고, 그 사이 펀더멘털 변화는 Sunway 소버린 AI 수주, NonStop 신제품 정도로 작습니다.",
+   "verdict": "관찰",
+   "verdict_reason": "FY26 4분기 실적(매출 +50%, 비GAAP EPS 1.43달러)과 FY27 가이던스(EPS 5.05~5.35달러, FCF 55억달러 이상)는 8-K로 확인했습니다. 그러나 주가 상승은 새 펀더멘털이 아니라 실적 후 급락(-16%)을 되돌린 기술적 반등입니다. 그 결과 배수가 7.7배에서 9.0배로 올라 기준 시나리오 적정가(49.4달러)까지 여지가 +6%로 줄었습니다. 반면 약세 시나리오 하락폭은 -42%로 커져 손익비가 0.15 수준이고, '정점 마진' 약세 논리는 여전히 미해소입니다. 그래서 편입 근거가 1주일 전보다 약해졌으며, 매수 기준가 37달러를 유지합니다.",
+   "conviction": 3,
+   "sources": [
+    {
+     "title": "HPE Form 8-K Ex.99.1: HPE reports fiscal 2026 fourth quarter results (2026-11-23)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000097/ex-991x11232026x8k.htm"
+    },
+    {
+     "title": "HPE reports fiscal 2026 third quarter results (Business Wire, 2026-09-02)",
+     "url": "https://secure.businesswire.com/news/home/20260902045355/en/HPE-Reports-Fiscal-2026-Third-Quarter-Results"
+    },
+    {
+     "title": "HPE Rebounds 5% on Major Sovereign AI Win and Massive $5B Buyback Plan (Finexus, 2026-11-27)",
+     "url": "https://api.finexus.net/api/news/earnings/130122/html"
+    },
+    {
+     "title": "HPE Surges 5% as New AI Systems and 'Dip Buying' Reverse Post-Earnings Slump (Finexus, 2026-11-30)",
+     "url": "https://api.finexus.net/api/news/earnings/130553/html"
+    },
+    {
+     "title": "HPE Stock Fell 16% Despite an Earnings Beat. Here's What Spooked Investors (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-stock-fell-16-despite-144823443.html"
+    },
+    {
+     "title": "Hewlett Packard Enterprise (NYSE:HPE) Stock: AI Hardware Bounces Back on the S&P 500 (Kalkine)",
+     "url": "https://kalkine.com/news/technology/hewlett-packard-enterprise-nysehpe-stock-ai-hardware-bounces-back-on-the-sp-500"
+    },
+    {
+     "title": "Key insights from HPE's Q4 earnings report (SiliconANGLE, 2026-11-24)",
+     "url": "https://siliconangle.com/2026/11/24/key-insights-from-hpes-q4-earnings-report/"
+    }
+   ],
+   "alert_level": "해당없음",
+   "data_checks": [
+    {
+     "metric": "PER 기준(향후 12개월)",
+     "dashboard_value": "pe_ntm_est 8.9배(EPS 5.27달러) / pe_next_fy 7.8배(EPS 5.97달러)",
+     "verified_value": "9.0배(FY27 비GAAP EPS 가이던스 중간값 5.20달러 기준, FY27 = 2026-11~2027-10). GAAP 가이던스 중간값 3.83달러 기준 12.2배. 7.8배는 FY28 컨센서스 기준이라 사용하지 않음",
+     "source": "FY26 4분기 실적 8-K(2026-11-23)",
+     "status": "일치"
+    },
+    {
+     "metric": "FCF 마진(TTM)",
+     "dashboard_value": "9.9% (2026년 7월까지 TTM)",
+     "verified_value": "9.6% (FY26 영업현금흐름 65.7억 − 설비투자 27.0억 = FCF 45.0억달러 ÷ 매출 467.4억달러)",
+     "source": "FY26 4분기 실적 8-K 현금흐름표",
+     "status": "일치"
+    },
+    {
+     "metric": "FCF 수익률",
+     "dashboard_value": "6.77% (7월까지 TTM FCF 41.6억달러 기준)",
+     "verified_value": "7.3% (FY26 FCF 45.0억달러 ÷ 시가총액 614억달러), FY27 가이던스 55억달러 이상 기준 9.0%",
+     "source": "FY26 4분기 실적 8-K",
+     "status": "불일치(수정)"
+    },
+    {
+     "metric": "최근 분기 실적·다음 실적 발표일",
+     "dashboard_value": "직전 분기 매출 +50.3%, EPS 1.43달러, 다음 실적 2027-03-02",
+     "verified_value": "FY26 4분기(10월 종료)는 12월 초가 아니라 2026-11-23에 이미 발표됨. 매출 145억달러(+50.3%), 비GAAP EPS 1.43달러, GAAP 1.26달러. 다음은 FY27 1분기(2027년 3월 초)",
+     "source": "FY26 4분기 실적 8-K",
+     "status": "일치"
+    }
+   ],
+   "verified_metrics": {
+    "fcf_margin_pct": 9.6,
+    "fcf_yield_pct": 7.3,
+    "pe_ntm": 9.0,
+    "pe_basis_note": "FY27(2026-11~2027-10, 사실상 향후 12개월) 비GAAP EPS 가이던스 중간값 5.20달러 기준. FY28 컨센서스 5.97달러(7.8배)는 사용하지 않음"
+   },
+   "evidence": {
+    "data_verified": "검증 완료",
+    "bear_case_status": "미해소",
+    "estimate_dispersion": "대시보드의 '다음 회계연도' EPS 범위는 FY28 기준으로 저 5.30, 평균 5.97, 고 6.72달러, 분산 23.8%입니다. 1주일 전 18.4%보다 넓어져, 메모리 사이클 이후 이익에 대한 시각차가 커졌다는 뜻입니다. 추정치는 30일 +12.9%, 90일 +34.5%(상향 3건, 하향 0건)로 가이던스 상향을 뒤쫓아 올랐습니다. 사이클이 꺾이면 같은 속도로 되돌려질 수 있습니다.",
+    "reward_risk": "기준 49.4달러 +6% / 강세 67.2달러 +44% / 약세 27.3달러 -42% → 기준 손익비 약 0.15, 강세 포함해도 약 1.0",
+    "conviction_basis": "핵심 수치(FY27 EPS·FCF·PER 기준)는 8-K로 검증 완료했습니다. 그러나 가장 강한 반대 논리(메모리 판가에 기댄 정점 마진)는 미해소이고, 주가 반등으로 기준 손익비가 0.15까지 나빠졌습니다. 그래서 확신도 4의 조건(반대 근거 부분 해소 이상)을 충족하지 못해 3을 유지합니다."
+   },
+   "decision_table": {
+    "action": "매수 보류",
+    "buy_below": 37.0,
+    "price_logic": "기준 FY27 비GAAP EPS 5.20달러(가이던스 중간값) × 적정 PER 9.5배 = 49.4달러에, 사이클형 하드웨어 이익을 감안한 안전마진 25%를 적용하면 37.0달러입니다. 이 가격에서는 기준 +34%, 약세 -26%로 손익비가 1을 넘습니다. 현재가 46.67달러는 기준가보다 26% 높습니다.",
+    "scenarios": [
+     {
+      "name": "약세",
+      "eps": 3.9,
+      "pe": 7,
+      "price": 27.3,
+      "horizon": "12개월",
+      "assumption": "메모리 가격이 2027년 중 꺾여 서버 판가와 마진이 함께 하락하고 하반기 AI 출하가 지연되는 경우입니다. FY27 EPS가 가이던스 중간값보다 25% 낮은 3.90달러에 그치고, 하드웨어 업종 멀티플이 7배로 압축된다고 가정합니다."
+     },
+     {
+      "name": "기준",
+      "eps": 5.2,
+      "pe": 9.5,
+      "price": 49.4,
+      "horizon": "12개월",
+      "assumption": "FY27 가이던스 중간값(매출 +31%, EPS 5.20달러)을 달성하고 Cloud & AI 마진이 약 14%로 계획대로 정상화되는 경우입니다. 정점 이익 할인이 남아 멀티플은 9.5배에 머문다고 가정합니다."
+     },
+     {
+      "name": "강세",
+      "eps": 5.6,
+      "pe": 12,
+      "price": 67.2,
+      "horizon": "12개월",
+      "assumption": "메모리 공급 제약으로 판가가 버티고 네트워킹 수주와 AI 백로그가 하반기 매출로 빠르게 전환되는 경우입니다. FY27 EPS가 5.60달러에 이르고, 네트워킹 이익 비중 40% 달성으로 12배로 재평가된다고 가정합니다."
+     }
+    ],
+    "next_checks": [
+     {
+      "metric": "UBS 컨퍼런스 경영진 코멘트(FY27 하반기 마진 완화 폭, 메모리 원가 전가)",
+      "threshold": "FY27 비GAAP 영업이익률 14~15% 가이던스 재확인, 추가 하향 언급 없음",
+      "date": "2026-12-02"
+     },
+     {
+      "metric": "DRAM·NAND 계약가격 추이(서버 판가 선행지표)",
+      "threshold": "분기 계약가격이 전분기 대비 하락으로 돌아서는지",
+      "date": "2027-01-31"
+     },
+     {
+      "metric": "FY27 1분기 비GAAP EPS·총마진·Cloud & AI 영업이익률",
+      "threshold": "EPS 1.30달러 이상, Cloud & AI 영업이익률 14% 이상, 비GAAP 총마진 35% 이상, 연간 가이던스 유지",
+      "date": "2027-03-02"
+     },
+     {
+      "metric": "네트워킹 매출 성장률(수주의 매출 전환)",
+      "threshold": "FY27 1~2분기 네트워킹 매출 전년 대비 +10% 이상",
+      "date": "2027-06-02"
+     }
+    ],
+    "change_triggers": [
+     {
+      "condition": "주가 37달러 이하이면서 FY27 가이던스 유지",
+      "new_action": "신규 매수"
+     },
+     {
+      "condition": "FY27 1분기 Cloud & AI 영업이익률 14% 이상 + 네트워킹 매출 두 자릿수 성장 확인(약세 논리 부분 해소)",
+      "new_action": "신규 매수"
+     },
+     {
+      "condition": "FY27 EPS 가이던스 하단(5.05달러) 하향 또는 Cloud & AI 마진 12% 미만",
+      "new_action": "관망"
+     },
+     {
+      "condition": "AI 백로그 감소 또는 대형 계약 연기·취소 공시",
+      "new_action": "관망"
+     }
+    ]
+   }
+  },
+  "MPWR": {
+   "one_line_thesis": "3분기 매출 +63%, 4분기 가이던스 중간값 13.5억달러, NVIDIA 3분기(FY27) 데이터센터 매출 +110%·4분기 매출 가이던스 1,300억달러로 AI 서버 전력반도체 수요는 오히려 더 단단해졌다. 다만 직전 분석(11/4) 뒤 2027년 컨센서스는 +0.7%(46.34→46.65달러)만 오른 반면 주가는 +7.3%(1,328→1,426달러) 올라 NTM PER이 30.4배에서 31.5배로 높아졌고, FCF 수익률 0.9%·SBC 급증·미해소 내부통제 취약점·Nvidia 관련 증권소송이 그대로라 '좋은 회사지만 비싼' 관찰 판단을 유지한다.",
+   "quality": {
+    "score": 4,
+    "moat": "6,000개 이상의 제품군과 모놀리식 공정·패키지 통합 설계, 모듈형 전력 솔루션으로 서버 CPU·GPU 전력 공급 점유율을 넓혀 왔고, 2026년 3분기 GAAP 총마진 55.4%·GAAP 영업이익률 29.7%로 설계 경쟁력이 숫자로 확인됩니다. 반면 ADI(Empower, 15억달러)·onsemi(Ferric, 현금 6억달러+최대 1.75억달러)·Navitas(Claros)가 프로세서 근접 전압변환(IVR) 기술을 잇달아 확보해 차세대 가속기 전력 구조에서 대안을 가진 대형 경쟁사가 늘었습니다. 2025년 2월 제기된 증권 집단소송(Nvidia 공급 전력모듈 결함 은폐 주장)이 2026년 5월 기각 신청 대부분 기각으로 본안 진행 중이라는 점도 최대 고객과의 관계 리스크를 상기시킵니다.",
+    "growth_durability": "3분기 매출 12.02억달러(+63.1% YoY, +22.6% QoQ)로 첫 10억달러 돌파, 엔터프라이즈 데이터 5.07억달러(+164.6%, 매출의 42.1%)이며 경영진은 이 부문 연간 성장 하한을 150%로 올렸습니다. 4분기 가이던스는 13.15~13.85억달러입니다. 11월 17일 NVIDIA가 3분기(FY27) 매출 1,158억달러(+103%), 데이터센터 1,076억달러(+110%), 4분기 1,300억달러±3% 가이던스를 내 수요 측 선행지표는 직전 분석보다 오히려 강해졌습니다. 다만 성장의 절반 가까이가 한 고객군의 AI 설비투자 사이클에 묶여 있다는 구조는 바뀌지 않았습니다.",
+    "summary": "기술력·점유율·성장 가속은 입증됐고 NVIDIA 실적으로 2027년 상반기까지 수요 가시성은 개선됐습니다. 그러나 IVR 경쟁의 대형사 재편과 최대 고객 관련 소송이 남아 '구조적 성장'과 '사이클 정점 이익'을 아직 구분할 수 없다는 판단은 그대로이며 점수 4를 유지합니다."
+   },
+   "financial_health": {
+    "score": 3,
+    "cash_flow": "11월 3일 제출된 3분기 10-Q로 FCF를 확정했습니다. 9개월 영업현금흐름 7.681억달러 + 2025년 4분기 1.049억달러 = TTM 8.730억달러, 설비투자 9개월 2.226억달러 + 2025년 4분기 0.410억달러 = TTM 2.636억달러로 FCF 6.094억달러, TTM 매출 37.38억달러 대비 FCF 마진 16.3%입니다(3분기 설비투자 0.693억달러로 직전 추정 0.8억달러보다 소폭 적음). 시가총액 695억달러 대비 FCF 수익률 0.88%로, 2024년 중반 30%대였던 FCF 마진이 매출채권(2025년 말 2.56억→4.62억달러)·재고(5.65억→7.65억달러)·증설로 절반 수준에 머물러 있습니다.",
+    "debt": "차입금 없이 현금·단기투자 10.91억달러, 순부채/EBITDA −0.92배로 이자 부담은 없습니다. 3분기 매출채권 일수는 약 35일(4.62억달러 ÷ 일평균 매출 1,307만달러)로 위험 수준(45일)과 거리가 있습니다. 다만 매출채권의 42%가 디스트리뷰터 A 한 곳, 3분기 매출의 32%·16%·11%가 세 디스트리뷰터에 집중돼 있습니다.",
+    "dilution": "9개월 주식보상비용 2.003억달러(전년 1.736억달러)이며 4분기 가이던스(1.21~1.25억달러)까지 감안하면 연환산 4.8억달러 수준으로 커졌습니다. 9개월 자사주 매입 4.575억달러로 주식수는 1년간 +1.85%(2025-09→2026-09) 증가에 그쳤고 10월 5억달러 추가 승인(잔액 10억달러)이 있지만 SBC 상쇄 성격이 강합니다. 최근 6개월 내부자 매매는 매도 44건·매수 0건으로, Michael Hsing CEO가 3만주(약 4,030만달러)를 매도했습니다.",
+    "summary": "무차입·순현금이라 재무 위험은 낮지만 이익의 현금 전환(FCF 마진 16.3%)이 낮고, 3분기 10-Q에서 이연법인세 관련 내부통제 중대한 취약점이 '9월 30일 현재 미해소'로 재확인됐습니다(2026년 말 해소 목표). 2025년 2월 제기된 증권 집단소송은 본안 진행 중이고 파생소송은 이에 연동해 정지 상태입니다. 직전 분석 대비 수치는 확정됐을 뿐 달라진 것이 없어 점수 3을 유지합니다."
+   },
+   "valuation": {
+    "score": 2,
+    "current_view": "현재가 1,425.77달러(12/2)는 향후 12개월 추정 non-GAAP EPS 45.27달러 기준 31.5배, 다음 회계연도(2027년) 컨센서스 46.65달러 기준 30.6배, 올해(2026년) 추정 29.24달러 기준 48.8배, GAAP TTM 기준 78.2배입니다. 직전 분석(11/4, 1,328.30달러) 이후 2027년 컨센서스는 +0.7%만 올랐는데 주가는 11월 초 1,255달러(11/5)까지 밀렸다가 NVIDIA 실적과 12월 1일 반도체 반등(+5~9%)으로 +7.3% 올라 NTM PER이 30.4배→31.5배로 높아졌습니다. 52주 고점(1,714.09달러, 2026-05-26) 대비 −15.4%이지만 FCF 수익률은 0.88%입니다.",
+    "upside_scenario": "2027년 EPS가 컨센서스 상단 50.9달러를 넘는 52달러(4분기 가이던스 연환산 약 37.6달러에서 분기 +8~10% 성장 지속)에 52주 고점 부근 34배를 다시 받으면 1,768달러(+24.0%)입니다. 애널리스트 평균 목표가 1,831달러(14명, 중앙값 1,750달러)가 이 시나리오에 가깝지만, 엔터프라이즈 데이터 150%+ 성장 유지와 가이던스 연속 상회가 동시에 필요해 확률은 25%로 봅니다.",
+    "summary": "수요 지표는 좋아졌지만 그만큼 주가가 먼저 올라 기준 시나리오 가치(1,344달러)가 현재가보다 5.7% 낮고, 확률가중 가치 약 1,276달러는 현재가 대비 −10.5%로 직전 분석(−5.1%)보다 나빠졌습니다. 가격이 낙관을 반영하고 있어 가격 매력은 낮습니다."
+   },
+   "catalysts": [
+    {
+     "event": "2026년 4분기 실적·2027년 1분기 가이던스",
+     "timing": "2027-02-04(예정)",
+     "impact": "불확실",
+     "detail": "4분기 가이던스 중간값 13.5억달러 기준 non-GAAP EPS 약 9.4달러입니다. 1분기 가이던스가 4분기 대비 +5% 이상이고 엔터프라이즈 데이터 150% 하한이 유지되면 2027년 컨센서스 46.65달러가 확인되지만, QoQ 성장이 한 자릿수 초반으로 꺾이면 31배 멀티플이 먼저 압축됩니다."
+    },
+    {
+     "event": "NVIDIA 4분기(FY27) 실적과 Vera Rubin 램프, 하이퍼스케일러 2027년 설비투자 가이던스",
+     "timing": "2027년 2월 하순 / 1~2월 하이퍼스케일러 실적",
+     "impact": "긍정",
+     "detail": "NVIDIA는 3분기 데이터센터 1,076억달러(+110%)와 4분기 1,300억달러(추가 1주 포함) 가이던스를 냈습니다. 엔터프라이즈 데이터가 MPS 매출의 42%라 이 수요가 이어지면 이익 하단이 지지되지만, Jensen Huang 퇴진 뒤 임시 CEO 체제라는 고객사 리더십 변화와 설비투자 과잉 우려가 재부각될 위험도 함께 있습니다."
+    },
+    {
+     "event": "2026년 10-K의 내부통제 중대한 취약점 해소 여부",
+     "timing": "2027년 2월 말",
+     "impact": "불확실",
+     "detail": "3분기 10-Q에서 '9월 30일 현재 미해소, 2026년 말 해소 목표'로 재확인됐습니다. 해소되면 회계 불확실성 하나가 사라지고, 미해소나 추가 재작성이면 10월 말 교체된 CFO·CAO 체제에 대한 신뢰가 흔들립니다."
+    },
+    {
+     "event": "Nvidia 전력모듈 관련 증권 집단소송(Waterford Twp. v. MPS) 진행",
+     "timing": "2027년 중 증거개시·화해 여부",
+     "impact": "부정",
+     "detail": "2026년 5월 법원이 기각 신청을 대부분 기각해 본안이 진행 중이고, 파생소송(Miller v. Hsing, Moore v. Hsing)은 정지 상태입니다. 손해배상 규모는 미정이라 재무 타격보다 최대 고객과의 품질 이슈가 재조명되는 평판 리스크가 큽니다."
+    },
+    {
+     "event": "onsemi의 Ferric 인수 완료와 IVR 경쟁 구도",
+     "timing": "2026년 말~2027년 초",
+     "impact": "부정",
+     "detail": "ADI·onsemi·Navitas가 프로세서 근접 전력 기술을 확보해 2028년 이후 차세대 가속기 전력 설계에서 MPS 점유율을 위협할 수 있습니다. 2월 실적 콜에서 MPS가 IVR·수직 전력 공급 로드맵을 구체화하는지가 관건입니다."
+    },
+    {
+     "event": "자사주 매입(승인 잔액 10억달러)과 비AI 부문 성장(자동차 48V·산업)",
+     "timing": "분기별 상시 / 2027년 연중",
+     "impact": "긍정",
+     "detail": "3분기 4.53억달러 매입이 이어지면 급락 구간 하방을 일부 지지하고, 자동차(+19.2%)·산업(+29.0%) 성장은 AI 의존도를 낮춥니다. 다만 내부자 매도 44건(매수 0건)은 경영진이 현 가격을 적극적으로 싸다고 보지 않는다는 신호로도 읽힙니다."
+    }
+   ],
+   "bear_case": {
+    "summary": "가장 강한 약세 논리는 가격과 이익의 질입니다. 이익 성장 대부분이 AI 서버라는 한 설비투자 사이클에서 나오는데 시장은 NTM 31.5배(GAAP TTM 78배)를 지불하고 있고, SBC는 연환산 4.8억달러로 늘었으며 FCF 마진은 2년 사이 30%대에서 16.3%로 떨어졌습니다. 여기에 IVR 경쟁의 대형사 재편, 미해소 내부통제 취약점, 최대 고객 Nvidia 공급 결함을 둘러싼 증권소송 본안 진행, 경영진의 지속적 매도가 겹칩니다. MPWR는 11월 초 1,255달러까지 밀렸다 한 달 만에 +14% 반등했을 정도로 변동성이 크고, 지난 10년 중 다섯 해에 30% 이상 하락한 이력이 있습니다. NVIDIA 실적이 수요 우려를 일부 덜었지만 가격 논리는 오히려 나빠져 미해소입니다.",
+    "key_risks": [
+     "AI 설비투자 사이클 둔화: 엔터프라이즈 데이터가 매출의 42.1%(+164.6% YoY)여서 하이퍼스케일러 투자 속도가 한 분기만 꺾여도 가이던스와 31배 멀티플이 동시에 훼손됩니다.",
+     "이익의 질: 3분기 GAAP EPS 5.51달러 대비 non-GAAP 8.19달러로 SBC·세율 조정이 크고, 9개월 SBC 2.0억달러(+15%)에 4분기 1.2억달러 이상이 예정돼 GAAP 기준 PER은 78배입니다.",
+     "현금 전환·집중도: FCF 마진 16.3%, FCF 수익률 0.88%이며 매출채권의 42%가 디스트리뷰터 A 한 곳에 몰려 있습니다. 연 100억달러 생산능력을 향한 증설로 설비투자가 늘면 FCF 개선이 더 늦어질 수 있습니다.",
+     "IVR 경쟁: ADI(Empower)·onsemi(Ferric)·Navitas(Claros)가 프로세서 근접 전력 기술을 확보해 차세대 가속기 전력 구조 변화 시 현 제품군 점유율이 흔들릴 수 있습니다.",
+     "회계·법률·거버넌스: 미해소 내부통제 취약점(이연법인세), 10월 CFO·CAO 교체, Nvidia 전력모듈 결함 관련 증권 집단소송 본안 진행, 6개월 내부자 매도 44건·매수 0건, 아시아 매출 비중에 따른 관세·수출통제 위험."
+    ],
+    "thesis_breakers": [
+     "엔터프라이즈 데이터 매출이 QoQ로 감소하거나 YoY 성장률이 경영진 하한 150% 아래로 내려가는 경우.",
+     "분기 가이던스 중간값이 직전 분기 매출 대비 +5% 미만이거나 non-GAAP 총마진이 55% 아래로 내려가는 경우.",
+     "FCF 마진(OCF−설비투자, TTM)이 2개 분기 연속 15% 미만이거나 매출채권 일수(DSO)가 45일을 넘는 경우.",
+     "주요 AI 가속기 고객이 차세대 플랫폼 전력 공급에 경쟁사 IVR 솔루션을 채택했다는 확인된 보도·공시가 나오는 경우.",
+     "내부통제 중대한 취약점이 2026년 10-K에서도 해소되지 않거나 추가 재작성이 발표되는 경우.",
+     "증권소송에서 Nvidia 공급 결함·주문 취소가 사실로 드러나는 증거가 공개되거나 대규모 화해금이 확정되는 경우."
+    ]
+   },
+   "thesis_status": "해당없음",
+   "thesis_status_reason": "신규 편입 후보로 기존 보유 논리가 없습니다. 편입한다면 기준점은 '엔터프라이즈 데이터 연 150%+ 성장, non-GAAP 총마진 55%대, FCF 마진 15% 이상, 내부통제 취약점 해소, IVR 경쟁·소송 속 주요 고객 유지' 다섯 가지이며 분기마다 점검해야 합니다.",
+   "verdict": "관찰",
+   "verdict_reason": "재분석 사유는 시간 경과(28일)이며 그 사이 새 정보는 ① 3분기 10-Q로 FCF 마진 16.3%·설비투자·내부통제 미해소 확정, ② NVIDIA 3분기 데이터센터 +110%·4분기 1,300억달러 가이던스로 수요 가시성 개선, ③ 2027년 컨센서스 +0.7%(46.34→46.65달러, 상단 48.45→50.9달러)입니다. 이를 반영해 기준 EPS를 47.5→48달러, 강세를 51→52달러로 소폭 올렸고 약세 34달러는 유지했습니다. 그러나 주가가 +7.3% 올라 기준 시나리오 가치 1,344달러가 현재가보다 5.7% 낮고 확률가중 12개월 가치 약 1,276달러는 −10.5%입니다. 좋은 회사이지만 가격이 낙관을 반영해 신규 매수는 확률가중 기대수익 +20%가 나오는 1,060달러 이하에서만 합리적이며, 매수 기준가 상향(1,050→1,060달러)은 기준 EPS 상향분만 반영했습니다.",
+   "conviction": 3,
+   "sources": [
+    {
+     "title": "Monolithic Power Systems Form 10-Q (2026년 3분기, 2026-11-03 제출) — 현금흐름표·내부통제·고객 집중도·소송",
+     "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026069440/mpwr-20260930.htm"
+    },
+    {
+     "title": "SEC XBRL companyconcept — MPWR PaymentsToAcquirePropertyPlantAndEquipment (2025~2026 설비투자)",
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001280452/us-gaap/PaymentsToAcquirePropertyPlantAndEquipment.json"
+    },
+    {
+     "title": "SEC XBRL companyconcept — MPWR 매출(2025 연간·2026 분기)",
+     "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001280452/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json"
+    },
+    {
+     "title": "Monolithic Power Systems Q3'26 Earnings Commentary (SEC 8-K Exhibit 99.1, 2026-10-29)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1280452/000162828026068202/mpwr-20260930xexx991.htm"
+    },
+    {
+     "title": "MPS 2025년 4분기·연간 실적 발표 (SEC 8-K Exhibit 99.1, 2026-02-05)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1280452/000143774926003191/ex_886151.htm"
+    },
+    {
+     "title": "MPWR Q3 Earnings Beat on AI Infrastructure and Communications Demand (Zacks)",
+     "url": "https://zacks.com/stock/news/3021485/mpwr-q3-earnings-beat-on-ai-infrastructure-and-communications-demand"
+    },
+    {
+     "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027 (StreetInsider, 2026-11-17)",
+     "url": "https://www.streetinsider.com/dr/news.php?gfv=1&id=27363954"
+    },
+    {
+     "title": "MPWR jumps as chip stocks rally (Quiver Quant, 2026-12-01 — 애널리스트 목표가·내부자 매도)",
+     "url": "https://www.quiverquant.com/news/MPWR+jumps+as+chip+stocks+rally+and+investors+lean+on+strong+MPS+growth+outlook"
+    },
+    {
+     "title": "Chip Designer Monolithic Must Litigate Investor's Nvidia Suit (Bloomberg Law)",
+     "url": "https://news.bloomberglaw.com/securities-law/chip-designer-monolithic-must-litigate-investors-nvidia-suit"
+    },
+    {
+     "title": "onsemi to Acquire Ferric (SEC 8-K Exhibit 99.1, 2026-11-02)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1097864/000119312526443681/d185557dex991.htm"
+    },
+    {
+     "title": "Monolithic Power Systems (MPWR) Trefis 데이터 (11/5 주가 1,255달러)",
+     "url": "https://www.trefis.com/data/companies/MPWR?from=section_ticker"
     }
    ],
    "alert_level": "해당없음",
    "data_checks": [
     {
      "metric": "FCF 마진(TTM)",
-     "dashboard_value": "64.1% (FCF 48.7억달러 ÷ 매출 76.1억달러)",
-     "verified_value": "약 64.1% (회사 재무 업데이트 최근 4분기 영업현금흐름 합 약 49.0억달러 − 설비투자 1천만달러 미만, ÷ TTM 매출 76.1억달러)",
-     "source": "3Q26 Financial Update·3분기 실적 보도자료",
-     "status": "일치"
-    },
-    {
-     "metric": "PER 기준",
-     "dashboard_value": "pe_ntm_est 20.0 / pe_current_fy 25.1 / pe_next_fy 19.7",
-     "verified_value": "향후 12개월 추정 EPS 20.41달러 기준 20.0배를 판단 근거로 사용(FY26 EPS 16.29달러 = 1~3분기 실적 11.62달러 + 4분기 컨센서스 약 4.67달러와 정합)",
-     "source": "dossier 컨센서스·3분기 보도자료(분기 희석 EPS 3.56/3.76/4.30달러)",
-     "status": "일치"
-    },
-    {
-     "metric": "급등 기간(11/21~12/1) 신규 공시",
-     "dashboard_value": "주가 348.29→408.90달러(+17.4%)",
-     "verified_value": "11/4 실적 8-K 이후 신규 8-K 없음, 가이던스 변경·규제 집행 공시 없음. FY27 EPS 추정치 20.72→20.78달러(+0.3%)",
-     "source": "SEC EDGAR 8-K 목록·dossier 추정치 수정 내역",
-     "status": "일치"
-    },
-    {
-     "metric": "4분기 가이던스",
-     "dashboard_value": "없음",
-     "verified_value": "매출 23.65~23.95억달러(+43~44%), 조정 EBITDA 19.95~20.25억달러(마진 84~85%) — 변경 없음",
-     "source": "3분기 실적 보도자료",
+     "dashboard_value": "16.3% (TTM FCF 0.61십억달러 ÷ 매출 3.74십억달러)",
+     "verified_value": "16.3% — TTM OCF 8.730억달러(9개월 7.681 + 2025년 4분기 1.049) − 설비투자 2.636억달러(9개월 2.226 + 2025년 4분기 0.410) = FCF 6.094억달러 ÷ TTM 매출 37.38억달러",
+     "source": "2026년 3분기 10-Q 현금흐름표, SEC XBRL 설비투자·매출, 2025년 4분기 실적(OCF 1.049억달러)",
      "status": "일치"
     },
     {
      "metric": "FCF 수익률",
-     "dashboard_value": "3.6%",
-     "verified_value": "3.6% (TTM FCF 48.7억달러 ÷ 시가총액 1,354.8억달러)",
-     "source": "3Q26 Financial Update·dossier 시가총액",
+     "dashboard_value": "0.88%",
+     "verified_value": "FCF 6.094억달러 ÷ 시가총액 695.3억달러 = 0.88%",
+     "source": "위 FCF 확정값, dossier 시가총액",
+     "status": "일치"
+    },
+    {
+     "metric": "PER 기준(향후 12개월 추정 vs 다음 회계연도)",
+     "dashboard_value": "NTM 31.5배(EPS 45.27달러), 다음 회계연도 30.6배(46.65달러), 올해 48.8배(29.24달러), GAAP TTM 78.2배",
+     "verified_value": "2026년 EPS 29.24달러는 1~3분기 non-GAAP 19.79달러 + 4분기 가이던스 기반 약 9.4달러와 일치. 본 분석은 NTM 31.5배를 기준으로 쓰고 시나리오는 2027년 EPS 기준",
+     "source": "Q3'26 Earnings Commentary 4분기 가이던스, dossier valuation",
+     "status": "일치"
+    },
+    {
+     "metric": "3분기 매출·설비투자·운전자본",
+     "dashboard_value": "매출 1.20십억달러(+63.1% YoY), 희석 EPS 5.51달러",
+     "verified_value": "매출 12.024억달러, 3분기 설비투자 0.693억달러(9개월 2.226 − 상반기 1.533), 매출채권 4.616억달러(DSO 약 35일), 재고 7.649억달러, 희석주식 4,918만주",
+     "source": "2026년 3분기 10-Q, SEC XBRL",
+     "status": "일치"
+    },
+    {
+     "metric": "2027년 EPS 컨센서스 변화",
+     "dashboard_value": "46.65달러(7일 +0.66%, 30일 +33.4%), 범위 42.22~50.90달러, 분산 18.6%",
+     "verified_value": "직전 분석(11/4) 46.34달러·범위 42.22~48.45달러 → 평균 +0.7%, 상단 +5.1%로 분산이 13.4%→18.6%로 넓어짐. 30일 +33% 표시는 10월 말 실적 직후 상향이 창에 남아 있는 것",
+     "source": "dossier 비교, 직전 분석 캐시",
      "status": "일치"
     }
    ],
    "verified_metrics": {
-    "fcf_margin_pct": 64.1,
-    "fcf_yield_pct": 3.6,
-    "pe_ntm": 20.0,
-    "pe_basis_note": "향후 12개월 추정 EPS $20.41 기준 (FY27 EPS $20.78 기준 19.7배, FY26 EPS $16.29 기준 25.1배)"
+    "fcf_margin_pct": 16.3,
+    "fcf_yield_pct": 0.88,
+    "pe_ntm": 31.5,
+    "pe_basis_note": "향후 12개월 추정 non-GAAP EPS 45.27달러 기준 31.5배(다음 회계연도 2027년 EPS 46.65달러 기준 30.6배, GAAP TTM 기준 78.2배)"
    },
    "evidence": {
     "data_verified": "검증 완료",
-    "bear_case_status": "부분 해소",
-    "estimate_dispersion": "FY27 EPS 추정 저 17.53달러·평균 20.78달러·고 23.11달러, 분산 26.9%로 중간 이상입니다. 30일 추정치는 +4.81%(상향 11건·하향 6건)지만 7일 +0.27%로 최근 급등 구간엔 거의 움직이지 않아, 주가 상승이 추정치 상향이 아니라 멀티플 확대에서 나왔다는 뜻입니다.",
-    "reward_risk": "현재가 408.90달러 기준 기준 −8.5%(374달러)·강세 +38%(564달러) vs 약세 −48%(214.5달러), 가중 기대수익(25/50/25) 약 −7% → 기준 시나리오가 하락이라 손익비 산정 불가 수준으로 불리합니다. 매수 기준가 318달러에서는 기준 +18%·강세 +77%·약세 −33%, 가중 기대수익 약 +20%입니다.",
-    "conviction_basis": "핵심 수치는 공식 자료로 검증 완료이고 급등 기간에 새 공시·규제 이벤트가 없음을 확인했습니다. 그러나 샌디에이고 카운티 소송·플랫폼 정책 위험이 미해소이고 전자상거래 매출 비공개·모델 출시 일정 부재로 성장 근거가 경영진 신뢰에 기대며, 추정치 분산 26.9%도 높아 4가 아니라 3입니다. 직전 분석 대비 확신도를 바꿀 만한 새 근거는 없습니다."
+    "bear_case_status": "미해소",
+    "estimate_dispersion": "다음 회계연도(2027년) EPS 추정 저 42.22달러·평균 46.65달러·고 50.90달러, 분산 18.6%입니다. 직전 분석(분산 13.4%)보다 상단만 48.45→50.90달러로 올라 넓어졌으며, 하단은 그대로라 하방 이익 가시성은 유지되고 상방 기대가 일부 애널리스트에서 커진 형태입니다. 평균은 +0.7%만 올라 주가 상승(+7.3%)을 설명하지 못합니다.",
+    "reward_risk": "현재가 1,425.77달러 기준 기준 −5.7% / 강세 +24.0% / 약세 −54.7% → 확률가중(25·50·25) 기대수익 약 −10.5%, 손익비 사실상 0. 매수 기준가 1,060달러에서는 기준 +26.8% / 강세 +66.8% / 약세 −39.1%로 확률가중 +20.3%",
+    "conviction_basis": "핵심 수치(FCF 마진 16.3%, PER 기준)는 10-Q·XBRL로 검증 완료됐고 NVIDIA 실적으로 수요 가시성은 개선됐지만, 가장 강한 반대 근거(가격·이익의 질·AI 사이클 의존·FCF 마진 하락)가 미해소이고 소송·내부통제·IVR 경쟁도 그대로이며 기준 시나리오 기대수익이 음수여서 확신도 3을 유지합니다. 확신도 4 조건(반대 근거가 미해소가 아님)을 충족하지 못합니다."
    },
    "decision_table": {
     "action": "매수 보류",
-    "buy_below": 318,
-    "price_logic": "기준 FY27 EPS 20.8달러(컨센서스 20.78달러) × 적정 PER 18배(다음 해 EPS 성장이 비슷한 Meta 약 18~19배, 소송·지배구조 할인과 FCF 우위 상쇄) = 374달러 × (1 − 15% 안전마진) ≈ 318달러. 직전 317달러에서 EPS 추정치 +0.3%만 반영했고, 주가 급등이나 목표가 상향을 이유로 적정 PER 을 올리지 않았습니다. 318달러면 향후 12개월 EPS 기준 약 15.6배입니다.",
+    "buy_below": 1060,
+    "price_logic": "확률가중 12개월 가치 = 0.25×646 + 0.50×1,344 + 0.25×1,768 ≈ 1,276달러. 요구수익 +20%를 적용해 1,276 ÷ 1.20 ≈ 1,063 → 1,060달러. 직전 기준가 1,050달러 대비 +1%는 기준 EPS 상향(47.5→48달러)·강세 EPS 상향(51→52달러)만 반영했고 멀티플은 올리지 않았습니다. 이 가격은 2027년 컨센서스 46.65달러 기준 약 22.7배, 52주 고점 대비 약 −38%로, 실적 훼손 없이 멀티플만 눌린 구간에서만 진입한다는 뜻입니다.",
     "scenarios": [
      {
       "name": "약세",
-      "eps": 16.5,
-      "pe": 13,
-      "price": 214.5,
+      "eps": 34,
+      "pe": 19,
+      "price": 646,
       "horizon": "12개월",
-      "assumption": "차세대 모델 전면 출시가 늦어지고 연말 전자상거래 기대가 실적으로 확인되지 않으며 소송·플랫폼 정책 우려가 재부각돼 FY27 EPS 가 컨센서스보다 약 20% 낮은 16.5달러에 머물고, 10월 30일 저점 수준인 13배로 다시 할인되는 경우."
+      "assumption": "2027년 상반기 AI 서버 설비투자 조정과 IVR 경쟁에 따른 차세대 가속기 점유율 하락으로 2027년 non-GAAP EPS가 컨센서스 46.65달러 대비 약 −27%인 34달러에 그치고, 정점 이익으로 간주돼 19배로 압축됨."
      },
      {
       "name": "기준",
-      "eps": 20.8,
-      "pe": 18,
-      "price": 374.4,
+      "eps": 48,
+      "pe": 28,
+      "price": 1344,
       "horizon": "12개월",
-      "assumption": "4분기 가이던스를 달성하고 2027년 매출이 약 25% 성장해 FY27 EPS 가 컨센서스 20.8달러를 맞추되, 신뢰 할인이 남아 Meta 와 비슷한 18배를 받는 경우."
+      "assumption": "NVIDIA 램프에 맞춰 엔터프라이즈 데이터 150%+ 성장과 분기별 소폭 상회가 이어져 2027년 EPS가 컨센서스보다 약 3% 높은 48달러가 되고, 멀티플은 다음 회계연도 기준 30.6배에서 성장 둔화를 반영해 28배로 소폭 낮아짐."
      },
      {
       "name": "강세",
-      "eps": 23.5,
-      "pe": 24,
-      "price": 564,
+      "eps": 52,
+      "pe": 34,
+      "price": 1768,
       "horizon": "12개월",
-      "assumption": "차세대 모델 전면 출시와 연말 쇼핑 시즌 성과로 전자상거래가 매출 20% 이상으로 커져 FY27 EPS 가 컨센서스 상단을 넘는 23.5달러가 되고, 2025년 같은 고성장 프리미엄 24배를 회복하는 경우."
+      "assumption": "4분기·1분기 가이던스가 연속 상회해 2027년 EPS가 컨센서스 상단 50.9달러를 넘는 52달러가 되고, 자동차 48V·산업 등 비AI 성장축과 내부통제·소송 리스크 해소로 시장이 52주 고점 부근 34배를 다시 부여."
      }
     ],
     "next_checks": [
      {
-      "metric": "Criteo 인수 협상 결과와 자금 조달 방식",
-      "threshold": "인수 발표 시 인수가·현금/주식 비중, 순부채/EBITDA ≤ 1.0배 유지 및 자사주 매입 지속 여부",
-      "date": "2026-12-31"
+      "metric": "2026년 4분기 실적: 매출, 1분기 가이던스, 엔터프라이즈 데이터 YoY, IVR 대응 로드맵",
+      "threshold": "4분기 매출 13.5억달러 이상, 1분기 가이던스 중간값 4분기 대비 +5% 이상, 엔터프라이즈 데이터 YoY 150% 이상",
+      "date": "2027-02-04"
      },
      {
-      "metric": "규제·소송 진행(샌디에이고 카운티 소송, 주 법무장관 조사, Apple·Google 정책)",
-      "threshold": "집행 조치·플랫폼 제재·합의금 공시 여부(없어야 함)",
-      "date": "2027-01-31"
+      "metric": "TTM FCF 마진과 매출채권 일수(4분기 실적·10-K)",
+      "threshold": "FCF 마진 15% 이상, DSO 45일 이하",
+      "date": "2027-02-04"
      },
      {
-      "metric": "4분기 매출·2027년 1분기 가이던스",
-      "threshold": "4분기 매출 ≥ 23.95억달러(가이던스 상단, 연말 기대 반영분 확인), 1분기 가이던스 전년 대비 +30% 이상, 조정 EBITDA 마진 ≥ 80%",
-      "date": "2027-02-10"
+      "metric": "NVIDIA 4분기(FY27) 실적의 데이터센터 매출과 1분기 가이던스",
+      "threshold": "데이터센터 QoQ 성장 지속, 가이던스 하향 없음",
+      "date": "2027-02-24"
      },
      {
-      "metric": "전자상거래 성과 공개 및 독립 측정",
-      "threshold": "소비자 부문 매출·광고주 수 공개, Haus 등 증분 테스트 승률 ≥ 55%",
-      "date": "2027-02-10"
+      "metric": "2026년 10-K의 내부통제 중대한 취약점 해소 및 증권소송 진행 상황",
+      "threshold": "취약점 해소 확인, 추가 재작성 없음, 소송 관련 중대한 충당금 없음",
+      "date": "2027-02-27"
      }
     ],
     "change_triggers": [
      {
-      "condition": "현재가 ≤ 318달러 AND 그 시점까지 새 비가격 악재(규제 집행 조치·Apple/Google 정책 조치·가이던스 하향·자사주 매입 축소)가 없음 — 두 조건 모두 충족 시",
+      "condition": "주가가 1,060달러 이하로 내려가고 엔터프라이즈 데이터 성장 하한(150%)·non-GAAP 총마진 55%가 유지됨",
       "new_action": "신규 매수"
      },
      {
-      "condition": "4분기 매출 ≥ 23.95억달러 AND 1분기 가이던스 전년 대비 +30% 이상 AND 전자상거래 성과 수치 공개 — 모두 충족 시 확신도 4·기준 PER 상향 재검토(매수는 재산정한 buy_below 이하에서만)",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "규제 당국 집행 조치 또는 Apple/Google 의 SDK·데이터 수집 제재 OR 4분기 매출 가이던스 하단(23.65억달러) 미달 — 하나라도 해당 시",
+      "condition": "4분기 실적에서 1분기 가이던스가 4분기 대비 +8% 이상이고 FCF 마진이 20% 이상으로 회복돼 2027년 EPS 50달러 이상이 가시화됨(기준가 재산정)",
       "new_action": "관망"
      },
      {
-      "condition": "Criteo 등 대형 인수로 순부채/EBITDA > 1.5배 OR 자사주 매입이 FCF 의 50% 미만으로 축소 — 하나라도 해당 시 재분석",
-      "new_action": "매수 보류"
+      "condition": "엔터프라이즈 데이터 QoQ 감소, 가이던스 중간값 QoQ +5% 미만, non-GAAP 총마진 55% 이탈, 또는 주요 고객의 경쟁사 IVR 채택 확인",
+      "new_action": "관망"
+     },
+     {
+      "condition": "내부통제 취약점이 10-K에서도 미해소이거나 추가 재작성 발표, 또는 증권소송에서 공급 결함 사실이 확인됨",
+      "new_action": "관망"
      }
     ]
    }
   },
   "MSTR": {
-   "one_line_thesis": "Strategy(MSTR)는 비트코인 852,500개(11/29 기준, 평균 매입가 $75,424)를 선순위 청구권 약 189.8억달러(전환사채 67.1억 + 우선주 약 122.7억)가 떠받치는 BTC 레버리지 상품입니다. 11/25 분석 뒤 주가는 $77.55에서 $79.55(11/30, MSCI 제외 당일 거래량 5,037만주)로 올랐고 BTC는 $59,850에서 $58,680으로 내려, 주당 순자산은 약 $82.7, 현재가는 그 0.96배(회사 방식 mNAV 약 0.97배, 직전 0.94배)로 할인이 좁혀졌습니다. 11/30 8-K는 BTC 1,195개 매입·매도 없음·소량 ATM(25.4만주)이라는 개선과, 일주일 만에 USD Cash 2.76억달러를 STRC 재매입(2.271억)과 BTC 매입에 써 USD Cash가 10.9억에서 8.1억달러로 줄어든 악화를 함께 보여줬습니다. 가격 조건($80 이하)은 충족됐지만 MSCI 제외 적용 뒤 5거래일 mNAV 확인(12/7)이 남아 있으므로, 보류 사유는 가격이 아니라 비가격 확인 대기이며 관찰·확신도 2·매수 보류를 유지합니다.",
+   "one_line_thesis": "Strategy(MSTR)는 비트코인 852,500개(11/29 기준, 평균 매입가 $75,424)를 선순위 청구권 약 189.8억달러(전환사채 원금 67.1억 + 우선주 약 122.7억)가 떠받치는 BTC 레버리지 상품입니다. 재분석 사유인 '내년 EPS 추정치 +12.8%'(7일, $21.35→$24.07)는 영업 개선이 아닙니다. 같은 기간 매출은 -2.6%였고 BTC는 약 $60,500에서 $60,300으로 거의 움직이지 않았기 때문에, 상향은 BTC 평가 기준선 하향에 따른 기저효과와 소수(상향 3·하향 2) 애널리스트의 BTC 가격 가정에서 나온 회계상 수치입니다. 12/1 MSCI 제외 첫 거래일에 주가는 $85.39(+7.3%, BTC +1.3%)로 뛰었고, 순자산 대비 할인은 0.96배에서 약 0.99배(회사 방식 mNAV 약 1.0배)로 거의 사라졌습니다. 그 결과 주가가 매수 기준가 $80을 다시 넘어 안전마진이 없어졌으므로 관찰·확신도 2·매수 보류를 유지합니다.",
    "quality": {
     "score": 2,
-    "moat": "해자는 소프트웨어가 아니라 자본시장 접근성입니다(상장사 최대 BTC 852,500개, 보통주 ATM 잔여 178.9억달러, STRC ATM 잔여 175.1억달러). 그러나 우선주 ATM은 11/23~29에도 발행 0건으로 막혀 있고, STRC는 11/30 $97.91로 11/27 $98.92에서 다시 밀려 액면 $100 아래에 머물러 우선주로 BTC를 사는 본래 구조는 아직 작동하지 않습니다.",
-    "growth_durability": "11/23~29에는 보통주 254,144주(기본 주식의 약 0.06%)를 팔아 2,280만달러를 조달했고 이를 전부 BTC 매입에 써 직전 주(조달금의 83%를 STRC 재매입에 씀)와 달리 주당 BTC가 소폭 늘었습니다(보유 +0.14% vs 주식 +0.06%). 다만 이번 주 BTC 매입 7,150만달러 가운데 4,870만달러는 USD Cash에서 나왔고, 4분기 BTC Yield는 여전히 약 -1.2%로 추정되며 Q3 8-K 기준 연초 이후 BTC Yield는 -3.7%입니다.",
-    "summary": "전통적 기업의 질은 낮고(3분기 매출 1.254억달러, 전년 대비 -3%) BTC 레버리지 수단으로서의 질도 회복되지 않았습니다. 이번 주에 나아진 점은 ATM 조달금이 다시 BTC로 간 것과 할인 축소(mNAV 0.94→0.97배)이고, 나빠진 점은 우선주 방어 비용을 현금 완충에서 직접 빼기 시작한 것(USD Cash 주간 -25%)입니다."
+    "moat": "해자는 소프트웨어가 아니라 자본시장 접근성입니다. 상장사 최대인 BTC 852,500개를 보유하고 있고, 11/30 8-K 기준 보통주 ATM 잔여 178.9억달러, STRC ATM 잔여 175.1억달러, STRD 40.1억달러, STRK 21.0억달러, STRF 16.2억달러가 남아 있습니다. 그러나 11/23~29에도 우선주 발행은 0건이었고 STRC가 액면 $100 아래(11/30 $97.91)에 머물러, 우선주로 BTC를 사는 본래 구조는 아직 다시 돌지 않습니다.",
+    "growth_durability": "영업 측면에서 성장은 없습니다. 3분기 매출은 1.254억달러로 전년 1.287억달러보다 3% 줄었고, 회사는 EPS·매출 가이던스를 내지 않습니다. 레버리지 상품으로서의 성장 지표인 BTC Yield는 연초 이후 -3.7%(10/25 기준)이고 4분기도 약 -1.2%로 추정돼, 주식 수 증가(1년 +47%)가 BTC 증가를 앞질렀습니다. 11/23~29 주간에는 BTC 1,195개(+0.14%)를 사는 동안 주식은 25.4만주(+0.06%)만 늘어 주당 BTC가 조금 늘었습니다.",
+    "summary": "전통적인 기업의 질은 낮고, 내년 EPS 추정치 상향도 기업의 질과 무관합니다. 이번 주 좋아진 점은 MSCI 패시브 매도(약 1,300만주)가 큰 충격 없이 소화된 것과 순자산 할인이 거의 해소된 것입니다. 그러나 이는 영업이나 자본구조 개선이 아니라 수급 회복이므로 점수 2를 유지합니다."
    },
    "financial_health": {
     "score": 2,
-    "cash_flow": "대시보드 FCF -173.7억달러(마진 -3,507.6%)와 Yahoo levered FCF -654.5%는 BTC 매입을 설비투자처럼 넣은 값이라 쓸 수 없습니다. 3분기 10-Q 기준 TTM 영업현금흐름 약 -736만달러에서 설비투자 약 2,000만달러를 뺀 FCF는 약 -2,800만달러(TTM 매출 약 4.9억달러 대비 약 -5.7%)이며 새 분기 자료는 없습니다(4분기 실적 2027-02-04). 실질 고정 유출은 연간 이자+우선주 배당 약 14.3억달러이고, 이번 주 우선주 배당 1,710만달러를 USD Reserve에서 지급했습니다.",
-    "debt": "11/30 8-K 기준 USD Reserve 37.1억 + USD Cash 8.106억 = USD 자산 45.2억달러로 연간 이자·배당의 약 3.2년치이고, 배당 전용 Reserve만 보면 약 2.6년치입니다. 이번 주 STRC 2,316,243주(액면 약 2.32억달러)를 2.271억달러에 되사 우선주 청구권이 약 122.7억달러로 줄고 연간 배당이 약 2,780만달러 줄었지만, 그 재원이 전부 USD Cash였습니다. BTC $58,680 기준 Net Reserve는 BTC 500.3억 + USD 45.2억 - 선순위 189.8억 = 약 355.7억달러이며, 보통주 순자산이 0이 되는 BTC 가격은 약 $17,000입니다. 전환사채 풋은 2027-09-15부터 2028-09-15까지 약 59억달러가 몰려 있습니다.",
-    "dilution": "기본 주식 수는 약 4억 2,961만주에서 25.4만주 늘어 약 4억 2,986만주(1년 전 대비 약 +47%, 대시보드 +46.97%와 일치)입니다. 이번 주 ATM 평균 단가는 약 $89.7로 발행 시점 순자산 위였을 가능성이 높고 규모도 직전 주(192.6만주)의 13% 수준으로 줄었습니다. 보통주 자사주 매입 한도 10억달러는 여전히 미집행이고, 디지털 크레딧 재매입 한도 잔여는 8.93억달러입니다.",
-    "summary": "BTC 매도 없음·배당 유지·ATM 축소는 긍정적이지만, 일주일에 USD Cash 2.76억달러를 쓰는 속도라면 남은 8.1억달러는 약 3주 분량입니다. 그 뒤 재매입을 이어가려면 Reserve 전용·보통주 희석·BTC 매도 중 하나가 필요하므로 점수 2를 유지합니다."
+    "cash_flow": "대시보드의 FCF -173.7억달러(마진 -3,507.6%)와 Yahoo levered FCF -654.5%는 BTC 매입을 설비투자처럼 넣은 값이라 쓸 수 없습니다. 10-Q 기준 2026년 9개월 영업현금흐름은 +1,427만달러(전년 동기 -4,561만달러)이고 9개월 유형자산 투자는 318만달러였습니다. TTM 영업현금흐름 약 -736만달러에서 설비투자(소프트웨어 포함) 약 2,000만달러를 빼면 FCF는 약 -2,800만달러, 매출 대비 약 -5.7%입니다. 실질적인 고정 유출은 연간 이자와 우선주 배당을 합친 약 14.3억달러(Q3 기준 USD 자산 50.7억 ÷ 3.4년 ≈ 14.9억에서 STRC 재매입분 감소)입니다.",
+    "debt": "11/30 8-K 기준 USD 자산은 USD Reserve 37.1억 + USD Cash 8.106억 = 45.2억달러로, 연간 이자·배당의 약 3.2년치입니다(Q3 말 50.7억·3.4년치에서 감소). 10-Q 기준 전환사채 원금은 67.1억달러이고, 우선주 청산가치는 9/30 141.1억달러였는데 10~11월 STRC 재매입 뒤 약 122.7억달러로 줄어 선순위 합계는 약 189.8억달러입니다. 12/1 BTC 약 $60,300 기준 Net Reserve는 BTC 514.1억 + USD 45.2억 - 선순위 189.8억 = 약 369.5억달러이고, 보통주 순자산이 0이 되는 BTC 가격은 약 $17,000입니다. 첫 대규모 전환사채 풋은 2027-09-15부터 몰려 있습니다(약 59억달러).",
+    "dilution": "기본 주식 수는 9/30 4억 2,198만주에서 11/29 약 4억 2,986만주로 늘었고, 1년 증가율 약 +47%로 대시보드 +46.97%와 일치합니다. 11/23~29 ATM은 25.4만주(2,280만달러, 평균 약 $89.7)로 직전 주 192.6만주의 13% 수준으로 줄었고, 조달금은 전액 BTC 매입에 들어갔습니다. 보통주 자사주 매입 한도 10억달러는 집행되지 않았고, 디지털 크레딧 재매입 한도 잔여는 8.93억달러입니다.",
+    "summary": "BTC 매도 없음, 배당 유지, ATM 축소는 긍정적입니다. 그러나 11/23~29 한 주에 USD Cash가 2.76억달러(STRC 재매입 2.271억 + BTC 매입 4,870만) 줄어 잔액이 8.1억달러, 약 3주 분량만 남았습니다. 이후 STRC 방어를 이어가려면 Reserve 전용, 보통주 희석, BTC 매도 가운데 하나를 택해야 하므로 점수 2를 유지합니다."
    },
    "valuation": {
-    "score": 3,
-    "current_view": "PER은 쓰지 않습니다. 이익이 BTC 공정가치 평가손익(비영업)에서 나오기 때문입니다(3분기 희석 EPS $44.75는 BTC 평가이익 209.1억달러의 산물, 대시보드 pe_ntm_est 4.2배·pe_next_fy 3.7배는 애널리스트 BTC 가정의 산물). 주당 순자산으로 보면 Net Reserve 약 355.7억 ÷ 약 4.299억주 = 주당 약 $82.7이고 현재가 $79.55는 그 0.96배, 회사 방식 mNAV(EV ÷ BTC 가치 = (시총 342.0억 + 선순위 189.8억 - USD 45.2억) ÷ 500.3억)는 약 0.97배입니다. BTC가 $10,000 움직이면 주당 순자산은 약 $19.8(약 24%) 변합니다.",
-    "upside_scenario": "BTC가 $100,000으로 회복하고 STRC가 액면 위에서 안정돼 우선주 발행과 BTC 매입이 재가속되며 순자산 대비 1.15배가 회복되면 12개월 뒤 약 $184(+131%)입니다. 애널리스트 평균 목표가 $233(15명)은 더 강한 BTC 가정에 기대고 있고, 반대로 BTC $50,000 가정의 목표가 $59 보도도 있습니다. BTC $45,000에 BTC 매도·저가 희석이 겹쳐 0.75배로 할인되면 약 $39(-51%)입니다.",
-    "summary": "할인은 0.91배(11/24)에서 0.96배로 좁혀져 숫자상 가격 매력은 오히려 직전보다 줄었습니다. 이번 할인 축소는 BTC 반등이 아니라(BTC -2.0%) MSCI 매도 소화와 ATM 축소·BTC 매입 재개에 대한 반응이라 긍정적 신호이지만, 할인 폭 자체가 작아져 안전마진이 얇으므로 점수 3을 유지합니다."
+    "score": 2,
+    "current_view": "PER은 쓰지 않습니다. 이익이 BTC 공정가치 평가손익(비영업)에서 나오기 때문입니다. 대시보드의 pe_ntm_est 3.9배(EPS $21.62)와 pe_next_fy 3.5배(EPS $24.07)는 애널리스트의 BTC 가격 가정에서 나온 숫자입니다. 역산하면 컨센서스 $24.07은 2027년 말 BTC 약 $78,000(현재 대비 +29%)을 가정한 것과 같습니다(주당 우선주 배당 약 $3 차감, 세율 약 21% 가정). 주당 순자산은 Net Reserve 약 369.5억달러 ÷ 약 4.299억주 = 약 $86.0이고, 현재가 $85.39는 그 0.99배입니다. 회사 방식 mNAV는 (시총 367.1억 + 선순위 189.8억 - USD 45.2억) ÷ BTC 514.1억 ≈ 1.00배로, 11/30의 약 0.97배와 11/25 저점(JPMorgan 계산 0.88배)에서 올라왔습니다.",
+    "upside_scenario": "BTC가 $100,000으로 회복하고, STRC가 액면 위에서 안정돼 우선주 발행과 BTC 매입이 다시 빨라지며, 순자산 대비 1.15배 프리미엄이 돌아오면 12개월 뒤 약 $184(+115%)입니다. 애널리스트 평균 목표가 $222(16명)는 이보다도 강한 BTC 가정에 기대고 있습니다. BTC가 $10,000 움직일 때마다 주당 순자산은 약 $19.8(약 23%) 변합니다.",
+    "summary": "할인이 0.91배(11/24)에서 0.99배로 거의 사라져, 숫자로 본 가격 매력은 직전 분석보다 확실히 줄었습니다. 지금 가격은 BTC 1배 노출을 레버리지와 현금 소진 위험까지 감수하며 순자산 그대로 사는 수준입니다. 기준 시나리오(BTC $68,000) 상승률이 +10%에 그쳐 점수를 3에서 2로 내립니다."
    },
    "catalysts": [
     {
-     "event": "주간 8-K: 11/30~12/6 BTC 매입·매도, MSTR 발행량·단가, STRC 재매입 규모와 자금원, USD Cash·Reserve 잔액",
+     "event": "주간 8-K(11/30~12/6): BTC 매입·매도, MSTR 발행량·단가, STRC 재매입 규모와 자금원, USD Cash·Reserve 잔액",
      "timing": "2026-12-07(미국 월요일 장 전)",
      "impact": "불확실",
-     "detail": "USD Cash 8.1억달러가 STRC 재매입에 계속 쓰이는지, Cash가 바닥나면 Reserve를 추가로 돌리거나 mNAV 1배 아래에서 ATM을 늘리는지가 핵심입니다. BTC 매도 공시나 USD 자산 합계 40억달러 하회는 관망 조건에 가까워지는 신호입니다."
+     "detail": "12/1 주가 반등(mNAV 약 1.0배)으로 ATM을 순자산 위에서 늘릴 여건이 생겼습니다. 조달금이 BTC로 가고 USD Cash 소진이 둔화되면 긍정적입니다. 반대로 USD Cash 8.1억달러가 STRC 재매입에 계속 쓰이거나, BTC 매도 공시가 나오거나, USD 자산 합계가 40억달러 아래로 내려가면 관망 조건에 가까워집니다."
     },
     {
-     "event": "MSCI USA·World·ACWI 제외 적용 이후 패시브 수급 소화",
-     "timing": "2026-11-30 마감 적용, 2026-12-01~12-07 확인",
-     "impact": "불확실",
-     "detail": "연동 펀드 약 1,300만주(기본 주식의 약 3.1%)가 11/30 마감 동시호가에서 매도됐고 이날 거래량은 5,037만주로 평소의 2배였지만 종가는 $79.55(-2.5%)로 버텼습니다. 적용 뒤 5거래일 동안 회사 기준 mNAV가 0.95배 이상을 지키면 지수 악재가 소화된 것으로 보고, 0.90배 아래로 다시 내려가면 구조적 수요 이탈로 봅니다."
+     "event": "MSCI 제외 적용 뒤 5거래일 mNAV 확인",
+     "timing": "2026-12-01~12-07",
+     "impact": "긍정",
+     "detail": "제외 첫날인 12/1 주가는 거래량 2,575만주(11/30의 절반)에서 +7.3% 올라 $85.39로 마감했고, 회사 방식 mNAV는 약 1.0배로 직전 재심사 조건(0.95배 이상)을 2거래일째 충족했습니다. 12/7까지 0.95배 이상을 유지하면 지수 악재는 소화된 것으로 봅니다."
     },
     {
      "event": "12월 FOMC 금리 결정",
      "timing": "2026-12-08~09",
      "impact": "부정",
-     "detail": "11월 미국 현물 BTC ETF 유출이 53.9억달러로 11월 기준 최대였고 BTC는 10/28 $81,255에서 11/30 $58,680으로 한 달 새 약 28% 내렸습니다. 인상 폭이 크면 BTC $55,000 하회 위험이 커지고, 그 경우 주당 순자산은 약 $75로 내려갑니다."
+     "detail": "BTC는 10/28 약 $81,000에서 11/30 $59,500 선까지 약 27% 내렸고, 11월 현물 BTC ETF 순유출은 53.9억달러였습니다. 매파적 결정으로 BTC가 $55,000 아래로 내려가면 주당 순자산은 약 $75로 떨어집니다."
     },
     {
      "event": "Nasdaq-100 연례 재구성 발표",
      "timing": "약 2026-12-11",
      "impact": "불확실",
-     "detail": "11/30 현재 MSCI 외에 Strategy 제외를 발표한 주요 지수사업자는 확인되지 않았습니다. Nasdaq-100에서도 빠지면 MSCI보다 큰 패시브 매도가 생기고, 유지되면 지수 악재는 MSCI 한 건으로 한정됩니다."
+     "detail": "12/1 현재 MSCI 외에 Strategy 제외를 발표한 주요 지수사업자는 확인되지 않았습니다. Nasdaq-100에서도 빠지면 MSCI보다 큰 패시브 매도가 나오고, 유지되면 지수 악재는 MSCI 한 건으로 끝납니다."
     },
     {
      "event": "STRC 액면 회복과 1월 배당률 결정",
-     "timing": "2026-12 중순(배당률 공지), 매주 8-K",
+     "timing": "2026-12 중순, 매주 8-K",
      "impact": "불확실",
-     "detail": "STRC는 11/27 $98.92까지 올랐다가 11/30 $97.91로 밀렸고, 회사는 액면 아래에서 계속 되사고 있습니다(이번 주 평균 약 $98.05). 액면 위에서 발행이 재개되면 조달금이 다시 BTC로 가지만, 그 전까지는 현금 완충을 헐어 우선주를 방어하는 구조가 이어집니다."
+     "detail": "STRC는 11/30 $97.91로 액면 아래입니다. 액면 위에서 발행이 재개되면 우선주 조달금이 다시 BTC 매입으로 가지만, 그 전까지는 현금 완충을 헐어 우선주를 방어하는 구조가 이어집니다."
     },
     {
-     "event": "4분기 BTC 평가손익과 BTC Yield 확정",
-     "timing": "2026-12-31 평가, 4분기 실적 2027-02-04",
+     "event": "4분기 BTC 평가손익 확정과 실적 발표",
+     "timing": "2026-12-31 평가, 2027-02-04 실적",
      "impact": "부정",
-     "detail": "3분기 말 장부가(개당 약 $83,550)보다 BTC가 약 $24,900 낮은 $58,680으로 연말을 맞으면 4분기 세전 평가손실은 약 210억달러(주당 약 -$49)입니다. 현금 유출은 아니지만 4분기 BTC Yield 마이너스(현재 약 -1.2% 추정)가 확정되면 2개 분기 연속 감소로 논리 붕괴 조건에 해당합니다."
+     "detail": "3분기 말 장부가(개당 약 $83,550)보다 약 $23,000 낮은 BTC $60,300으로 연말을 맞으면 4분기 세전 평가손실은 약 196억달러(주당 약 -$46)입니다. 대시보드의 올해 EPS 추정치 -$6.73은 이를 반영하지 않은 낡은 값이고, 연말 기준선이 낮아질수록 내년 EPS 추정치는 기계적으로 더 올라갑니다."
     }
    ],
    "bear_case": {
-    "summary": "가장 강한 약세 논리는 'MSTR은 BTC 레버리지 상품인데 레버리지 비용(이자+우선주 배당 연 14.3억달러)은 고정이고, 그 비용과 우선주 방어를 메우던 프리미엄·패시브 수요·우선주 발행 창구가 막혀 현금 완충을 헐어 우선주를 갚고 있다'는 것입니다. 11/25 이후 이 논리의 형태가 바뀌었습니다. 보통주를 순자산 아래에서 팔아 STRC를 사던 구조는 거의 멈췄지만(ATM 25.4만주, 조달금 전액 BTC), 대신 USD Cash 2.27억달러로 STRC를 사 Cash가 일주일 새 25% 줄었습니다. 반론은 USD 자산 45.2억달러(약 3.2년치), BTC 매도 없음, 배당 유지, MSCI 패시브 매도가 종가를 크게 무너뜨리지 않고 소화됐다는 점입니다.",
+    "summary": "가장 강한 약세 논리는 이렇습니다. MSTR은 BTC 레버리지 상품인데 레버리지 비용(이자와 우선주 배당 연 약 14.3억달러)은 고정돼 있습니다. 그 비용과 우선주 방어를 메우던 프리미엄, 패시브 수요, 우선주 발행 창구가 막히면서 현금 완충을 헐어 우선주를 되사고 있습니다. 내년 EPS 추정치 상향은 이 논리를 전혀 반박하지 못합니다. 이익은 BTC 가격 가정에서 나오고, 상향이 BTC 하락 국면에서 일어났다는 점은 연말 평가 기준선이 낮아졌다는 뜻일 뿐입니다. 반론은 USD 자산 45.2억달러(약 3.2년치), BTC 매도 없음, 배당 유지, 그리고 MSCI 매도 소화 뒤 mNAV가 약 1.0배로 회복된 점입니다.",
     "key_risks": [
-     "BTC 하락: BTC가 $10,000 내리면 주당 순자산이 약 $19.8(약 24%) 줄고 할인이 겹치면 하락폭이 BTC의 1.5~2배입니다(11/25 장중 52주 저점 약 $70).",
-     "현금 완충 소진: 11/23~29에 USD Cash 2.76억달러를 써 잔액이 8.1억달러로 줄었고 재매입 한도 잔여는 8.93억달러입니다. 이 속도면 약 3주 뒤 Reserve 추가 전용·저가 희석·BTC 매도 중 하나가 필요합니다.",
-     "BTC 매도 가능성: 세일러 회장은 mNAV 0.98배 아래에서는 BTC를 팔아 STRC를 살 수 있다고 했고 현재 회사 mNAV는 약 0.97배입니다(이번 주 매도 없음, 연초 이후 누적 4.318억달러 매도).",
-     "지수·수급: MSCI 제외(약 1,300만주)는 적용됐지만 다른 지수(Nasdaq-100 연례 재구성 약 12/11)의 추가 제외, 11월 현물 BTC ETF 유출 53.9억달러가 이어지면 할인이 다시 깊어질 수 있습니다.",
-     "주당 BTC 감소: 4분기 BTC Yield는 약 -1.2%로 추정되고, 연간 기준으로도 -3.7%(Q3 YTD)라 레버리지 상품으로서의 존재 이유가 약해지고 있습니다."
+     "BTC 하락: BTC가 $10,000 내리면 주당 순자산이 약 $19.8(약 23%) 줄고, 할인까지 겹치면 하락 폭이 BTC의 1.5~2배가 됩니다(11/25 장중 52주 저점 약 $70).",
+     "현금 완충 소진: 11/23~29 USD Cash가 2.76억달러 줄어 잔액 8.1억달러가 됐습니다. 이 속도면 약 3주 뒤 Reserve 추가 전용, 저가 희석, BTC 매도 중 하나가 필요합니다.",
+     "BTC 매도 가능성: 세일러 회장은 mNAV 0.98배 아래에서는 BTC를 팔아 STRC를 살 수 있다고 했습니다(연초 이후 누적 4.318억달러 매도, 11/23~29 매도 없음).",
+     "추정치 착시: 내년 EPS 추정치(분산 308%, 저 -$4.28~고 $69.86)를 영업 개선으로 오해해 매수하면, BTC가 횡보만 해도 추정치가 크게 깎일 수 있습니다.",
+     "지수·수급: Nasdaq-100 연례 재구성(약 12/11)에서 추가로 제외되거나 현물 BTC ETF 유출이 이어지면 할인이 다시 깊어질 수 있습니다."
     ],
     "thesis_breakers": [
-     "회사 기준 mNAV가 1.0배 미만인 상태가 4주 이상 이어지는데도 MSTR ATM 발행이 계속되는 경우(11/19~20부터 1배 미만, 2026-12-17 판정; 11/23~29에도 25.4만주 발행)",
-     "분기 BTC 보유량이 순감소하거나 배당·이자·STRC 방어 재원 마련을 위한 BTC 매도가 공시되는 경우",
-     "배당 전용 USD Reserve가 12개월치 배당·이자(약 14.3억달러) 아래로 떨어지거나 STRC 등 우선주 배당 삭감·이연이 발표되는 경우",
-     "MSCI에 이어 다른 주요 지수사업자(Nasdaq-100 등)도 제외를 발표하고 그 뒤 mNAV가 1.0배 아래에 머무는 경우",
+     "회사 기준 mNAV가 1.0배 미만인 상태가 4주 이상 이어지는데도 MSTR ATM 발행이 계속되는 경우(11/19~20부터 1배 미만, 2026-12-17 판정. 12/1 약 1.0배로 회복 중)",
+     "분기 BTC 보유량이 순감소하거나, 배당·이자·STRC 방어 재원을 마련하려고 BTC를 매도한 사실이 공시되는 경우",
+     "배당 전용 USD Reserve가 12개월치 배당·이자(약 14.3억달러) 아래로 떨어지거나, STRC 등 우선주 배당 삭감·이연이 발표되는 경우",
+     "MSCI에 이어 다른 주요 지수사업자(Nasdaq-100 등)도 제외를 발표하고, 그 뒤 mNAV가 1.0배 아래에 머무는 경우",
      "BTC가 $45,000 아래에서 1개월 이상 머물러 주당 순자산이 $50 이하로 내려가는 경우",
-     "4분기에도 주당 BTC(BTC Yield)가 감소해 2개 분기 연속 줄어드는 경우(11/30 현재 4분기 약 -1.2% 추정)"
+     "4분기에도 주당 BTC(BTC Yield)가 줄어 2개 분기 연속 감소하는 경우(4분기 약 -1.2% 추정)"
     ]
    },
    "thesis_status": "해당없음",
-   "thesis_status_reason": "신규 편입 후보(관심종목)라 기존 보유 논리가 없습니다. 편입한다면 점검 기준은 ① 회사 기준 mNAV 1.0배 이상 ② 분기 주당 BTC 증가 ③ USD 자산 24개월치(약 28.6억달러) 이상 ④ BTC 순매도 없음입니다. 11/30 현재 ①은 약 0.97배로 미충족이지만 0.94배에서 개선, ②는 4분기 약 -1.2%로 미충족, ③은 USD 자산 45.2억달러(약 3.2년치)로 충족하나 USD Cash가 주간 25% 감소, ④는 11/30 8-K에서 매도 없음으로 충족입니다.",
+   "thesis_status_reason": "신규 편입 후보(관심종목)라 기존 보유 논리는 없습니다. 편입한다면 점검 기준은 ① 회사 기준 mNAV 1.0배 이상 ② 분기 주당 BTC 증가 ③ USD 자산 24개월치(약 28.6억달러) 이상 ④ BTC 순매도 없음입니다. 12/1 현재 ①은 약 1.0배로 경계선(0.97배에서 개선), ②는 4분기 약 -1.2%로 미충족, ③은 45.2억달러로 충족하지만 USD Cash가 주간 25% 감소 중, ④는 11/30 8-K 기준 충족입니다.",
    "verdict": "관찰",
-   "verdict_reason": "재분석 사유는 '매수 기준가 최초 도달'($79.55 ≤ $80)이며 기준가 도달만으로 매수하지 않습니다. 회사는 EPS·영업 가이던스를 내지 않으므로 '가이던스 확인'은 주간 8-K와 mNAV 확인으로 대체하고, 이는 가격 조건과 AND 관계입니다. 직전 재심사 조건 판정: ① 주가 $80 이하 충족 ② 8-K 조건(BTC 순매도 없음·배당 유지·USD 자산 합계 40억달러 이상)은 11/30 8-K로 충족(45.2억달러) ③ MSCI 제외 적용 뒤 5거래일 mNAV 0.95배 이상은 적용 직후 11/30 종가 기준 약 0.97배로 출발했지만 12/7까지 확인 필요 ④ STRC $95 이상은 $97.91로 충족입니다. 즉 남은 것은 ③ 하나이고 이는 가격이 아니라 비가격 확인이므로, 이번 보류는 '가격 때문'도 '비가격 위험으로 인한 중단(관망)'도 아닌 '비가격 확인 대기에 따른 보류'입니다. 다만 USD Cash가 일주일에 2.76억달러 줄어든 새 위험이 생겨 확신도는 2를 유지하고, 12/7에 ③이 충족되고 Cash 소진이 둔화되면 확신도 3 탐색 편입을 재심사합니다(공포·탐욕 극단 구간 예외는 확신도 3 이상에만 적용되며 IT·기술 섹터 종목 한도도 별도 확인).",
+   "verdict_reason": "재분석 사유인 '내년 EPS 추정치 +12.8%'는 매수 근거가 되지 않습니다. 상향이 일어난 7일 동안 BTC는 거의 그대로였고(약 $60,500→$60,300) 영업(매출 -2.6%, 가이던스 없음)에도 변화가 없었습니다. 따라서 상향은 연말 평가 기준선이 낮아진 데 따른 기저효과와, 16명 중 5명만 수정한 애널리스트들의 BTC 가정 변화입니다. 이런 종목은 순자산과 mNAV로 평가해야 합니다. 12/1 반등으로 주가가 주당 순자산(약 $86.0)의 0.99배까지 올라 기준가 $80을 다시 넘었고, 직전 재심사 조건 가운데 mNAV(③)는 12/7까지 확인이 남았습니다. 손익비도 기준 +10% 대 약세 -54%로 불리합니다. USD Cash 주간 25% 소진이라는 새 위험도 해소되지 않아 관찰·확신도 2를 유지하며, 이번 보류는 '가격 조건 미충족'과 '비가격 확인 대기'가 함께 걸린 보류입니다.",
    "conviction": 2,
    "sources": [
     {
-     "title": "Strategy Form 8-K (2026-11-30): 11/23~29 MSTR 254,144주·순조달 2,280만달러, BTC 1,195개 매입(평균 $59,842), 보유 852,500개·평균 $75,424, STRC 2,316,243주 2.271억달러 재매입(USD Cash), USD Reserve 37.1억·USD Cash 8.106억 (SEC)",
+     "title": "Strategy Form 8-K (2026-11-30): 11/23~29 MSTR 254,144주·2,280만달러, BTC 1,195개 매입, 보유 852,500개·평균 $75,424, STRC 2.271억달러 재매입, USD Reserve 37.1억·USD Cash 8.106억 (SEC)",
      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
     },
     {
-     "title": "Strategy Form 8-K (2026-11-23): 보유 851,305개, STRC 2.118억달러 재매입, USD Reserve→USD Cash 10억달러 재배분, 재매입 한도 40억달러 (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526470961/mstr-20261123.htm"
-    },
-    {
-     "title": "Strategy Form 8-K (2026-11-16): STRC 12월 배당 12% 유지 (SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526462151/mstr-20261116.htm"
-    },
-    {
-     "title": "Strategy Q3 2026 실적 8-K Exhibit 99.1 (2026-10-29): 매출 1.254억달러, 희석 EPS $44.75, BTC 평가이익 209.1억달러, BTC Yield YTD -3.7% (SEC)",
+     "title": "Strategy Q3 2026 실적 8-K Exhibit 99.1 (2026-10-29): 매출 1.254억달러(-3%), 희석 EPS $44.75, BTC 평가이익 209.1억달러, BTC Yield YTD -3.7%, USD 자산 50.7억달러(3.4년치), 가이던스 없음 (SEC)",
      "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000105044626000047/mstr-20261029x8kxex9912.htm"
     },
     {
-     "title": "Strategy Inc 10-Q (2026-09-30 분기): 영업현금흐름·설비투자 (SEC)",
+     "title": "Strategy Inc 10-Q (2026-09-30 분기): 9개월 영업현금흐름 +1,427만달러, 설비투자 318만달러, 전환사채 원금 67.1억달러, 우선주 청산가치 141.1억달러 (SEC)",
      "url": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/mstr-20260930.htm"
     },
     {
-     "title": "MSTR 일별 종가: 11/24 $77.55, 11/25 $79.96, 11/27 $81.62, 11/30 $79.55(거래량 5,037만주) (StockAnalysis)",
+     "title": "Strategy Form 8-K (2026-11-23): 보유 851,305개, STRC 재매입, USD Reserve→USD Cash 10억달러 재배분 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526470961/mstr-20261123.htm"
+    },
+    {
+     "title": "Strategy 8-K 공시 목록(최근 8-K 2026-11-30, 이후 신규 없음) (SEC EDGAR)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050446&type=8-K&dateb=&owner=include&count=10"
+    },
+    {
+     "title": "MSTR 일별 종가: 11/30 $79.55, 12/1 $85.39(거래량 2,575만주) (StockAnalysis)",
      "url": "https://stockanalysis.com/stocks/mstr/history/"
     },
     {
-     "title": "STRC 일별 종가: 11/25 $98.10, 11/27 $98.92, 11/30 $97.91 (ChartExchange)",
-     "url": "https://chartexchange.com/symbol/nasdaq-strc/historical"
-    },
-    {
-     "title": "BTC/USD 일별 OHLC: 11/30 종가 $58.68K (Twelve Data)",
+     "title": "BTC/USD 일별 OHLC: 11/30 종가 $59.54K, 12/1 $60.29K (Twelve Data)",
      "url": "https://twelvedata.com/markets/499377/crypto/coinbase-pro/btc-usd/historical-data"
     },
     {
-     "title": "Strategy buys over 1,000 BTC but then spends $155M more defending its stock as $1.1 billion selloff looms (CryptoSlate, 2026-11-30)",
-     "url": "https://cryptoslate.com/strategy-makes-largest-bitcoin-purchase-in-months-but-spent-even-more-defending-its-stock-as-1-1-billion-selloff-looms/"
+     "title": "Strategy Had a Negative November, but Michael Saylor's Holding His Bitcoin: Where's the Floor for MSTR Stock? (24/7 Wall St., 2026-12-01)",
+     "url": "https://247wallst.com/investing/2026/12/01/strategy-had-a-negative-november-but-michael-saylors-holding-his-bitcoin-wheres-the-floor-for-mstr-stock/"
     },
     {
-     "title": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MSCI Stock Indexes (Decrypt)",
-     "url": "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-mcsi-stock-indexes"
+     "title": "Strategy stock jumps 8.6% in first session after MSCI index exit (Unusual Whales, 2026-12-01)",
+     "url": "https://unusualwhales.com/news/strategy-mstr-stock-jumps-first-session-after-msci-index-exit-2026-12-01"
     },
     {
-     "title": "Strategy MSCI Removal: mNAV Hits Record Low 0.88 (JPMorgan 11/25 추정, 11월 ETF 유출 53.9억달러)",
-     "url": "https://www.dipprofit.com/strategy-msci-removal-mnav/"
-    },
-    {
-     "title": "What happens to MSTR when MSCI drops Strategy today? Index funds must sell by the close (Nacionale, 2026-11-30)",
+     "title": "What happens to MSTR now MSCI has dropped Strategy? (Nacionale)",
      "url": "https://www.nacionale.com/en/articles/what-happens-mstr-stock-msci-removes-strategy-today-index-funds-sell-november-30"
-    },
-    {
-     "title": "MSCI Is Cutting Strategy and Metaplanet From Its Indexes (Motley Fool, 2026-11-21)",
-     "url": "https://www.fool.com/investing/2026/11/21/msci-is-cutting-strategy-and-metaplanet-from-its-indexes-here-s-what-it-means-for-bitcoin-treasury-company-stocks/"
     }
    ],
    "alert_level": "해당없음",
    "data_checks": [
     {
-     "metric": "FCF 마진(TTM) (data_conflicts: 현금흐름표 -3,507.6% vs Yahoo levered FCF -654.5%)",
-     "dashboard_value": "FCF -173.7억달러, FCF 마진 -3,507.6%, FCF 수익률 -51.31% (BTC 매입을 설비투자로 포함)",
-     "verified_value": "약 -5.7%. 두 대시보드 값 모두 BTC 매입(투자활동)을 FCF에 넣은 정의 차이이며 기간도 다름. 10-Q 기준 TTM 영업현금흐름 약 -736만달러 - 설비투자 약 2,000만달러 = FCF 약 -2,800만달러, TTM 매출 약 4.9억달러 대비. 시총 약 342억달러 대비 약 -0.08%. 3분기 이후 새 분기 자료 없음(다음 실적 2027-02-04)",
+     "metric": "FCF 마진(TTM) (data_conflicts: 현금흐름표 4분기 합계 -3,507.6% vs Yahoo levered FCF -654.5%)",
+     "dashboard_value": "FCF -173.7억달러, FCF 마진 -3,507.6%, FCF 수익률 -47.77% (BTC 매입을 설비투자로 포함)",
+     "verified_value": "약 -5.7%. 두 대시보드 값은 모두 BTC 매입(9개월 142.6억달러, 투자활동)을 FCF에 넣었고 정의와 기간도 서로 다름. 10-Q 기준 9개월 영업현금흐름은 +1,427만달러(전년 -4,561만), TTM 영업현금흐름 약 -736만달러 - 설비투자(소프트웨어 포함) 약 2,000만달러 = FCF 약 -2,800만달러, TTM 매출 약 4.9억달러 대비. 시총 약 367억달러 대비 FCF 수익률 약 -0.08%",
      "source": "Strategy 10-Q(2026-09-30, SEC), Q3 8-K Ex.99.1",
      "status": "불일치(수정)"
     },
     {
-     "metric": "PER 기준 / 다음 회계연도 EPS (data_conflicts: forwardEps 17.24 vs 추정치 추이 21.35)",
-     "dashboard_value": "pe_ntm_est 4.2배(EPS $19.04), pe_next_fy 3.7배(EPS $21.35), Yahoo forwardEps $17.24",
-     "verified_value": "PER 미사용. 회사는 EPS·영업 가이던스를 내지 않고(Q3 8-K), 3분기 희석 EPS $44.75도 BTC 평가이익 209.1억달러에서 나옴. 17.24와 21.35의 차이는 Yahoo 내부 집계 항목·시점 차이이며 둘 다 애널리스트별 BTC 가격 가정의 평균일 뿐(범위 -$4.28~$69.86, 분산 347%). 평가 기준을 주당 순자산 약 $82.7(BTC $58,680 기준), 순자산 대비 0.96배, 회사 방식 mNAV 약 0.97배로 대체",
-     "source": "dossier 추정치, Strategy Q3 8-K Ex.99.1, 11/30 8-K",
+     "metric": "다음 회계연도 EPS·PER 기준 (data_conflicts: forwardEps $17.24 vs 추정치 추이 $24.07)",
+     "dashboard_value": "pe_ntm_est 3.9배(EPS $21.62), pe_next_fy 3.5배(EPS $24.07), Yahoo forwardEps $17.24, 7일 +12.76%·30일 +26.46%·90일 +52.43%",
+     "verified_value": "PER을 쓰지 않음. 회사는 EPS·영업 가이던스를 내지 않고(Q3 8-K), 이익은 BTC 공정가치 평가손익에서 나옴. $17.24와 $24.07의 차이는 Yahoo 내부 항목과 시점 차이일 뿐 둘 다 BTC 가정의 평균(범위 -$4.28~$69.86, 분산 308%). 7일 +12.8% 상향은 BTC 거의 그대로(약 $60.5K→$60.3K), 매출 -2.6%인 상태에서 상향 3건·하향 2건으로 일어났으므로 영업 개선이 아니라 연말 BTC 평가 기준선이 낮아진 데 따른 기저효과와 BTC 가정 변화임. $24.07은 2027년 말 BTC 약 $78,000을 가정한 것과 같음. 올해 EPS 추정치 -$6.73도 4분기 평가손실(주당 약 -$46)을 반영하지 않은 낡은 값. 평가 기준은 주당 순자산 약 $86.0, 순자산 대비 0.99배, 회사 방식 mNAV 약 1.00배로 대체",
+     "source": "dossier 추정치, Strategy Q3 8-K Ex.99.1, 11/30 8-K, Twelve Data",
      "status": "불일치(수정)"
     },
     {
      "metric": "BTC 보유량·USD 자산·선순위 청구권·주식 수",
-     "dashboard_value": "dossier 미포함 (시총 338.5억달러 ÷ $79.55 → 약 4.255억주, Yahoo 주식 수 지연 반영)",
-     "verified_value": "852,500개(11/29, 11/30 8-K), 평균 $75,424, BTC 매도 없음. USD Reserve 37.1억 + USD Cash 8.106억 = 45.2억달러. 선순위: 부채 67.1억 + 우선주 약 122.7억(11/23 기준 약 125.0억 - STRC 2,316,243주 액면 약 2.32억) = 약 189.8억달러. 기본 주식 약 4억 2,986만주(약 4억 2,961만 + 25.4만)",
-     "source": "Strategy Form 8-K(2026-11-30, 2026-11-23, SEC)",
+     "dashboard_value": "dossier 미포함 (시총 363.5억달러 ÷ $85.39 → 약 4.257억주, Yahoo 주식 수 지연 반영)",
+     "verified_value": "BTC 852,500개(11/29), 평균 $75,424, 총원가 643.0억달러, 매도 없음. USD Reserve 37.1억 + USD Cash 8.106억 = 45.2억달러. 선순위: 전환사채 원금 67.1억(10-Q) + 우선주 약 122.7억(9/30 141.1억에서 STRC 재매입분 차감) = 약 189.8억달러. 기본 주식 약 4억 2,986만주(9/30 4억 2,198만주에서 ATM 반영)",
+     "source": "Strategy Form 8-K(2026-11-30, 2026-11-23), 10-Q(2026-09-30)",
      "status": "불일치(수정)"
     },
     {
-     "metric": "현재가·BTC 가격·순자산 배수",
-     "dashboard_value": "현재가 $79.55, 시총 338.5억달러",
-     "verified_value": "MSTR 11/30 종가 $79.55(일치, 11/27 $81.62, 11/25 $79.96, 11/25 장중 약 $70). BTC 11/30 종가 약 $58,680. Net Reserve = BTC 500.3억 + USD 45.2억 - 선순위 189.8억 = 약 355.7억달러 → 주당 약 $82.7, 현재가 0.96배. 회사 방식 mNAV = (시총 342.0억 + 189.8억 - 45.2억) / 500.3억 ≈ 0.97배(Lisi Quant·회사 대시보드 0.97배와 일치, JPMorgan 11/25 0.88배는 다른 계산법)",
-     "source": "StockAnalysis, Twelve Data, CryptoSlate(11/30), 11/30 8-K",
+     "metric": "현재가·BTC 가격·mNAV",
+     "dashboard_value": "현재가 $85.39, 시총 363.5억달러",
+     "verified_value": "MSTR 12/1 종가 $85.39(일치, 11/30 $79.55 대비 +7.3%). BTC 12/1 약 $60,290(11/30 $59,540). Net Reserve = BTC 514.1억 + USD 45.2억 - 선순위 189.8억 = 약 369.5억달러 → 주당 약 $86.0, 현재가 0.99배. 회사 방식 mNAV = (시총 367.1억 + 189.8억 - 45.2억) ÷ 514.1억 ≈ 1.00배(11/30 약 0.97배, 11/25 JPMorgan 계산 0.88배)",
+     "source": "StockAnalysis, Twelve Data, 11/30 8-K",
      "status": "일치"
     },
     {
-     "metric": "STRC 가격·배당·자본배분",
-     "dashboard_value": "직전 분석: STRC $97.76(11/24), 배당 12% 유지, 재매입 한도 잔여 11.2억달러, USD Cash 10.9억달러",
-     "verified_value": "STRC 11/27 $98.92, 11/30 $97.91. 배당 12% 유지, 이번 주 우선주 배당 1,710만달러 Reserve에서 지급. STRC 재매입 2.271억달러(평균 약 $98.05, 전액 USD Cash), 재매입 한도 잔여 8.933억달러, USD Cash 8.106억달러(주간 -2.76억). 우선주 신규 발행 0건, 보통주 자사주 매입 0",
-     "source": "ChartExchange, Strategy 8-K(2026-11-30)",
+     "metric": "우선주 배당 부담·현금 완충",
+     "dashboard_value": "dossier 미포함",
+     "verified_value": "연간 이자+우선주 배당 약 14.3억달러(Q3 USD 자산 50.7억 = 3.4년치 → 약 14.9억에서 STRC 재매입으로 감소). USD 자산 45.2억 = 약 3.2년치. 11/23~29 우선주 배당 1,710만달러를 Reserve에서 지급, STRC 재매입 2.271억과 BTC 매입 4,870만은 USD Cash에서 지출(주간 -2.76억). 재매입 한도 잔여 8.933억달러, 우선주 신규 발행 0건",
+     "source": "Strategy 8-K(2026-11-30), Q3 8-K Ex.99.1",
      "status": "일치"
     },
     {
-     "metric": "MSCI 지수 제외 적용과 후속 지수",
-     "dashboard_value": "작업 지시: 지수 편출 이슈",
-     "verified_value": "MSCI USA·World·ACWI에서 11/30 장 마감 기준 제외 적용, 연동 펀드 약 1,300만주(기본 주식 약 3.1%, 약 11억달러). 11/30 거래량 5,037만주, 종가 $79.55(-2.5%). 11/30 현재 Nasdaq·S&P·FTSE Russell의 유사 제외 발표는 확인되지 않음",
-     "source": "CryptoSlate(11/30), Nacionale(11/30), Motley Fool(11/21), StockAnalysis",
+     "metric": "희석(주식 수 1년 변화)",
+     "dashboard_value": "+46.97% (2025-09→2026-09)",
+     "verified_value": "약 +47%로 일치. 9/30 기본 주식 4억 2,198만주(Class A 4억 234만 + Class B 1,964만), 11/29 약 4억 2,986만주. BTC Yield YTD -3.7%로 희석이 BTC 증가를 앞섬",
+     "source": "Q3 8-K Ex.99.1, 11/30 8-K",
      "status": "일치"
     },
     {
      "metric": "매출 성장(최근 분기)",
      "dashboard_value": "revenue_growth_last_q_yoy -2.5%",
-     "verified_value": "3분기 매출 1.254억달러 vs 전년 1.287억달러 = -2.6%(반올림 차이). 영업이익은 BTC 평가이익 209.1억달러에서 나옴",
+     "verified_value": "3분기 매출 1.254억달러 vs 전년 1.287억달러 = -2.6%(반올림 차이). 영업이익 209.1억달러는 BTC 평가이익에서 나옴",
      "source": "Strategy Q3 8-K Ex.99.1",
      "status": "일치"
     }
@@ -444,19 +930,19 @@
     "fcf_margin_pct": -5.7,
     "fcf_yield_pct": -0.08,
     "pe_ntm": null,
-    "pe_basis_note": "PER 미사용: 이익이 비트코인 공정가치 평가손익(비영업)에 좌우되므로 주당 순자산(BTC $58,680 기준 약 $82.7), 순자산 대비 배수(약 0.96배), 회사 방식 mNAV(11/30 종가 약 0.97배)로 평가"
+    "pe_basis_note": "PER 미사용: 이익이 비트코인 공정가치 평가손익(비영업)에 좌우되고, 내년 EPS 추정치($24.07, 2027년 말 BTC 약 $78,000 가정과 같음) 상향도 BTC 가정과 기저효과에서 나옴. 주당 순자산(BTC $60,300 기준 약 $86.0), 순자산 대비 배수(약 0.99배), 회사 방식 mNAV(12/1 종가 약 1.00배)로 평가"
    },
    "evidence": {
     "data_verified": "검증 완료",
     "bear_case_status": "미해소",
-    "estimate_dispersion": "다음 회계연도 EPS 추정치는 저 -$4.28, 평균 $21.35, 고 $69.86으로 분산이 347.3%이고, 30일 +63.6%·90일 +1,994.8% 변화도 영업 전망이 아니라 애널리스트마다 다른 BTC 가격 가정이 반영된 기계적 수치라 평가 근거로 쓰지 않습니다. 분산이 극단적으로 크다는 것 자체가 이 종목의 가치가 BTC 가격 하나에 달려 있다는 뜻입니다.",
-    "reward_risk": "현재가 $79.55 기준 기준 +18.2%($94), 강세 +131%($184) / 약세 -51.0%($39) → 25/50/25 가중 기대값 약 +29%이지만 대부분이 BTC $100,000 강세 시나리오 하나에서 나오고, 기준 상승률이 약세 하락률의 약 0.36배라 손익비가 불리합니다. 약세 -51% 기준 전체 자산 손실 6% 한도를 지키려면 비중은 최대 약 11.8%입니다.",
-    "conviction_basis": "BTC 보유량·선순위 청구권·USD 자산·주식 수는 11/30 8-K로, 영업현금흐름은 3분기 10-Q로, 실적·BTC 매도 누적은 Q3 8-K로 검증해 데이터는 검증 완료입니다. ATM 조달금의 BTC 재투입, BTC 매도 없음, MSCI 매도 소화, mNAV 0.94→0.97배로 반대 근거 일부가 누그러졌지만, USD Cash 주간 25% 소진·STRC 액면 미회복·4분기 BTC Yield 마이너스·손익비 0.36이 남아 반대 근거는 미해소이므로 확신도 2를 유지합니다(3은 12/7까지 mNAV 0.95배 이상 유지와 Cash 소진 둔화 확인 시 검토)."
+    "estimate_dispersion": "다음 회계연도 EPS 추정치는 저 -$4.28, 평균 $24.07, 고 $69.86으로 분산이 308%입니다. 7일 +12.8%·30일 +26.5%·90일 +52.4% 상향은 같은 기간 BTC가 약 $81,000에서 $60,000으로 내린 가운데 일어났으므로, 영업 전망이 아니라 연말 평가 기준선 하향(기저효과)과 애널리스트별 BTC 가정이 만든 기계적 수치입니다. 분산이 극단적이라는 것 자체가 이 종목의 가치가 BTC 가격 하나에 달려 있다는 뜻입니다.",
+    "reward_risk": "현재가 $85.39 기준으로 기준 +10.1%($94), 강세 +115.5%($184), 약세 -54.3%($39)입니다. 25/50/25 가중 기대값은 약 +20%이지만 대부분 BTC $100,000 강세 시나리오 하나에서 나옵니다. 기준 상승률이 약세 하락률의 약 0.19배에 불과해 손익비가 불리합니다(직전 $79.55 기준 0.36). 약세 -54% 기준으로 전체 자산 손실 6% 한도를 지키려면 비중은 최대 약 11%입니다.",
+    "conviction_basis": "BTC 보유량, USD 자산, 우선주 배당 지급은 11/30 8-K로, 전환사채 원금·우선주 청산가치·영업현금흐름은 10-Q로, 실적과 BTC Yield는 Q3 8-K로 확인해 데이터는 검증 완료입니다. MSCI 매도 소화와 mNAV 약 1.0배 회복으로 반대 근거 일부가 누그러졌습니다. 그러나 USD Cash 주간 25% 소진, STRC 액면 미회복, 4분기 BTC Yield 마이너스가 남아 있고, 주가가 기준가 위로 올라 손익비가 0.19로 나빠졌으므로 반대 근거는 미해소로 보고 확신도 2를 유지합니다."
    },
    "decision_table": {
     "action": "매수 보류",
     "buy_below": 80.0,
-    "price_logic": "eps 칸에는 12개월 후 주당 순자산(달러), pe 칸에는 순자산 대비 배수를 넣었습니다. 기준 시나리오는 BTC $68,000(200주 이동평균 부근, 직전과 같은 가정), 보유 853,500개(소량 매입), USD 자산 40억달러(STRC 방어에 일부 소진), STRC 약 10억달러 추가 재매입으로 선순위 179.8억달러, 주식 4.45억주 → 주당 순자산 = (580.4억 + 40억 - 179.8억) ÷ 4.45억주 ≈ $99.0입니다. 기준 배수 0.95배와 안전마진 15%를 적용하면 $99.0 × 0.95 × 0.85 ≈ $80으로 직전 기준가를 그대로 유지하며 올리지 않았습니다. 현재가 $79.55는 기준가 아래라 가격 조건은 충족이고, 지금의 보류는 가격이 아니라 비가격 확인(MSCI 적용 뒤 5거래일 mNAV, USD Cash 소진 속도) 때문입니다. 비가격 조건이 모두 충족된 뒤 주가가 $80을 넘으면 그때는 '가격 때문에 보류'로 바뀝니다.",
+    "price_logic": "eps 칸에는 12개월 뒤 주당 순자산(달러)을, pe 칸에는 순자산 대비 배수를 넣었습니다. 기준 시나리오 가정은 BTC $68,000(200주 이동평균 부근), 보유 853,500개, USD 자산 40억달러, STRC 약 10억달러 추가 재매입 뒤 선순위 179.8억달러, 주식 4.45억주입니다. 이때 주당 순자산 = (580.4억 + 40억 - 179.8억) ÷ 4.45억주 ≈ $99.0이고, 여기에 기준 배수 0.95배와 안전마진 15%를 적용하면 $99.0 × 0.95 × 0.85 ≈ $80입니다. 내년 EPS 추정치 상향은 BTC 가정에서 나온 것이라 기준가 산정에 반영하지 않았고, 기준가는 $80으로 그대로 둡니다. 현재가 $85.39는 기준가보다 6.7% 높아 가격 조건이 미충족이며, mNAV 5거래일 확인(12/7)과 USD Cash 소진 속도라는 비가격 확인도 남아 있습니다.",
     "scenarios": [
      {
       "name": "약세",
@@ -464,7 +950,7 @@
       "pe": 0.75,
       "price": 39,
       "horizon": "12개월",
-      "assumption": "BTC가 금리 인상·ETF 유출·지수 추가 제외 압력 속에 $45,000(-23%)까지 내리고, USD Cash가 바닥난 뒤 회사가 STRC 방어와 배당을 위해 BTC를 팔고(보유 840,000개) USD 자산을 30억달러로 헐며 저가 희석(주식 4.55억주)을 이어가 할인이 0.75배로 깊어지는 경우입니다(선순위 172억달러, 주당 순자산 약 $51.9)."
+      "assumption": "BTC가 금리·ETF 유출·지수 추가 제외 압력으로 $45,000까지 내리고, USD Cash가 바닥난 뒤 STRC 방어와 배당을 위해 BTC를 팔며(보유 840,000개) USD 자산을 30억달러로 헐고, 저가 희석(4.55억주)이 이어져 할인이 0.75배로 깊어지는 경우입니다(선순위 172억달러, 주당 순자산 약 $51.9)."
      },
      {
       "name": "기준",
@@ -472,7 +958,7 @@
       "pe": 0.95,
       "price": 94,
       "horizon": "12개월",
-      "assumption": "BTC가 $68,000(+16%)으로 회복하고 MSCI 제외 충격이 소화되지만, STRC 약 10억달러 추가 축소를 현금과 보통주 발행으로 메우느라 USD 자산이 40억달러로 줄고 주식이 4.45억주로 늘며 프리미엄은 돌아오지 않아 순자산의 0.95배에 머무는 경우입니다(보유 853,500개, 선순위 179.8억달러, 주당 순자산 약 $99.0)."
+      "assumption": "BTC가 $68,000으로 회복하고 지수 충격은 소화되지만, STRC 약 10억달러 추가 축소를 현금과 보통주 발행으로 메우느라 USD 자산이 40억달러로 줄고 주식이 4.45억주로 늘며, 프리미엄은 돌아오지 않아 순자산의 0.95배에 머무는 경우입니다."
      },
      {
       "name": "강세",
@@ -480,18 +966,18 @@
       "pe": 1.15,
       "price": 184,
       "horizon": "12개월",
-      "assumption": "BTC가 $100,000(+70%)으로 오르고 STRC가 액면 위에서 안정돼 우선주 발행과 BTC 매입이 재가속(보유 865,000개)되며 순자산 대비 1.15배 프리미엄이 회복되는 경우입니다(USD 50억달러, 선순위 189억달러, 주식 4.55억주, 주당 순자산 약 $159.6)."
+      "assumption": "BTC가 $100,000으로 오르고 STRC가 액면 위에서 안정돼 우선주 발행과 BTC 매입이 다시 빨라지며(보유 865,000개), 순자산 대비 1.15배 프리미엄이 회복되는 경우입니다(USD 50억달러, 선순위 189억달러, 주식 4.55억주)."
      }
     ],
     "next_checks": [
      {
-      "metric": "MSCI 제외 적용(11/30 마감) 뒤 5거래일 회사 기준 mNAV와 STRC 가격",
-      "threshold": "12/1~12/7 종가 기준 mNAV 0.95배 이상 유지(11/30 약 0.97배), 0.90배 하회 없음, STRC $95 이상",
+      "metric": "주간 8-K(11/30~12/6): BTC 매입·매도, MSTR 발행량·단가, STRC 재매입 자금원, USD Cash·Reserve 잔액",
+      "threshold": "BTC 순매도 없음 AND 우선주 배당 유지 AND USD 자산 합계 40억달러 이상 AND USD Cash 주간 감소 1.5억달러 이하(11/23~29 -2.76억)",
       "date": "2026-12-07"
      },
      {
-      "metric": "주간 8-K(11/30~12/6): BTC 매입·매도, MSTR 발행량·단가, STRC 재매입 자금원, USD Cash·Reserve 잔액",
-      "threshold": "BTC 순매도 없음 AND 우선주 배당 유지 AND USD 자산 합계 40억달러 이상 AND USD Cash 주간 감소 1.5억달러 이하(11/23~29 -2.76억)",
+      "metric": "MSCI 제외 적용 뒤 5거래일 회사 기준 mNAV와 STRC 가격",
+      "threshold": "12/1~12/7 종가 기준 mNAV 0.95배 이상 유지(12/1 약 1.00배), 0.90배 하회 없음, STRC $95 이상",
       "date": "2026-12-07"
      },
      {
@@ -500,14 +986,14 @@
       "date": "2026-12-09"
      },
      {
-      "metric": "Nasdaq-100 연례 재구성 결과와 mNAV 1배 미만 4주 경과 시 ATM 지속 여부",
-      "threshold": "추가 지수 제외 없음 AND (12/17까지 mNAV 1배 회복 OR 1배 미만 구간 ATM 중단)",
+      "metric": "Nasdaq-100 연례 재구성 결과와 mNAV 1배 미만 4주 판정",
+      "threshold": "추가 지수 제외 없음 AND (12/17까지 mNAV 1배 이상 유지 OR 1배 미만 구간 ATM 중단)",
       "date": "2026-12-17"
      }
     ],
     "change_triggers": [
      {
-      "condition": "[모두 AND] ① 주가 $80 이하(11/30 $79.55 충족) AND ② 12/7 8-K에서 BTC 순매도 없음·우선주 배당 유지·USD 자산 합계 40억달러 이상(11/30 8-K 기준 45.2억 충족) AND ③ MSCI 제외 적용 뒤 5거래일(12/1~12/7) 회사 기준 mNAV 0.95배 이상 유지(미확인) AND ④ STRC $95 이상 유지(11/30 $97.91 충족) AND ⑤ USD Cash 주간 감소가 1.5억달러 이하로 둔화 → 확신도 3으로 올려 소규모 탐색 편입(IT 섹터 종목 한도 확인 전제). 하나라도 미충족이면 매수 보류 유지, 가격 조건만으로는 매수하지 않음",
+      "condition": "[모두 AND] ① 주가 $80 이하(12/1 $85.39 미충족) AND ② 12/7 8-K에서 BTC 순매도 없음·우선주 배당 유지·USD 자산 합계 40억달러 이상 AND ③ 12/1~12/7 회사 기준 mNAV 0.95배 이상 유지 AND ④ STRC $95 이상 AND ⑤ USD Cash 주간 감소 1.5억달러 이하 → 확신도 3으로 올려 소규모 탐색 편입(IT 섹터 종목 한도 확인 전제). EPS 추정치 상향만으로는 매수하지 않음",
       "new_action": "신규 매수"
      },
      {
@@ -515,67 +1001,67 @@
       "new_action": "관망"
      },
      {
-      "condition": "[OR, 하나라도 해당] 회사 기준 mNAV 1.0배 미만이 4주 이상(2026-12-17 판정) 이어지면서 MSTR ATM 발행이 계속됨 OR Nasdaq-100 등 다른 주요 지수사업자도 제외 발표 OR 12/7까지 mNAV 0.90배 하회",
+      "condition": "[OR, 하나라도 해당] 회사 기준 mNAV 1.0배 미만이 4주 이상(2026-12-17 판정) 이어지면서 MSTR ATM 발행 지속 OR Nasdaq-100 등 다른 주요 지수사업자도 제외 발표 OR 12/7까지 mNAV 0.90배 하회",
       "new_action": "관망"
      },
      {
-      "condition": "[가격 조건] ①~⑤ 비가격 조건이 모두 충족됐는데 주가가 $80을 넘어 있으면 '가격 때문에 보류'로 기다림. [기준가 재산정, AND] BTC $71,000 이상 회복 AND STRC가 액면 $100 위에서 발행 재개 → 주당 순자산·배수 재계산 후 기준가 재산정. [OR] BTC가 2주 이상 $50,000 미만 OR 주가가 순자산의 1.3배 이상 → 기준가 재산정",
+      "condition": "[기준가 재산정, AND] BTC $71,000 이상 회복 AND STRC가 액면 $100 위에서 발행 재개 → 주당 순자산과 배수를 다시 계산해 기준가 재산정. [OR] BTC가 2주 이상 $50,000 미만 OR 주가가 순자산의 1.3배 이상 → 기준가 재산정. 그 전까지 비가격 조건이 충족돼도 주가가 $80을 넘으면 가격 때문에 보류 유지",
       "new_action": "매수 보류"
      }
     ]
    }
   },
   "NVDA": {
-   "one_line_thesis": "12/1(화) 기준 주가는 152.55달러로 직전 분석(150.49달러)보다 +1.4% 올랐습니다. EDGAR 최신 서류는 여전히 11/23 Form 4와 8-K(Item 5.02, 황 CEO 복귀)이며, 10-Q·NT 10-Q·새 8-K는 없습니다. 지난 72시간의 새 사실은 세 가지입니다. ① 11/30 회사가 수출통제 준법 프로그램 확대를 발표했습니다(해외 네오클라우드에 Fleet Intelligence 칩 추적 의무화, 최고준법·최고보안책임자 신설, 의회의 칩 이전 한도 입법 지지). ② CBS가 익명 소식통을 인용해 '메가스피드 형사 사건의 증인 자격 법무부 소환장'을 보도했습니다(11/25 갱신). 같은 기사에서 블랜치 법무장관은 '황이나 엔비디아의 위법 증거는 없다'고 했습니다. ③ 동남아 출하 재개 발표나 가이던스 수정은 없습니다. 증인 소환은 '조사 대상' 소환이 아니고 공식 공시도 아니어서 붕괴 조건은 충족되지 않았습니다. 기준가 144달러, 비중 5%, 추가 매수 보류를 유지하며, 판단 시점은 12/1~12/3 청문회와 12/4 10-Q 기한입니다.",
+   "one_line_thesis": "12/2(수) 기준 주가는 156.67달러로 직전 분석(12/1, 152.55달러)보다 +2.7% 올랐습니다. 하지만 사실관계는 나빠졌습니다. 12/1 NYT는 엔비디아가 2025년 6월 메가스피드를 내부 판매금지 목록에 올린 뒤에도 2025년 7월~2026년 2월 메가스피드 말레이시아 법인에 8억달러 넘는 수출통제 칩이 주로 제3자 서버업체를 거쳐 들어갔다고 보도했습니다. 같은 날 로이터는 메가스피드 내부 문서에 수출통제 대상 엔비디아 하드웨어 계약 133억달러가 기록돼 있다고 보도했습니다. 황 CEO는 12/1 하원 비공개 선서 진술에서 '알고서 우회 고객에게 판 적 없고 메가스피드가 칩을 중국으로 돌렸다고 알지 못한다'고 부인했습니다. EDGAR에는 여전히 10-Q·NT 10-Q·새 8-K가 없고, 출하 재개나 새 수출 규칙, 가이던스 수정도 없습니다. 모두 보도이거나 본인 진술이어서 붕괴 조건은 충족되지 않았습니다. 그래서 비중 5%, 추가 매수 보류, 기준가 144달러를 유지합니다. 다만 '회사가 알고 있었는가'라는 약세 논리는 더 강해졌으므로 12/3 상원 공개 청문회와 12/4 10-Q 기한이 결정적입니다.",
    "quality": {
     "score": 5,
-    "moat": "GPU·Vera CPU·NVLink·Spectrum-X·CUDA를 랙 단위로 함께 설계하는 해자는 3분기(10/25 종료) 숫자로 확인됩니다. 매출 1,158억달러(전년 대비 +103%, 전분기 대비 +20%), GAAP 총마진 74.8%입니다. 11/30 발표한 Fleet Intelligence 추적 의무화는 이미 10만 개 이상의 데이터센터 GPU에 적용된 자체 기술이어서, 준법 요구를 오히려 플랫폼 통제력으로 바꾸려는 시도로 볼 수 있습니다. 상위 고객 가운데 자체 ASIC으로 엔비디아 물량을 줄인다고 공식화한 곳은 12/1까지 없습니다.",
-    "growth_durability": "4분기 가이던스는 1,300억달러±3%(중국 데이터센터 매출 0 가정)로 전분기 대비 약 +12%이며, 12/1까지 수정 공시가 없습니다. FY28 EPS 컨센서스 16.61달러는 7일 +4.4%, 90일 +27.7% 올랐고 30일 기준 상향 7건·하향 0건입니다. 수요 제약은 그대로 남아 있습니다. 11/16~19 BIS 규칙(동남아 4개국·브라질 허가제, 원격 접근 차단), 11/23 메가스피드 계열 7곳 Entity List 등재, 11/26 WSJ가 보도한 동남아 4개국 서버 출하 중단(재개 보도 없음)입니다. 공급 약정 3,900억달러(전분기 2,790억달러)로 회사는 여전히 수요를 강하게 보고 있습니다.",
-    "summary": "사업의 질은 그대로여서 5점을 유지합니다. 쟁점은 제품 경쟁력이 아니라 유통 통제와 공시 신뢰성입니다. 11/30 준법 강화책은 방향은 맞지만, 막힌 동남아 물량이 얼마나 빨리 재배분되는지는 아직 숫자로 확인되지 않았습니다."
+    "moat": "GPU·Vera CPU·NVLink·Spectrum-X·CUDA를 랙 단위로 함께 설계하는 해자는 3분기(10/25 종료) 숫자로 확인됩니다. 매출 1,158억달러(전년 대비 +103%, 전분기 대비 +20%), GAAP 총마진 74.8%입니다. 12/2까지 상위 고객 가운데 자체 ASIC으로 엔비디아 물량을 줄인다고 공식화한 곳은 없습니다. 황은 12/1 진술에서 미국 공급사를 막으면 화웨이만 돕는다고 주장했고, 상반기 중국 AI 가속기 점유율이 엔비디아 34%, 화웨이 28%라는 보도가 있습니다. 다만 중국 매출은 이미 가이던스에서 0으로 가정돼 있습니다.",
+    "growth_durability": "4분기 가이던스는 1,300억달러±3%(전분기 대비 약 +12%)이고 12/2까지 수정 공시가 없습니다. FY28 EPS 컨센서스 16.61달러는 7일 +4.4%, 90일 +27.7% 올랐고 30일 기준 상향 7건·하향 0건입니다. 공급 약정 3,900억달러로 회사는 여전히 수요를 강하게 봅니다. 수요 제약도 그대로입니다. BIS 5개국 허가제는 90일 유예가 있고, 메가스피드 계열 7곳이 Entity List에 올랐으며, 동남아 출하 중단(WSJ 11/26)은 12/2까지 재개 보도가 없습니다. NYT가 메가스피드의 말레이시아·인도네시아 수입액을 최소 46억달러로 집계한 만큼, 이 지역 물량을 다른 고객에게 재배분해야 하는 규모도 작지 않습니다.",
+    "summary": "사업의 질과 수요는 훼손되지 않아 5점을 유지합니다. 쟁점은 제품이 아니라 유통 통제입니다. 12/1 보도로 '판매금지 목록이 실제로 작동했는가'라는 의문이 새로 생겼고, 이는 11/30 발표한 칩 추적·KYC 강화가 왜 필요한지를 보여주는 동시에 과거 통제가 허술했다는 정황이기도 합니다."
    },
    "financial_health": {
     "score": 4,
-    "cash_flow": "3분기 영업현금흐름 483억달러에서 설비투자 44억달러를 빼면 FCF는 438억달러입니다(8-K CFO 코멘터리, 12/1 재확인). TTM FCF 약 1,487억달러는 TTM 매출 약 3,618억달러의 41.1%이고, 주식보상(TTM 약 72억달러)을 빼도 약 39%입니다. 시가총액 3.68조달러 대비 FCF 수익률은 약 4.0%입니다. 다만 매출채권 810억달러(DSO 60→64일)와 재고 397억달러(전분기 316억달러)가 늘고 있어, 출하 중단이 길어지면 운전자본이 더 나빠질 수 있습니다.",
-    "debt": "현금·유가증권 535억달러로 순현금 상태입니다(순부채/EBITDA −0.24배). 우발채무 성격의 절차는 증권 집단소송(11/9), 파생소송(11/11), 캘리포니아 법무장관 조사 소환장(11/19), 미주리 법무장관 조사이고, 여기에 CBS가 보도한 법무부 '증인' 소환장이 더해졌습니다. 법무부 형사 수사 대상은 메가스피드이며, 블랜치 법무장관은 엔비디아·황의 위법 증거가 없다고 밝혔습니다. SEC 민사 조사는 여전히 보도 단계이고 SEC는 논평을 거부했습니다.",
-    "dilution": "3분기 자사주 매입과 배당으로 사상 최대인 281억달러를 돌려줬고, 이사회가 1,500억달러를 추가 승인해 남은 한도는 2,273억달러입니다. 희석 주식 수는 1년간 −0.8% 줄었습니다. 다만 10-Q 미제출과 내부 조사(Wachtell 자문)가 이어지는 동안 자사주 매입 창구가 제한될 수 있습니다.",
-    "summary": "현금 창출력은 압도적입니다. 그러나 10-Q가 없어 법률 절차·우발채무·내부통제 평가를 확인할 수 없고, 소환장 성격의 절차가 늘었으므로 4점을 유지합니다. 10-Q에서 재작성, 내부통제 중대한 결함, SEC 공식 조사가 나오면 3점 이하로 내립니다."
+    "cash_flow": "3분기 영업현금흐름 483억달러에서 설비투자 44억달러를 빼면 FCF는 438억달러입니다(8-K CFO 코멘터리). TTM FCF 약 1,487억달러는 TTM 매출 약 3,618억달러(681억+816억+962억+1,158억)의 41.1%이고, 주식보상(TTM 72억달러)을 빼도 약 39%입니다. 시가총액 3.78조달러 대비 FCF 수익률은 약 3.9%입니다. 다만 매출채권 810억달러(DSO 64일)와 재고 397억달러(전분기 316억달러)가 늘고 있고, 동남아 출하 중단이 길어지면 운전자본이 더 나빠질 수 있습니다.",
+    "debt": "현금·유가증권 535억달러로 순현금 상태입니다(순부채/EBITDA −0.24배). 우발채무 성격의 절차는 증권 집단소송(11/9), 파생소송(11/11), 캘리포니아 법무장관 소환장(11/19), 미주리 법무장관 조사, 법무부 '증인' 소환장(CBS 보도), SEC 민사 조사(WSJ 보도, 미확인)입니다. 12/1 NYT 보도(판매금지 후 8억달러 유입)는 수출통제 위반 판단과 증권소송의 '투자자 오도' 주장에 쓰일 수 있는 새 재료입니다. 다만 당시 메가스피드는 회사 내부 목록에만 올라 있었고, 법적 Entity List 등재는 2026년 11/23입니다. 그래서 위반이 곧바로 성립한다고 보지는 않습니다.",
+    "dilution": "3분기 자사주 매입과 배당으로 281억달러를 돌려줬고, 남은 매입 한도는 2,273억달러입니다. 희석 주식 수는 1년간 −0.8% 줄었습니다. 10-Q 미제출과 이사회 독립 조사가 진행 중이어서 자사주 매입 창구가 제한될 수 있습니다.",
+    "summary": "현금 창출력은 압도적입니다. 그러나 10-Q가 없어 우발채무·내부통제를 확인할 수 없고, 12/1 보도로 수출통제 준법 체계의 실효성이 의심받고 있으므로 4점을 유지합니다. 10-Q에서 재작성, 내부통제 중대한 결함, SEC 공식 조사, 수출통제 자진신고가 나오면 3점 이하로 내립니다."
    },
    "valuation": {
     "score": 4,
-    "current_view": "152.55달러는 향후 12개월 추정 EPS 15.56달러 기준 9.8배입니다(판단 기준). 참고로 이번 회계연도(FY27) EPS 9.67달러 기준 15.8배, 다음 회계연도(FY28) EPS 16.61달러 기준 9.2배입니다. 52주 고점 대비 −36.2%, 편입가 218.29달러 대비 −30.1%입니다. 증권사 평균 목표가는 242.26달러이지만 11월 중순 Bernstein(200달러, 시장수익률로 하향), Baird(200달러, 중립), HSBC(170달러, 보유)가 이미 내렸습니다. 11/28~12/1 사이 새 하향 보고서는 찾지 못했습니다.",
-    "upside_scenario": "강세 시나리오에는 네 가지가 모두 필요합니다. 12/4까지 깨끗한 10-Q, 청문회에서 회사 차원의 관여 미확인, 동남아 출하의 허가 기반 재개, 이사회 독립 조사의 무혐의 결론입니다. 그러면 FY28 EPS 19달러에 15배를 적용해 약 285달러(+87%)가 가능합니다. 11/30 준법 강화책은 이 중 '출하 재개' 조건을 앞당길 수 있는 재료입니다.",
-    "summary": "향후 12개월 기준 10배 미만이라 성장에 비해 싸 보입니다. 그러나 할인은 아직 답이 없는 세 질문에 붙어 있습니다. 회계·공시를 믿을 수 있는지, 동남아에서 막힌 수요가 얼마나 되는지, 중국 유입에 대한 회사 책임이 어디까지인지입니다. 그래서 가격만 보고 5점으로 올리지 않습니다."
+    "current_view": "156.67달러는 향후 12개월 추정 EPS 15.58달러 기준 10.1배입니다(판단 기준). 참고로 이번 회계연도(FY27) EPS 9.67달러 기준 16.2배, 다음 회계연도(FY28) EPS 16.61달러 기준 9.4배입니다. 52주 고점 대비 −34.5%, 편입가 218.29달러 대비 −28.2%입니다. 증권사 평균 목표가는 239.11달러(58명, 평균 1.67)이지만 11월 중순 Bernstein(200달러), Baird(200달러, 중립), HSBC(170달러, 보유)가 내렸고, 12/1~12/2 사이 새 하향 보고서는 찾지 못했습니다.",
+    "upside_scenario": "강세 시나리오에는 네 가지가 모두 필요합니다. 12/4까지 깨끗한 10-Q, 12/3 공개 청문회와 하원 진술에서 회사의 사전 인지가 확인되지 않을 것, 동남아 출하의 허가 기반 재개, 이사회 독립 조사의 무혐의 결론입니다. 그러면 FY28 EPS 19달러에 15배를 적용해 약 285달러(+82%)가 가능합니다. 12/1 NYT 보도로 '무혐의 결론' 조건의 문턱은 높아졌습니다.",
+    "summary": "향후 12개월 기준 10배여서 성장에 비해 쌉니다. 그러나 할인은 공시 신뢰성, 수출통제 책임 범위, 동남아 수요 공백이라는 아직 답이 없는 질문에 붙어 있고, 12/1 보도로 그중 '책임 범위' 질문이 더 무거워졌습니다. 가격만 보고 5점으로 올리지 않습니다."
    },
    "catalysts": [
     {
-     "event": "하원 3개 위원회 비공개 진술(12/1 황, 12/2 테터 법무총괄)",
+     "event": "하원 외교위·중국특위 비공개 진술(12/1 황 완료, 12/2 테터 법무총괄)",
      "timing": "2026-12-01~2026-12-02",
      "impact": "부정",
-     "detail": "외교·중국특위·정보위원회가 황과 알리스 황의 관계, 메가스피드 파트너 승인 경위, 칩의 중국 유입을 묻습니다(정보위원장 크로퍼드는 자기 위원회를 제외). 칸나 의원은 싱가포르 경유 밀수가 있었다면 형사 문제가 될 수 있다고 했습니다. 12/1 진술 결과는 이 분석 시점까지 보도되지 않았습니다."
+     "detail": "황은 12/1 선서 진술에서 회사가 모든 수출통제법을 지켰고, 알고서 우회 고객에게 판 적이 없으며, 알리스 황에게 민감 정보를 주지 않았다고 했습니다. 하지만 칸나 의원은 Blackwell이 중국 정부에 갔을 수 있다며 황과 이사회가 무엇을 알았는지 묻겠다고 했고, 미크스 의원은 공개 청문회를 요구했습니다. 정보위원회는 빠졌습니다. 녹취록은 빠르면 24시간 안에 공개될 수 있고, 테터 법무총괄은 판매금지 목록 이후 출하 경위에 대해 질문받을 가능성이 큽니다."
     },
     {
      "event": "상원 은행위원회 공개 청문회(황 선서 증언), 러트닉 상무장관 증언",
      "timing": "2026-12-03(목), 2026-12-10",
      "impact": "불확실",
-     "detail": "해싯 NEC 위원장은 11/29 '유입이 확인되면 통제를 강화할 수 있다'고 했으므로 청문회 결과가 추가 규제의 조건입니다. 회사가 11/30 준법 강화책과 칩 추적 기술로 선제적 준법을 설득하면 할인이 줄어듭니다. 임원 개입이나 회사의 사전 인지가 확인되면 논리 붕괴 조건입니다. 1월부터 민주당이 양원을 장악해 조사가 길어질 수 있습니다."
+     "detail": "공개·TV 중계로 진행됩니다. NYT의 '판매금지 후 8억달러 유입'과 로이터의 '133억달러 계약'이 핵심 질문이 될 것입니다. 회사가 제3자 서버업체 경유 물량을 통제할 수 없었다는 설명과 11/30 칩 추적 체계로 설득하면 할인이 줄어듭니다. 반대로 경영진이 경고를 받고도 출하를 허용한 사실이 확인되면 논리 붕괴 조건입니다. 1월부터 민주당이 양원을 장악하고, 슈머 원내대표가 내부 기록을 요구해 조사가 길어질 수 있습니다."
     },
     {
      "event": "FY27 3분기 10-Q 제출",
      "timing": "2026-12-04 기한(NT 10-Q를 내면 2026-12-09까지 연장)",
      "impact": "불확실",
-     "detail": "가장 중요한 분기점입니다. 12/1 EDGAR 기준 최신 서류는 11/23 Form 4와 8-K이고 10-Q·NT 10-Q는 없습니다. 회사는 지연 사유가 황 관련 조사 공시 범위와 연동돼 있다고 UBS에 설명했습니다. 깨끗하게 나오면 '검증 완료'로 바꿉니다. NT 10-Q, 재작성, 내부통제 결함, SEC 공식 조사 기재 가운데 하나라도 나오면 논리 붕괴입니다. 법무부 증인 소환장이 10-Q 법률 절차 항목에 어떻게 적히는지도 확인합니다."
+     "detail": "가장 중요한 분기점입니다. 12/2 EDGAR 기준 최신 서류는 11/23 Form 4와 8-K이고, 10-Q·NT 10-Q는 없습니다. 깨끗하게 나오면 '검증 완료'로 바꿉니다. NT 10-Q, 재작성, 내부통제 결함, SEC 공식 조사 기재, 수출통제 위반 자진신고 가운데 하나라도 나오면 논리 붕괴입니다. 메가스피드 관련 법률 절차가 어떻게 기재되는지도 확인합니다."
     },
     {
      "event": "회사 수출통제 준법 프로그램 확대(11/30 발표) 시행과 동남아 출하 재개 여부",
-     "timing": "2026년 12월~2027-02",
+     "timing": "2026년 12월~2027-02(BIS 90일 허가 유예 종료 전후)",
      "impact": "긍정",
-     "detail": "해외 네오클라우드에 Fleet Intelligence 칩 추적을 의무화하고, KYC를 강화하며, 최고준법책임자·최고보안책임자·국가안보 부사장을 신설합니다. 의회의 칩 이전 한도 입법도 지지합니다. 이 장치가 BIS 허가 심사를 통과시키는 근거가 되면 동남아 출하 재개가 앞당겨질 수 있지만, 12/1까지 재개 발표는 없습니다."
+     "detail": "해외 네오클라우드의 Fleet Intelligence 칩 추적 의무화, KYC 강화, 최고준법책임자 신설이 내용입니다. 다만 준법책임자는 독립위원회가 아니라 황과 이사회에 보고하는 구조로 정리됐습니다. 이 장치가 BIS 허가 심사의 근거가 되면 출하 재개가 앞당겨질 수 있지만, 12/2까지 재개 발표는 없습니다."
     },
     {
      "event": "백악관·상무부 추가 수출 통제, 의회 칩 추적 법안",
      "timing": "2026년 12월~2027년 상반기",
      "impact": "부정",
-     "detail": "지금은 해싯 발언과 초당적 법안 논의 단계이고 새 규칙은 없습니다. 실제 규칙이 나오거나 회사가 4분기 영향을 가이던스의 3% 넘게 공시하면 첫 번째 악화 신호로 반영해 기준 EPS를 낮춥니다."
+     "detail": "해싯 NEC 위원장이 11/29 '나쁜 손에 들어갔다면 통제를 강화할 수 있다'고 한 뒤 12/2까지 새 규칙은 나오지 않았습니다. 12/1 보도들은 이 발언이 말한 '유입 확인'에 가까워지는 재료입니다. 실제 규칙이 나오거나 회사가 4분기 영향을 가이던스의 3% 넘게 공시하면 기준 EPS를 낮춥니다."
     },
     {
      "event": "FY27 4분기 실적",
@@ -585,31 +1071,31 @@
     }
    ],
    "bear_case": {
-    "summary": "가장 강한 약세 논리는 여전히 '보고된 숫자와 수출 통제 준수를 믿을 수 있는가'이고, 12/1까지 해소된 부분은 없습니다. 10-Q는 실적 발표 14일이 지나도록 미제출이고, SEC 민사 조사 보도는 해명되지 않았습니다. 법무부가 메가스피드 형사 사건과 관련해 엔비디아에 증인 소환장을 보낸 것으로 보도됐고, 캘리포니아 법무장관은 '투자자 오도' 여부까지 조사합니다. 11/30 준법 강화책은 앞으로의 위험을 줄이지만, 과거 유통(메가스피드 누적 구매 48억달러 이상, NYT)에 대한 책임 문제는 그대로입니다.",
+    "summary": "가장 강한 약세 논리는 '보고된 숫자와 수출통제 준수를 믿을 수 있는가'이고, 12/1 보도로 더 강해졌습니다. NYT는 회사가 2025년 6월 메가스피드를 판매금지 목록에 올린 뒤에도 제3자 서버업체를 거쳐 8억달러 넘는 칩이 들어갔다고 보도했고, 메가스피드의 역내 수입액을 최소 46억달러로 집계했습니다. 로이터는 수출통제 대상 계약 133억달러를 보도했습니다. 같은 기사에는 2023년 알리스 황이 상하이 투자자들에게 '젠슨 황이 칩 공급을 보장한다'고 말했다는 내용도 있습니다. 10-Q는 실적 발표 15일이 지나도록 미제출이고, SEC 조사 보도는 해명되지 않았습니다. 이 보도들은 최종 사용자나 중국 유입을 입증하지는 못했지만, '회사는 몰랐다'는 방어 논리를 약하게 만듭니다.",
     "key_risks": [
-     "회계·공시: SEC 조사는 보도 단계로 미확인이고 10-Q는 지연 중입니다(기한 12/4). 재작성이나 내부통제 결함이 나오면 EPS 기반 자체가 흔들립니다.",
-     "법적 절차 확대: 법무부 증인 소환(CBS, 익명 소식통), 캘리포니아 법무장관 소환장, 증권·파생 소송이 진행 중입니다. 증인이 조사 대상으로 바뀌면 붕괴 조건입니다.",
-     "추가 규제: 해싯 발언(11/29), 의회의 칩 추적 의무화·적대국 수출 차단 법안, 1월 민주당 다수 의회의 조사가 있습니다. 청문회에서 유입이 확인되면 허가제가 더 넓어질 수 있습니다.",
-     "수요 차단: BIS 5개국 허가제, 메가스피드 계열 7곳 등재, 동남아 4개국 서버 출하 중단(WSJ 11/26, 재개 미보도)이 겹쳐 있습니다. 4분기 가이던스에 반영됐는지는 공식 확인되지 않았습니다.",
+     "회계·공시: 10-Q 지연(기한 12/4), SEC 민사 조사 보도(미확인). 재작성이나 내부통제 결함이 나오면 EPS 기반 자체가 흔들립니다.",
+     "수출통제 책임: NYT(판매금지 후 8억달러 유입)와 로이터(133억달러 계약) 보도가 나왔습니다. 법무부의 '증인' 소환이 '조사 대상' 소환으로 바뀌거나 회사가 자진신고하면 벌금과 수출 특권 제한이 생길 수 있습니다.",
+     "정치·규제: 민주당이 1월 양원 다수당이 되고, 슈머·리드 의원이 기록을 요구했으며, 트럼프가 황에게 진술 범위를 제한하는 통지를 보냈다는 주장(미크스)이 나왔습니다. 해싯 발언대로 통제가 강화되면 허가제가 더 넓어질 수 있습니다.",
+     "수요 차단: BIS 5개국 허가제, 메가스피드 계열 7곳 등재, 동남아 출하 중단(재개 미보도)이 겹쳐 있습니다. 4분기 가이던스에 반영됐는지는 공식 확인되지 않았습니다.",
      "약정·재고: 공급 약정 3,900억달러, 재고 397억달러, 매출채권 810억달러(DSO 64일)입니다. 출하가 막히면 마진과 현금흐름을 누를 수 있습니다."
     ],
     "thesis_breakers": [
-     "분기 매출의 전분기 대비 증가율이 2개 분기 연속 5% 미만이거나, 가이던스가 컨센서스를 밑돌거나, 4분기 가이던스를 철회·하향하는 경우 (현재: 3분기 +20%, 4분기 가이던스 +12% 유지, 12/1까지 수정 없음 — 미충족)",
+     "분기 매출의 전분기 대비 증가율이 2개 분기 연속 5% 미만이거나, 가이던스가 컨센서스를 밑돌거나, 4분기 가이던스를 철회·하향하는 경우 (현재: 3분기 +20%, 4분기 가이던스 +12% 유지, 12/2까지 수정 없음 — 미충족)",
      "GAAP 총마진이 70% 아래로 내려가고 경영진이 원가 전가 실패를 인정하는 경우 (현재: 3분기 74.8%, 4분기 가이던스 71~72% — 미충족)",
-     "차기 회계연도 EPS 컨센서스가 2개 분기 연속 하향(상향 건수 < 하향 건수)되는 경우 (현재: 30일 상향 7건·하향 0건, 11/28~12/1 하향 보고서 미확인 — 미충족)",
+     "차기 회계연도 EPS 컨센서스가 2개 분기 연속 하향(상향 건수 < 하향 건수)되는 경우 (현재: 30일 상향 7건·하향 0건, 7일 +4.4%, 12/1~12/2 하향 보고서 미확인 — 미충족)",
      "재고와 구매 약정은 느는데 데이터센터 성장률이 둔화되거나, DSO가 70일을 넘는 경우 (현재: 재고·약정 증가, DSO 64일 — 미충족, 감시 중)",
-     "SEC 공식 조사(formal order·소환), 엔비디아를 조사 대상으로 한 연방 소환·기소, 수출 통제 위반 자진신고, NT 10-Q, 재작성·내부통제 중대한 결함·감사인 사임, 이사회 조사의 황 관련 불리한 결론, 중국 유입에 엔비디아가 사전 인지·관여했다는 공식 확인 가운데 하나 (현재: 법무부 소환은 '증인' 자격이라는 익명 보도이고 법무장관은 위법 증거가 없다고 밝힘. 나머지는 보도 단계이거나 미발생 — 미충족)",
+     "SEC 공식 조사(formal order·소환), 엔비디아를 조사 대상으로 한 연방 소환·기소, 수출통제 위반 자진신고, NT 10-Q, 재작성·내부통제 중대한 결함·감사인 사임, 이사회 조사의 불리한 결론, 경영진이 판매금지 이후 출하나 중국 유입을 사전에 알았거나 관여했다는 공식 확인(청문회 증언·공시·당국 발표) 가운데 하나 (현재: NYT·로이터는 언론 보도이고, 황은 선서 진술에서 부인했으며, 10-Q·NT 10-Q 없음 — 미충족, 위험도 상승)",
      "상위 고객이 자체 ASIC 확대로 엔비디아 물량 축소를 공식화하거나, 2027년 하이퍼스케일러 합산 CAPEX 가이던스가 감소로 나오는 경우 (현재: 미충족)"
     ]
    },
    "thesis_status": "약화",
-   "thesis_status_reason": "원래 논리('AI 인프라의 사실상 독점 공급자, 고성장인데 고평가가 아님') 가운데 사업 부분은 유효하고, 6개 붕괴 조건은 하나도 충족되지 않았습니다. 지난 72시간 동안 확인한 결과는 다음과 같습니다. 10-Q는 미제출이고, 가이던스 수정과 추정치 하향은 없으며, 엔비디아를 조사 대상으로 한 공식 제재·소환도 없습니다. 새로 보도된 법무부 소환은 '증인' 자격이고 법무장관이 위법 증거가 없다고 했으므로 붕괴 조건으로 보지 않습니다. 반면 11/30 준법 강화책은 미래 위험을 줄일 뿐 과거 유통과 공시 신뢰성 문제를 풀지 못하므로 '유효'로 되돌릴 근거도 없습니다.",
+   "thesis_status_reason": "원래 논리('AI 인프라의 사실상 독점 공급자, 고성장인데 고평가가 아님') 가운데 사업 부분은 유효하고, 6개 붕괴 조건은 하나도 충족되지 않았습니다. 미해소 사안을 하나씩 점검했습니다. ① 10-Q는 12/2 EDGAR 기준 미제출이고 NT 10-Q도 없습니다(기한 12/4). ② 동남아 출하 중단(11/26)은 재개 보도가 없습니다. ③ 상하이 Blackwell 랙(11/27)은 칸나 의원이 문제 삼았지만 공식 확인은 없습니다. ④ 해싯 발언(11/29) 이후 새 규칙은 없고, 다음 고비는 러트닉 증언(12/10)입니다. ⑤ 법무부 증인 소환은 여전히 '증인' 자격 보도입니다. 새로 나온 사실은 NYT·로이터 보도와 황의 부인 진술인데, 둘 다 공식 확인이 아니어서 붕괴 조건을 충족하지 않습니다. 다만 '회사가 몰랐다'는 방어가 약해졌으므로 '유효'로 돌아갈 근거는 오히려 줄었습니다.",
    "verdict": "관찰",
-   "verdict_reason": "추가 매수 조건은 '깨끗한 10-Q'와 '주가 144달러 이하' 두 가지이고, 지금은 둘 다 충족되지 않았습니다(주가 152.55달러). 지난 72시간의 새 사실은 긍정(준법 강화책)과 부정(증인 소환 보도)이 섞여 있고, 어느 쪽도 공식 확정된 숫자 변화가 아니어서 기준 EPS·안전마진·시나리오를 바꾸지 않습니다. 주가 움직임만으로 매도하지 않으며 비중은 5%로 유지합니다. 12/3 공개 청문회와 12/4 10-Q 기한이 다음 판단 시점입니다.",
+   "verdict_reason": "추가 매수 조건은 '깨끗한 10-Q'와 '주가 144달러 이하' 두 가지이고, 지금은 둘 다 충족되지 않았습니다(주가 156.67달러). 지난 24~72시간의 새 사실은 부정 쪽입니다(판매금지 후 유입·133억달러 계약 보도). 하지만 숫자(가이던스·추정치)도, 공식 절차(공시·당국 조치)도 바뀌지 않아 기준 EPS·안전마진·시나리오는 그대로 둡니다. 주가 움직임만으로 매도하지 않으며 비중 5%를 유지합니다. 12/3 공개 청문회와 12/4 10-Q 기한에서 회사의 사전 인지가 공식 확인되거나 NT 10-Q가 나오면 즉시 '논리 붕괴'로 올립니다.",
    "conviction": 2,
    "sources": [
     {
-     "title": "SEC EDGAR NVIDIA 제출 목록(12/1 확인: 최신 11/23 Form 4·8-K Item 5.02, 10-Q·NT 10-Q 없음)",
+     "title": "SEC EDGAR NVIDIA 제출 목록(12/2 확인: 최신 11/23 Form 4·8-K, 10-Q·NT 10-Q 없음)",
      "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=&dateb=&owner=include&count=20"
     },
     {
@@ -621,104 +1107,112 @@
      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
     },
     {
+     "title": "ABC News: Nvidia CEO Jensen Huang says he doesn't believe he provided sensitive information to Alice Huang (2026-12-01)",
+     "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744"
+    },
+    {
+     "title": "Political.org: Nvidia CEO Jensen Huang Tells Congress He Didn't Compromise National Security (2026-12-01)",
+     "url": "https://political.org/2026/12/01/nvidia-ceo-jensen-huang-tells-congress-he-didnt-compromise-national-security/"
+    },
+    {
+     "title": "AI Weekly: Nvidia Shipped $800M to Megaspeed After Internal Block List (NYT 요약, 2026-12-01)",
+     "url": "https://aiweekly.co/alerts/nvidia-shipped-800m-to-megaspeed-after-internal-block-list"
+    },
+    {
+     "title": "The Outpost: Huang denies spying and chip diversion as $13.3 billion in contracts surface (Reuters·NYT 요약)",
+     "url": "https://theoutpost.ai/news-story/huang-denies-spying-and-chip-diversion-behind-closed-doors-as-13-3-billion-in-contracts-surface-34364/"
+    },
+    {
+     "title": "Benzinga: Megaspeed Recorded Billions in Restricted Nvidia AI Chip Contracts (Reuters 인용, 2026-12)",
+     "url": "https://www.benzinga.com/markets/tech/26/12/63737348/megaspeed-recorded-billions-in-restricted-nvidia-ai-chip-contracts-including-alibaba-linked-deal-report"
+    },
+    {
+     "title": "NBC News: Nvidia CEO Jensen Huang begins a week of congressional testimony",
+     "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+    },
+    {
      "title": "CNBC: Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress (2026-11-30)",
      "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html"
     },
     {
-     "title": "CNBC: Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride (2026-11-30)",
-     "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
-    },
-    {
-     "title": "CBS News: A look at the investigations involving Nvidia, Jensen Huang and Megaspeed (11/25 갱신)",
+     "title": "CBS News: A look at the investigations involving Nvidia, Jensen Huang and Megaspeed",
      "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-investigations/"
-    },
-    {
-     "title": "Al Jazeera: Nvidia touts new export control as Huang readies for US Congress hearings (2026-11-30)",
-     "url": "https://aljazeera.com/news/2026/11/30/nvidia-touts-new-export-control-as-huang-readies-for-us-congress-hearings"
     },
     {
      "title": "TechCrunch: Nvidia hits pause on chip shipments to Southeast Asia (2026-11-26)",
      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
     },
     {
-     "title": "Washington Times: Megaspeed blacklisted as DOJ leads criminal probe of Nvidia cloud partner (2026-11-24)",
-     "url": "https://www.washingtontimes.com/news/2026/nov/24/megaspeed-blacklisted-doj-leads-criminal-probe-nvidia-cloud-partner/"
-    },
-    {
      "title": "Washington Post: U.S. should tighten access to AI chips if they're in 'bad hands,' Trump adviser says (2026-11-29)",
      "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/"
     },
     {
-     "title": "FourWeekMBA: Nvidia Holds Its 10-Q After 9 Same-Day Filings; Due Dec. 4",
-     "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
-    },
-    {
-     "title": "investingLive: Bernstein halves Nvidia target to $200, the 3rd broker in 2 days to step back over Huang",
-     "url": "https://investinglive.com/stocks/bernstein-halves-nvidia-target-to-200-the-3rd-broker-in-2-days-to-step-back-over-huang/"
+     "title": "Nextgov: Commerce Department moves to close AI chip loophole (BIS 규칙, 2026-11)",
+     "url": "https://www.nextgov.com/artificial-intelligence/2026/11/commerce-department-moves-close-ai-chip-loophole/417255/"
     }
    ],
    "alert_level": "비중 재검토",
    "data_checks": [
     {
      "metric": "10-Q·NT 10-Q·새 8-K 제출 여부",
-     "dashboard_value": "직전 분석(11/30): 최신 11/23 8-K, 10-Q·NT 10-Q 없음",
-     "verified_value": "12/1 EDGAR 기준 최신 서류는 여전히 11/23 Form 4와 8-K(Item 5.02·9.01)입니다. 10-Q·NT 10-Q·새 8-K는 없습니다. 11/12 8-K(Item 5.02, 황 사임)와 11/17 8-K(Item 2.02, 실적)도 목록에서 확인했습니다. 기한은 12/4이고 NT 10-Q를 내면 12/9까지 연장됩니다.",
-     "source": "SEC EDGAR 제출 목록",
+     "dashboard_value": "직전 분석(12/1): 최신 11/23 8-K, 10-Q·NT 10-Q 없음",
+     "verified_value": "12/2 EDGAR 기준 최신 서류는 여전히 11/23 Form 4와 8-K입니다. 10-Q·NT 10-Q·새 8-K는 없습니다. 기한은 12/4이고 NT 10-Q를 내면 12/9까지 연장됩니다.",
+     "source": "SEC EDGAR 제출 목록(12/2 조회)",
      "status": "일치"
     },
     {
-     "metric": "연방 소환·제재(11/28~12/1)",
-     "dashboard_value": "직전 분석: 엔비디아 대상 공식 조치 없음, 연방 조사 대상은 메가스피드",
-     "verified_value": "CBS가 익명 소식통을 인용해 메가스피드 형사 사건 관련 법무부 '증인' 소환장을 보도했습니다(11/25 갱신). 블랜치 법무장관은 황·엔비디아의 위법 증거가 없다고 밝혔습니다. 회사 공시로는 확인되지 않았고, 조사 대상 소환이 아니어서 붕괴 조건으로 보지 않습니다. SEC 건은 계속 미확인입니다.",
-     "source": "CBS News, Washington Times(11/24)",
+     "metric": "판매금지·중국 유입 관련 신규 사실(12/1~12/2)",
+     "dashboard_value": "직전 분석: 법무부 '증인' 소환 보도, 상하이 Blackwell 랙 보도 미확정",
+     "verified_value": "NYT(12/1)는 2025년 6월 내부 판매금지 이후 2025년 7월~2026년 2월 메가스피드 말레이시아 법인에 8억달러 넘는 칩이 주로 제3자 서버업체를 거쳐 들어갔다고 보도했습니다. 로이터(12/1)는 수출통제 대상 계약 133억달러를 보도했습니다(최종 사용자·중국 유입은 입증하지 못함). 황은 12/1 선서 진술에서 위반을 부인했습니다. 회사 공시나 당국 발표는 없습니다.",
+     "source": "AI Weekly(NYT 요약), The Outpost·Benzinga(Reuters 인용), ABC News",
      "status": "확인불가"
     },
     {
-     "metric": "동남아 출하 중단·재개, 상하이 발견 후속",
-     "dashboard_value": "직전 분석: 11/26 출하 중단, 11/27 상하이 Blackwell 랙 보도",
-     "verified_value": "출하 중단은 WSJ 보도를 TechCrunch가 전한 것으로 회사 발표가 아니며, 12/1까지 재개 보도도 없습니다. 상하이 건은 2차 요약 보도마다 장비 세대가 다릅니다(Hopper급 H800·H100/H200 서버를 Aperia 경유로 추적했다는 요약도 있음). 원문 확인 전까지는 미확정으로 둡니다. 회사는 11/30 칩 추적·KYC 강화로 대응했습니다.",
-     "source": "TechCrunch(11/26), Finimize(Bloomberg 요약), CNBC(11/30)",
+     "metric": "동남아 출하 재개·추가 수출 규칙",
+     "dashboard_value": "직전 분석: 11/26 출하 중단, 해싯 발언 11/29, 새 규칙 없음",
+     "verified_value": "12/2까지 출하 재개 보도도, 새 BIS 규칙도 없습니다. 11월 중순 BIS 규칙(5개국 허가제, 90일 유예)이 그대로 적용되고, 다음 정책 고비는 러트닉 증언(12/10)입니다.",
+     "source": "Nextgov, Washington Post, TechCrunch",
      "status": "확인불가"
     },
     {
      "metric": "3분기 매출·마진·가이던스",
      "dashboard_value": "dossier 2026-10 분기 매출 null, 희석 EPS 2.70달러",
-     "verified_value": "매출 1,158억달러(전년 대비 +103%, 전분기 대비 +20%), GAAP 총마진 74.8%, GAAP 희석 EPS 2.70달러입니다. 4분기 가이던스는 매출 1,300억달러±3%, 총마진 71~72%이며 12/1까지 수정 공시는 없습니다.",
-     "source": "CFO Commentary Q3 FY27 (12/1 재확인)",
+     "verified_value": "매출 1,158억달러(전년 대비 +103%, 전분기 대비 +20%), GAAP 총마진 74.8%, GAAP 희석 EPS 2.70달러입니다. 4분기 가이던스는 1,300억달러±3%, 총마진 71~72%이며 12/2까지 수정 공시가 없습니다.",
+     "source": "CFO Commentary Q3 FY27",
      "status": "일치"
     },
     {
      "metric": "FCF 마진(TTM)",
      "dashboard_value": "27.4% (Yahoo 요약)",
-     "verified_value": "약 41.1%입니다. TTM FCF 약 1,487억달러 ÷ TTM 매출 약 3,618억달러로 계산했습니다. 3분기는 OCF 483억달러 − 설비투자 44억달러 = FCF 438억달러입니다(8-K 기준, 10-Q 미제출).",
-     "source": "CFO Commentary Q3 FY27",
+     "verified_value": "약 41.1%입니다. TTM FCF 약 1,487억달러 ÷ TTM 매출 약 3,618억달러로 계산했습니다. 3분기는 OCF 483억달러 − 설비투자 44억달러 = 438억달러입니다(8-K 기준, 10-Q 미제출).",
+     "source": "CFO Commentary Q3 FY27, dossier 분기 매출",
      "status": "불일치(수정)"
     },
     {
      "metric": "PER 기준",
-     "dashboard_value": "pe_ntm_est 9.8 / pe_current_fy 15.8 / pe_next_fy 9.2",
-     "verified_value": "판단 기준은 향후 12개월 추정 EPS 15.56달러 기준 9.8배입니다(주가 152.55달러). 참고로 FY27 기준 15.8배, FY28 기준 9.2배입니다.",
-     "source": "dossier 컨센서스(12/1)",
+     "dashboard_value": "pe_ntm_est 10.1 / pe_current_fy 16.2 / pe_next_fy 9.4",
+     "verified_value": "판단 기준은 향후 12개월 추정 EPS 15.58달러 기준 10.1배입니다(주가 156.67달러). 참고로 FY27 기준 16.2배, FY28 기준 9.4배입니다.",
+     "source": "dossier 컨센서스(12/2)",
      "status": "일치"
     }
    ],
    "verified_metrics": {
     "fcf_margin_pct": 41.1,
-    "fcf_yield_pct": 4.0,
-    "pe_ntm": 9.8,
-    "pe_basis_note": "향후 12개월 추정 EPS 15.56달러 기준 9.8배입니다(주가 152.55달러). FCF는 10-Q 미제출 상태의 8-K 실적 자료 기준입니다. 참고로 FY28 컨센서스 16.61달러 기준으로는 9.2배입니다."
+    "fcf_yield_pct": 3.9,
+    "pe_ntm": 10.1,
+    "pe_basis_note": "향후 12개월 추정 EPS 15.58달러 기준 10.1배입니다(주가 156.67달러). FCF는 10-Q 미제출 상태의 8-K 실적 자료 기준입니다. 참고로 FY28 컨센서스 16.61달러 기준으로는 9.4배입니다."
    },
    "evidence": {
     "data_verified": "검증 대기",
     "bear_case_status": "미해소",
-    "estimate_dispersion": "FY28 EPS 추정치는 최저 12.27달러, 평균 16.61달러, 최고 18.79달러로 분산이 39.2%입니다. 30일 하향은 0건이지만 출하 중단(11/26), 상하이 보도(11/27), 해싯 발언(11/29), 증인 소환 보도는 아직 추정치에 반영되지 않은 것으로 보입니다. 12월 첫 주에 하향 건수가 상향 건수를 넘는지 감시합니다.",
-    "reward_risk": "152.55달러 기준으로 기준 시나리오 +29.8%(198달러), 강세 +86.8%(285달러), 약세 −35.1%(99달러)입니다. 기준 상승률과 약세 하락률의 손익비는 약 0.85입니다. 비중 5%면 약세 시 전체 자산 손실은 약 1.8%로 한도 6% 안입니다.",
-    "conviction_basis": "10-Q 미제출로 '검증 대기'이고, 가장 강한 반대 근거(회계·공시·수출 통제 신뢰성)는 '미해소'이며, 추정치 분산도 39%로 높습니다. 법적 절차는 오히려 하나 늘었습니다(증인 소환 보도). 그래서 3으로 올릴 근거가 없습니다. 반면 엔비디아를 대상으로 한 공식 제재, 가이던스 수정, 추정치 하향이 없고, 법무장관이 위법 증거가 없다고 했으며, 회사가 준법 강화책을 내놓았으므로 1로 내리지도 않습니다. 그래서 2입니다."
+    "estimate_dispersion": "FY28 EPS 추정치는 최저 12.27달러, 평균 16.61달러, 최고 18.79달러로 분산이 39.2%입니다. 30일 하향은 0건이고 7일 +4.4%입니다. 하지만 동남아 출하 중단, 판매금지 후 유입 보도, 추가 규제 가능성은 아직 추정치에 반영되지 않은 것으로 보입니다. 최저치 12.27달러는 약세 시나리오 11달러와 가까워, 하방 시나리오가 일부 애널리스트의 실제 전망이라는 뜻입니다.",
+    "reward_risk": "156.67달러 기준으로 기준 시나리오 +26.4%(198달러), 강세 +81.9%(285달러), 약세 −36.8%(99달러)입니다. 기준 상승률과 약세 하락률의 손익비는 약 0.72로, 직전(0.85)보다 나빠졌습니다. 확률 가중(약세 35%·기준 45%·강세 20%) 기대수익은 약 +15.4%이고, 비중 5%면 약세 시 전체 자산 손실은 약 1.8%로 한도 6% 안입니다.",
+    "conviction_basis": "10-Q 미제출로 '검증 대기'이고, 가장 강한 반대 근거(수출통제·공시 신뢰성)는 '미해소'이며 12/1 보도로 더 강해졌습니다. 추정치 분산도 39%로 높아 3으로 올릴 근거가 없습니다. 반면 엔비디아를 대상으로 한 공식 제재, 가이던스 수정, 추정치 하향이 없고 황이 선서 진술에서 부인했으므로, 붕괴 조건이 공식 확인되기 전에는 1로 내리지 않습니다. 그래서 2입니다."
    },
    "decision_table": {
     "action": "추가 매수 보류",
     "buy_below": 144,
-    "price_logic": "기준 EPS 16.5달러 × 적정 PER 12배 × (1 − 안전마진 27%) = 144.5달러를 144달러로 잡았습니다. 새 공식 숫자가 없어 그대로 둡니다. 가격 조건만으로는 매수하지 않으며, '깨끗한 10-Q'도 함께 충족돼야 합니다. 10-Q가 깨끗하고 가이던스가 유지되면 안전마진을 20%로 낮춰 기준가를 158달러로 되돌립니다. 가이던스가 3% 넘게 하향되거나 실제 추가 규제가 발표되면 기준 EPS를 15.5달러로 낮춰 기준가를 약 136달러로 다시 계산합니다.",
+    "price_logic": "기준 EPS 16.5달러 × 적정 PER 12배 × (1 − 안전마진 27%) = 144.5달러를 144달러로 잡았습니다. 새 공식 숫자가 없어 그대로 둡니다. 가격 조건만으로는 매수하지 않으며, '깨끗한 10-Q'와 '청문회에서 회사의 사전 인지 미확인'도 함께 충족돼야 합니다. 이 조건이 모두 충족되고 가이던스가 유지되면 안전마진을 20%로 낮춰 기준가를 158달러로 되돌립니다. 가이던스가 3% 넘게 하향되거나 실제 추가 규제가 발표되면 기준 EPS를 15.5달러로 낮춰 기준가를 약 136달러로 다시 계산합니다.",
     "scenarios": [
      {
       "name": "약세",
@@ -726,7 +1220,7 @@
       "pe": 9,
       "price": 99,
       "horizon": "12개월",
-      "assumption": "10-Q 지연·재작성·SEC 공식 조사가 드러나거나, 법무부 증인이 조사 대상으로 바뀌거나, 중국 유입에 회사가 관여한 것이 확인되는 경우입니다. 백악관이 통제를 실제로 강화하고 동남아 수요 차단이 길어져 FY28 EPS가 약 33% 낮아지고 9배 할인이 붙습니다."
+      "assumption": "NT 10-Q·재작성·SEC 공식 조사가 나오거나, 청문회와 조사에서 판매금지 이후 출하를 회사가 알고 허용한 것으로 드러나는 경우입니다. 수출통제 처벌과 허가제 확대로 동남아 수요 차단이 길어져 FY28 EPS가 약 33% 낮아지고 9배 할인이 붙습니다."
      },
      {
       "name": "기준",
@@ -734,7 +1228,7 @@
       "pe": 12,
       "price": 198,
       "horizon": "12개월",
-      "assumption": "칩 추적·KYC 강화로 동남아 물량이 1~2분기 안에 허가를 받거나 다른 고객으로 재배분되고, 4분기 1,300억달러 부근을 달성하는 경우입니다. 다만 조사와 소송이 길어져 멀티플은 12배에 머뭅니다."
+      "assumption": "제3자 경유 물량은 회사 통제 밖이었다는 설명이 받아들여지고, 칩 추적·KYC로 동남아 물량이 1~2분기 안에 허가를 받거나 재배분되어 4분기 1,300억달러 부근을 달성하는 경우입니다. 다만 조사와 소송이 길어져 멀티플은 12배에 머뭅니다."
      },
      {
       "name": "강세",
@@ -747,19 +1241,19 @@
     ],
     "next_checks": [
      {
-      "metric": "하원 비공개 진술(12/1~12/2)·상원 은행위 공개 청문회(12/3)",
-      "threshold": "회사 차원의 수출 통제 위반이나 중국 유입에 대한 사전 인지가 확인되지 않고, 엔비디아를 조사 대상으로 한 연방 소환·기소가 없을 것",
+      "metric": "테터 법무총괄 하원 진술(12/2)·황 상원 은행위 공개 청문회(12/3)·하원 녹취록 공개",
+      "threshold": "판매금지(2025년 6월) 이후 출하를 경영진이 알고 허용했다는 사실이 확인되지 않고, 엔비디아를 조사 대상으로 한 연방 소환·기소가 없을 것",
       "date": "2026-12-03"
      },
      {
       "metric": "FY27 3분기 10-Q",
-      "threshold": "12/4 기한 안에 제출(NT 10-Q 없음), 재작성·내부통제 결함·SEC 공식 조사 기재 없음, 8-K 수치와 일치, 법무부 소환이 증인 자격으로 기재",
+      "threshold": "12/4 기한 안에 제출(NT 10-Q 없음), 재작성·내부통제 결함·SEC 공식 조사·수출통제 자진신고 기재 없음, 8-K 수치와 일치",
       "date": "2026-12-04"
      },
      {
-      "metric": "동남아 출하 재개·추가 수출 통제 규칙·FY28 EPS 수정 방향",
-      "threshold": "출하 재개 또는 영향이 4분기 가이던스의 3% 이하이고, 30일 하향 건수가 상향 건수 이하일 것",
-      "date": "2026-12-31"
+      "metric": "러트닉 상원 증언·추가 수출 규칙·동남아 출하 재개·FY28 EPS 수정 방향",
+      "threshold": "새 규칙이 없거나 영향이 4분기 가이던스의 3% 이하이고, 30일 하향 건수가 상향 건수 이하일 것",
+      "date": "2026-12-10"
      },
      {
       "metric": "FY27 4분기 실적(날짜 추정)",
@@ -769,7 +1263,7 @@
     ],
     "change_triggers": [
      {
-      "condition": "깨끗한 10-Q, 청문회에서 회사 차원의 위반 미확인, 가이던스 유지, 주가 158달러 이하가 모두 충족되면 '검증 완료'로 바꾸고 경고를 '추가 매수 중단'으로 낮춘 뒤 비중을 5%에서 7.5%까지 나눠 늘립니다.",
+      "condition": "깨끗한 10-Q, 청문회에서 회사 차원의 위반·사전 인지 미확인, 가이던스 유지, 주가 158달러 이하가 모두 충족되면 '검증 완료'로 바꾸고 경고를 '추가 매수 중단'으로 낮춘 뒤 비중을 5%에서 7.5%까지 나눠 늘립니다.",
       "new_action": "추가 매수"
      },
      {
@@ -777,11 +1271,11 @@
       "new_action": "보유"
      },
      {
-      "condition": "NT 10-Q, 재작성·내부통제 중대한 결함, SEC 공식 조사, 엔비디아를 조사 대상으로 한 연방 소환·기소, 회사의 사전 인지·관여, 4분기 가이던스 철회 또는 하단 미만 하향 가운데 하나라도 공식 확인되면 경고를 '논리 붕괴'로 올리고 남은 5%의 전량 제외를 검토합니다.",
+      "condition": "NT 10-Q, 재작성·내부통제 중대한 결함, SEC 공식 조사, 엔비디아를 조사 대상으로 한 연방 소환·기소, 수출통제 위반 자진신고, 판매금지 이후 출하나 중국 유입에 대한 경영진의 사전 인지·관여의 공식 확인, 4분기 가이던스 철회 또는 하단 미만 하향 가운데 하나라도 확인되면 경고를 '논리 붕괴'로 올리고 남은 5%의 전량 제외를 검토합니다.",
       "new_action": "축소 검토"
      },
      {
-      "condition": "실제 추가 규칙이 발표됐지만 회사가 4분기 영향을 가이던스 범위 안으로 공시하는 경우, 또는 공식 사실은 그대로이고 주가만 움직이는 경우에는 판단과 비중 5%를 유지합니다. 앞의 경우에는 기준 EPS를 다시 계산합니다.",
+      "condition": "언론 보도만 추가되고 공식 사실이 그대로인 경우, 또는 주가만 움직이는 경우에는 판단과 비중 5%를 유지합니다. 실제 추가 규칙이 나오면 기준 EPS를 다시 계산합니다.",
       "new_action": "추가 매수 보류"
      }
     ]
@@ -792,5 +1286,9 @@
   "NVDA": 5,
   "ADBE": 10
  },
- "weights_reason": "NVDA 5%: 재점검 결과 관찰·확신도 2·논리 약화·경고 '비중 재검토' 유지. 10-Q 미제출(검증 대기)과 수출통제·법무부 증인 소환 이슈가 미해소라 비중 확대 금지, 붕괴 조건 미충족이라 주가 하락만으로 축소하지 않음. 약세 −34% × 5% ≈ 전체 −1.7%로 손실 한도 안. ADBE 10%: 오늘 새 공시 없음(9/10 이후 8-K 없음, 정규 CFO 공백 지속), 확신도 3·'추가 매수 중단' 유지로 지난 비중 그대로. 약세 −26% × 10% ≈ −2.6%. 신규 후보 APP(관찰·확신도 3, 현재가가 기준 시나리오 위라 가중 기대수익 약 −7%)와 MSTR(관찰·확신도 2, 기준가 도달했으나 mNAV·USD Cash 비가격 확인 대기)는 편입 기준 미달로 0%. 나머지는 원화 현금."
+ "weights_reason": "NVDA 5% 유지: 확신도 2·논리 '약화'·경고 '비중 재검토'. 기준 +26%($198)·약세 −37%($99)로 비중 5%면 약세 시 전체 손실 약 1.8%에 그친다. 수출통제 우회 보도와 10-Q 미제출(기한 12/4)이 미해소라 늘리지 않고, 주가 하락만으로 줄이지도 않는다. ADBE 10% 유지: 확신도 3·논리 '유효'. 25/50/25 가중 기대수익 +17.3%, 약세 −27.8%(전체 손실 약 2.8%). 현재가 $223.14가 매수 기준가 $225 이하지만, 12/9 FY27 가이던스(유기 ARR ≥8%·EPS 중간값 ≥$26.5·영업이익률 ≥43%) 확인과 가격 조건이 AND라 추가 매수는 실적 후 판단한다. 신규 후보 HPE(가중 +3.5%, 약세 −42%)·MPWR(−10.5%)·MSTR(+20%이지만 확신도 2, 약세 −54%)은 편입 기준 미달이라 0%.",
+ "allocation": {
+  "equity_pct": 60,
+  "reason": "스탠스 '방어적' 상한 60%를 그대로 둔다. 실제로 기준을 통과한 종목은 보유 2종목(합계 15%)뿐이라 나머지는 원화 현금이다. 12/9 FOMC 인상 가능성과 NVDA·ADBE 이벤트(12/3 청문회, 12/4 10-Q, 12/9 실적)를 앞두고 있어 상한을 올릴 근거가 없다."
+ }
 }

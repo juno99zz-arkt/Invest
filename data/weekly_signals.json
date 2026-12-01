@@ -1,6 +1,6 @@
 {
- "built_at_kst": "2026-12-01 06:14",
- "week": "2026-12-01",
+ "built_at_kst": "2026-12-02 06:14",
+ "week": "2026-12-02",
  "universe_size": 519,
  "m1": {
   "investors": [
@@ -719,13 +719,13 @@
     "sector": "Energy",
     "sector_kr": "에너지",
     "stocks": 21,
-    "eps_revision_pct_30d": 1.21,
-    "eps_revision_pct_7d": -0.49,
+    "eps_revision_pct_30d": 1.05,
+    "eps_revision_pct_7d": -0.68,
     "upgrade_ratio": 0.7,
     "momentum": "↑상승중",
     "sparkline": [
      0.0,
-     1.66,
+     1.07,
      4.5,
      4.92,
      7.48
@@ -741,8 +741,8 @@
     "momentum": "↑상승중",
     "sparkline": [
      0.0,
-     0.17,
-     0.74,
+     0.15,
+     0.7,
      2.77,
      3.55
     ]
@@ -751,7 +751,7 @@
     "sector": "Industrials",
     "sector_kr": "산업재",
     "stocks": 80,
-    "eps_revision_pct_30d": 0.38,
+    "eps_revision_pct_30d": 0.42,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.62,
     "momentum": "→횡보",
@@ -767,16 +767,16 @@
     "sector": "Healthcare",
     "sector_kr": "헬스케어",
     "stocks": 61,
-    "eps_revision_pct_30d": 0.29,
+    "eps_revision_pct_30d": 0.18,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.57,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.01,
-     0.03,
-     0.28,
-     0.45
+     0.11,
+     0.29,
+     0.46
     ]
    },
    {
@@ -784,13 +784,13 @@
     "sector_kr": "유틸리티",
     "stocks": 31,
     "eps_revision_pct_30d": 0.11,
-    "eps_revision_pct_7d": 0.03,
+    "eps_revision_pct_7d": 0.01,
     "upgrade_ratio": 0.47,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.0,
-     -0.07,
+     -0.1,
      -0.02,
      0.07
     ]
@@ -799,32 +799,32 @@
     "sector": "Financial Services",
     "sector_kr": "금융",
     "stocks": 69,
-    "eps_revision_pct_30d": 0.07,
+    "eps_revision_pct_30d": 0.09,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.58,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     0.0,
+     0.03,
      0.11,
      0.32,
-     0.29
+     0.33
     ]
    },
    {
     "sector": "Consumer Defensive",
     "sector_kr": "필수소비재",
     "stocks": 32,
-    "eps_revision_pct_30d": 0.07,
+    "eps_revision_pct_30d": 0.08,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.4,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     -0.01,
-     -0.08,
      -0.03,
-     -0.05
+     -0.11,
+     -0.12,
+     -0.13
     ]
    },
    {
@@ -832,31 +832,31 @@
     "sector_kr": "커뮤니케이션",
     "stocks": 22,
     "eps_revision_pct_30d": -0.08,
-    "eps_revision_pct_7d": -0.05,
+    "eps_revision_pct_7d": -0.03,
     "upgrade_ratio": 0.47,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.0,
      0.09,
-     0.67,
-     0.06
+     1.05,
+     0.25
     ]
    },
    {
     "sector": "Consumer Cyclical",
     "sector_kr": "경기소비재",
     "stocks": 56,
-    "eps_revision_pct_30d": -0.49,
+    "eps_revision_pct_30d": -0.55,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.4,
-    "momentum": "→횡보",
+    "momentum": "↓하락중",
     "sparkline": [
      0.0,
      0.0,
      -0.32,
-     -1.57,
-     -1.59
+     -1.6,
+     -1.66
     ]
    },
    {
@@ -900,7 +900,7 @@
     "ticker": "SMCI",
     "name": "Super Micro Computer, Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 16,
+    "market_cap_b": 17,
     "revenue_growth_pct": 297.5,
     "earnings_growth_pct": 581.3,
     "eps_revision_30d": 24.29,
@@ -927,7 +927,7 @@
     "ticker": "DELL",
     "name": "Dell Technologies Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 209,
+    "market_cap_b": 224,
     "revenue_growth_pct": 103.4,
     "earnings_growth_pct": 286.8,
     "eps_revision_30d": 8.11,
@@ -954,7 +954,7 @@
     "ticker": "LITE",
     "name": "Lumentum Holdings Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 50,
+    "market_cap_b": 53,
     "revenue_growth_pct": 136.5,
     "earnings_growth_pct": 6980.0,
     "eps_revision_30d": 11.99,
@@ -981,7 +981,7 @@
     "ticker": "HPE",
     "name": "Hewlett Packard Enterprise Comp",
     "sector": "IT·기술",
-    "market_cap_b": 59,
+    "market_cap_b": 61,
     "revenue_growth_pct": 50.3,
     "earnings_growth_pct": 1047.2,
     "eps_revision_30d": 12.94,
@@ -1008,7 +1008,7 @@
     "ticker": "NVDA",
     "name": "NVIDIA Corporation",
     "sector": "IT·기술",
-    "market_cap_b": 3684,
+    "market_cap_b": 3783,
     "revenue_growth_pct": 103.2,
     "earnings_growth_pct": 107.7,
     "eps_revision_30d": 4.34,
@@ -1028,14 +1028,14 @@
      6.2,
      8.4
     ],
-    "next_earnings": "2026-11-17"
+    "next_earnings": "2027-02-24"
    },
    {
     "rank": 6,
     "ticker": "PSX",
     "name": "Phillips 66",
     "sector": "에너지",
-    "market_cap_b": 96,
+    "market_cap_b": 98,
     "revenue_growth_pct": 46.4,
     "earnings_growth_pct": 4299.0,
     "eps_revision_30d": 2.73,
@@ -1082,14 +1082,14 @@
      1.0,
      21.9
     ],
-    "next_earnings": "2026-11-04"
+    "next_earnings": "2027-02-24"
    },
    {
     "rank": 8,
     "ticker": "TKO",
     "name": "TKO Group Holdings, Inc.",
     "sector": "커뮤니케이션",
-    "market_cap_b": 37,
+    "market_cap_b": 38,
     "revenue_growth_pct": 21.5,
     "earnings_growth_pct": 185.9,
     "eps_revision_30d": 29.91,
@@ -1109,14 +1109,14 @@
      23.3,
      20.7
     ],
-    "next_earnings": "2026-11-04"
+    "next_earnings": "2027-02-24"
    },
    {
     "rank": 9,
     "ticker": "MPWR",
     "name": "Monolithic Power Systems, Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 64,
+    "market_cap_b": 70,
     "revenue_growth_pct": 63.1,
     "earnings_growth_pct": 47.3,
     "eps_revision_30d": 33.37,
@@ -1140,30 +1140,30 @@
    },
    {
     "rank": 10,
-    "ticker": "ALAB",
-    "name": "Astera Labs, Inc.",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 38,
-    "revenue_growth_pct": 153.7,
-    "earnings_growth_pct": 98.0,
-    "eps_revision_30d": 11.48,
-    "eps_revision_90d": 13.2,
+    "market_cap_b": 435,
+    "revenue_growth_pct": 95.9,
+    "earnings_growth_pct": 144.4,
+    "eps_revision_30d": 9.03,
+    "eps_revision_90d": 10.73,
     "up_30d": 18.0,
-    "down_30d": 0.0,
+    "down_30d": 3.0,
     "op_margin_q": [
-     24.0,
-     24.7,
-     20.1,
-     22.7,
-     30.6
+     33.3,
+     40.9,
+     46.2,
+     47.1,
+     46.9
     ],
     "eps_surprises": [
-     12.6,
-     13.5,
-     15.6,
-     10.7
+     8.6,
+     18.1,
+     18.5,
+     8.4
     ],
-    "next_earnings": "2027-02-09"
+    "next_earnings": "2027-02-01"
    }
   ]
  },
@@ -1173,12 +1173,12 @@
     "rank": 1,
     "ticker": "GILD",
     "name": "Gilead Sciences, Inc.",
-    "market_cap_b": 217.1,
+    "market_cap_b": 216.3,
     "turnaround_quarter": "이번 분기 흑자 예상",
     "trailing_eps": -3.13,
     "consensus_eps": 10.15,
     "analyst_count": 26,
-    "current_price": 175.06,
+    "current_price": 174.36,
     "projected_pe": 17.2,
     "sig_proj_pe": "yellow",
     "recent_eps": [
@@ -1190,13 +1190,13 @@
     "rank": 2,
     "ticker": "VMRK",
     "name": "Vivmark Residential",
-    "market_cap_b": 50.5,
+    "market_cap_b": 49.8,
     "turnaround_quarter": "다음 분기 흑자 예상",
     "trailing_eps": -0.15,
     "consensus_eps": 0.4,
-    "analyst_count": 20,
-    "current_price": 65.13,
-    "projected_pe": 161.9,
+    "analyst_count": 21,
+    "current_price": 64.22,
+    "projected_pe": 159.6,
     "sig_proj_pe": "red",
     "recent_eps": [
      1.0428,
@@ -1207,13 +1207,13 @@
     "rank": 3,
     "ticker": "TTWO",
     "name": "Take-Two Interactive Software, ",
-    "market_cap_b": 44.5,
+    "market_cap_b": 45.1,
     "turnaround_quarter": "이번 분기 흑자 예상",
-    "trailing_eps": -1.29,
-    "consensus_eps": 10.09,
+    "trailing_eps": -1.31,
+    "consensus_eps": 10.48,
     "analyst_count": 29,
-    "current_price": 237.61,
-    "projected_pe": 23.6,
+    "current_price": 240.78,
+    "projected_pe": 23.0,
     "sig_proj_pe": "yellow",
     "recent_eps": [
      -0.32,
@@ -1224,13 +1224,13 @@
     "rank": 4,
     "ticker": "RKLB",
     "name": "Rocket Lab Corporation",
-    "market_cap_b": 36.5,
+    "market_cap_b": 39.2,
     "turnaround_quarter": "내년 연간 흑자 예상",
     "trailing_eps": -0.37,
     "consensus_eps": 0.07,
     "analyst_count": 22,
-    "current_price": 54.27,
-    "projected_pe": 758.2,
+    "current_price": 58.19,
+    "projected_pe": 812.9,
     "sig_proj_pe": "red",
     "recent_eps": [
      -0.07,
@@ -1241,13 +1241,13 @@
     "rank": 5,
     "ticker": "MSTR",
     "name": "Strategy Inc",
-    "market_cap_b": 33.8,
+    "market_cap_b": 36.4,
     "turnaround_quarter": "이번 분기 흑자 예상",
-    "trailing_eps": -53.42,
+    "trailing_eps": -52.33,
     "consensus_eps": 17.24,
-    "analyst_count": 15,
-    "current_price": 79.55,
-    "projected_pe": 4.6,
+    "analyst_count": 16,
+    "current_price": 85.39,
+    "projected_pe": 5.0,
     "sig_proj_pe": "green",
     "recent_eps": [
      -24.45,
@@ -1258,13 +1258,13 @@
     "rank": 6,
     "ticker": "COIN",
     "name": "Coinbase Global, Inc.",
-    "market_cap_b": 27.5,
+    "market_cap_b": 29.0,
     "turnaround_quarter": "다음 분기 흑자 예상",
     "trailing_eps": -2.77,
     "consensus_eps": 2.53,
     "analyst_count": 36,
-    "current_price": 103.91,
-    "projected_pe": 41.0,
+    "current_price": 109.59,
+    "projected_pe": 43.3,
     "sig_proj_pe": "red",
     "recent_eps": [
      -1.36,
@@ -1275,13 +1275,13 @@
     "rank": 7,
     "ticker": "MOS",
     "name": "Mosaic Company (The)",
-    "market_cap_b": 6.7,
+    "market_cap_b": 6.8,
     "turnaround_quarter": "다음 분기 흑자 예상",
     "trailing_eps": -3.66,
     "consensus_eps": 1.11,
     "analyst_count": 18,
-    "current_price": 21.02,
-    "projected_pe": 19.0,
+    "current_price": 21.48,
+    "projected_pe": 19.4,
     "sig_proj_pe": "yellow",
     "recent_eps": [
      0.13,
@@ -1291,7 +1291,7 @@
   ]
  },
  "m5": {
-  "period": "2026-11-16 ~ 2026-11-30",
+  "period": "2026-11-17 ~ 2026-12-01",
   "buy": [
    {
     "ticker": "PLTR",
@@ -1309,20 +1309,20 @@
     "insider_name": "PAGLIUCA STEPHEN G",
     "title": "이사",
     "transaction": "매수",
-    "date": "2026-11-23",
-    "amount_usd": 49871574,
-    "shares": 251910,
+    "date": "2026-11-25",
+    "amount_usd": 52072868,
+    "shares": 263160,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
    {
-    "ticker": "SKYD",
-    "insider_name": "Cardinale Gerald J.",
+    "ticker": "HOOD",
+    "insider_name": "Malka Meyer",
     "title": "이사",
     "transaction": "매수",
-    "date": "2026-11-24",
-    "amount_usd": 2346669,
-    "shares": 333530,
+    "date": "2026-11-25",
+    "amount_usd": 14996970,
+    "shares": 240500,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
@@ -1349,6 +1349,17 @@
     "signal_type": "strong_bullish"
    },
    {
+    "ticker": "SKYD",
+    "insider_name": "Cardinale Gerald J.",
+    "title": "이사",
+    "transaction": "매수",
+    "date": "2026-11-24",
+    "amount_usd": 1346032,
+    "shares": 203880,
+    "signal": "장내 매수 (자기 돈으로 매수)",
+    "signal_type": "bullish"
+   },
+   {
     "ticker": "PLD",
     "insider_name": "KELLY ALFRED F JR",
     "title": "이사",
@@ -1358,6 +1369,17 @@
     "shares": 4700,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
+   },
+   {
+    "ticker": "ETN",
+    "insider_name": "Trabacchin Andrea",
+    "title": "See Remarks below.",
+    "transaction": "매수",
+    "date": "2026-11-25",
+    "amount_usd": 504256,
+    "shares": 1650,
+    "signal": "내부자 2인 동시 장내 매수 — 강한 신호",
+    "signal_type": "strong_bullish"
    },
    {
     "ticker": "BA",
@@ -1378,17 +1400,6 @@
     "date": "2026-11-19",
     "amount_usd": 383860,
     "shares": 1000,
-    "signal": "장내 매수 (자기 돈으로 매수)",
-    "signal_type": "bullish"
-   },
-   {
-    "ticker": "BRK-B",
-    "insider_name": "O'Sullivan Michael J.",
-    "title": "See Remarks",
-    "transaction": "매수",
-    "date": "2026-11-12",
-    "amount_usd": 250207,
-    "shares": 421,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
@@ -1433,8 +1444,8 @@
     "date": "2026-11-16",
     "amount_usd": 101646,
     "shares": 300,
-    "signal": "장내 매수 (자기 돈으로 매수)",
-    "signal_type": "bullish"
+    "signal": "내부자 2인 동시 장내 매수 — 강한 신호",
+    "signal_type": "strong_bullish"
    }
   ],
   "sell": [
@@ -1511,18 +1522,6 @@
     "signal_type": "neutral"
    },
    {
-    "ticker": "MSI",
-    "insider_name": "BROWN GREGORY Q",
-    "title": "Chairman and CEO",
-    "transaction": "매도",
-    "date": "2026-11-27",
-    "amount_usd": 53929705,
-    "shares_sold_pct": 50.0,
-    "plan_10b5_1": false,
-    "signal": "보유 지분의 50.0% 재량 매도 — 주의",
-    "signal_type": "bearish"
-   },
-   {
     "ticker": "APH",
     "insider_name": "WALTER LUC",
     "title": "President, HES Division",
@@ -1547,6 +1546,18 @@
     "signal_type": "bearish"
    },
    {
+    "ticker": "AAPL",
+    "insider_name": "Khan Sabih",
+    "title": "COO",
+    "transaction": "매도",
+    "date": "2026-11-25",
+    "amount_usd": 38810200,
+    "shares_sold_pct": 9.8,
+    "plan_10b5_1": false,
+    "signal": "재량 매도 (보유분 대비 소규모)",
+    "signal_type": "neutral"
+   },
+   {
     "ticker": "AMD",
     "insider_name": "Su Lisa T",
     "title": "Chair, President & CEO",
@@ -1562,10 +1573,10 @@
   "buy_tickers": [
    "BA",
    "BG",
-   "BRK-B",
    "COHR",
    "ELV",
    "ETN",
+   "HOOD",
    "PLD",
    "PLTR",
    "SKYD",
