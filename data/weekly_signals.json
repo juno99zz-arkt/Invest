@@ -1,6 +1,6 @@
 {
- "built_at_kst": "2026-12-04 06:14",
- "week": "2026-12-04",
+ "built_at_kst": "2026-12-05 06:14",
+ "week": "2026-12-05",
  "universe_size": 519,
  "m1": {
   "investors": [
@@ -716,14 +716,14 @@
     "sector": "Technology",
     "sector_kr": "IT·기술",
     "stocks": 93,
-    "eps_revision_pct_30d": 0.75,
+    "eps_revision_pct_30d": 0.61,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.7,
+    "upgrade_ratio": 0.69,
     "momentum": "↑상승중",
     "sparkline": [
      0.0,
      0.15,
-     0.74,
+     0.89,
      2.44,
      3.16
     ]
@@ -732,29 +732,29 @@
     "sector": "Industrials",
     "sector_kr": "산업재",
     "stocks": 80,
-    "eps_revision_pct_30d": 0.34,
+    "eps_revision_pct_30d": 0.32,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.62,
+    "upgrade_ratio": 0.63,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     0.01,
-     0.18,
-     0.98,
-     0.99
+     0.0,
+     0.19,
+     1.14,
+     1.17
     ]
    },
    {
     "sector": "Healthcare",
     "sector_kr": "헬스케어",
     "stocks": 61,
-    "eps_revision_pct_30d": 0.18,
+    "eps_revision_pct_30d": 0.26,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.58,
+    "upgrade_ratio": 0.59,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     0.02,
+     0.01,
      0.11,
      0.27,
      0.34
@@ -764,9 +764,9 @@
     "sector": "Utilities",
     "sector_kr": "유틸리티",
     "stocks": 31,
-    "eps_revision_pct_30d": 0.13,
+    "eps_revision_pct_30d": 0.14,
     "eps_revision_pct_7d": 0.01,
-    "upgrade_ratio": 0.5,
+    "upgrade_ratio": 0.6,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
@@ -780,14 +780,14 @@
     "sector": "Financial Services",
     "sector_kr": "금융",
     "stocks": 69,
-    "eps_revision_pct_30d": 0.07,
+    "eps_revision_pct_30d": 0.03,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.58,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     0.0,
-     0.18,
+     0.01,
+     0.23,
      0.29,
      0.24
     ]
@@ -796,15 +796,15 @@
     "sector": "Consumer Defensive",
     "sector_kr": "필수소비재",
     "stocks": 32,
-    "eps_revision_pct_30d": 0.07,
-    "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.46,
+    "eps_revision_pct_30d": -0.0,
+    "eps_revision_pct_7d": -0.0,
+    "upgrade_ratio": 0.54,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     -0.03,
-     -0.11,
-     -0.17,
+     -0.0,
+     -0.13,
+     -0.19,
      -0.21
     ]
    },
@@ -813,8 +813,8 @@
     "sector_kr": "커뮤니케이션",
     "stocks": 22,
     "eps_revision_pct_30d": -0.09,
-    "eps_revision_pct_7d": -0.01,
-    "upgrade_ratio": 0.48,
+    "eps_revision_pct_7d": -0.03,
+    "upgrade_ratio": 0.52,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
@@ -828,32 +828,16 @@
     "sector": "Consumer Cyclical",
     "sector_kr": "경기소비재",
     "stocks": 56,
-    "eps_revision_pct_30d": -0.35,
+    "eps_revision_pct_30d": -0.34,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.38,
+    "upgrade_ratio": 0.4,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      -0.0,
-     -0.59,
+     -0.61,
      -1.66,
      -1.66
-    ]
-   },
-   {
-    "sector": "Energy",
-    "sector_kr": "에너지",
-    "stocks": 21,
-    "eps_revision_pct_30d": -0.4,
-    "eps_revision_pct_7d": -0.47,
-    "upgrade_ratio": 0.69,
-    "momentum": "→횡보",
-    "sparkline": [
-     0.0,
-     1.91,
-     4.5,
-     7.48,
-     7.48
     ]
    },
    {
@@ -862,29 +846,45 @@
     "stocks": 30,
     "eps_revision_pct_30d": -0.53,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.35,
+    "upgrade_ratio": 0.38,
     "momentum": "↓하락중",
     "sparkline": [
      0.0,
      0.0,
-     -0.27,
-     -0.52,
+     -0.17,
+     -0.73,
      -0.43
+    ]
+   },
+   {
+    "sector": "Energy",
+    "sector_kr": "에너지",
+    "stocks": 21,
+    "eps_revision_pct_30d": -0.66,
+    "eps_revision_pct_7d": -0.25,
+    "upgrade_ratio": 0.63,
+    "momentum": "↓하락중",
+    "sparkline": [
+     0.0,
+     1.91,
+     4.5,
+     9.68,
+     9.68
     ]
    },
    {
     "sector": "Basic Materials",
     "sector_kr": "소재",
     "stocks": 19,
-    "eps_revision_pct_30d": -1.27,
-    "eps_revision_pct_7d": -0.09,
-    "upgrade_ratio": 0.48,
+    "eps_revision_pct_30d": -1.25,
+    "eps_revision_pct_7d": -0.01,
+    "upgrade_ratio": 0.43,
     "momentum": "↓하락중",
     "sparkline": [
      0.0,
      -0.11,
      -0.49,
-     -0.22,
+     -0.52,
      -0.76
     ]
    }
@@ -897,12 +897,12 @@
     "ticker": "SMCI",
     "name": "Super Micro Computer, Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 17,
+    "market_cap_b": 16,
     "revenue_growth_pct": 297.5,
     "earnings_growth_pct": 581.3,
     "eps_revision_30d": 24.29,
     "eps_revision_90d": 30.4,
-    "up_30d": 12.0,
+    "up_30d": 17.0,
     "down_30d": 0.0,
     "op_margin_q": [
      3.6,
@@ -924,13 +924,13 @@
     "ticker": "DELL",
     "name": "Dell Technologies Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 239,
+    "market_cap_b": 225,
     "revenue_growth_pct": 103.4,
     "earnings_growth_pct": 286.8,
     "eps_revision_30d": 8.11,
     "eps_revision_90d": 23.62,
-    "up_30d": 1.0,
-    "down_30d": 0.0,
+    "up_30d": 6.0,
+    "down_30d": 1.0,
     "op_margin_q": [
      6.4,
      8.0,
@@ -951,12 +951,12 @@
     "ticker": "LITE",
     "name": "Lumentum Holdings Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 56,
+    "market_cap_b": 52,
     "revenue_growth_pct": 136.5,
     "earnings_growth_pct": 6980.0,
     "eps_revision_30d": 3.92,
     "eps_revision_90d": 20.4,
-    "up_30d": 12.0,
+    "up_30d": 14.0,
     "down_30d": 0.0,
     "op_margin_q": [
      2.8,
@@ -978,13 +978,13 @@
     "ticker": "HPE",
     "name": "Hewlett Packard Enterprise Comp",
     "sector": "IT·기술",
-    "market_cap_b": 63,
+    "market_cap_b": 61,
     "revenue_growth_pct": 50.3,
     "earnings_growth_pct": 1047.2,
     "eps_revision_30d": 9.25,
     "eps_revision_90d": 33.58,
-    "up_30d": 3.0,
-    "down_30d": 0.0,
+    "up_30d": 5.0,
+    "down_30d": 2.0,
     "op_margin_q": [
      4.7,
      4.2,
@@ -1005,13 +1005,13 @@
     "ticker": "NVDA",
     "name": "NVIDIA Corporation",
     "sector": "IT·기술",
-    "market_cap_b": 3636,
+    "market_cap_b": 3352,
     "revenue_growth_pct": 103.2,
     "earnings_growth_pct": 107.7,
     "eps_revision_30d": 4.34,
     "eps_revision_90d": 27.74,
-    "up_30d": 7.0,
-    "down_30d": 0.0,
+    "up_30d": 38.0,
+    "down_30d": 3.0,
     "op_margin_q": [
      63.2,
      65.0,
@@ -1023,7 +1023,7 @@
      5.3,
      5.5,
      6.2,
-     8.4
+     8.3
     ],
     "next_earnings": "2027-02-24"
    },
@@ -1037,8 +1037,8 @@
     "earnings_growth_pct": 250.9,
     "eps_revision_30d": 7.79,
     "eps_revision_90d": 38.42,
-    "up_30d": 21.0,
-    "down_30d": 2.0,
+    "up_30d": 22.0,
+    "down_30d": 3.0,
     "op_margin_q": [
      31.8,
      32.1,
@@ -1059,13 +1059,13 @@
     "ticker": "TKO",
     "name": "TKO Group Holdings, Inc.",
     "sector": "커뮤니케이션",
-    "market_cap_b": 38,
+    "market_cap_b": 39,
     "revenue_growth_pct": 21.5,
     "earnings_growth_pct": 185.9,
     "eps_revision_30d": 29.29,
     "eps_revision_90d": 29.28,
-    "up_30d": 4.0,
-    "down_30d": 2.0,
+    "up_30d": 6.0,
+    "down_30d": 0.0,
     "op_margin_q": [
      15.4,
      5.5,
@@ -1086,7 +1086,7 @@
     "ticker": "MPWR",
     "name": "Monolithic Power Systems, Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 71,
+    "market_cap_b": 65,
     "revenue_growth_pct": 63.1,
     "earnings_growth_pct": 47.3,
     "eps_revision_30d": 33.37,
@@ -1113,7 +1113,7 @@
     "ticker": "PLTR",
     "name": "Palantir Technologies Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 438,
+    "market_cap_b": 429,
     "revenue_growth_pct": 95.9,
     "earnings_growth_pct": 144.4,
     "eps_revision_30d": 9.18,
@@ -1140,7 +1140,7 @@
     "ticker": "ALAB",
     "name": "Astera Labs, Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 38,
+    "market_cap_b": 35,
     "revenue_growth_pct": 153.7,
     "earnings_growth_pct": 98.0,
     "eps_revision_30d": 9.74,
@@ -1170,13 +1170,13 @@
     "rank": 1,
     "ticker": "GILD",
     "name": "Gilead Sciences, Inc.",
-    "market_cap_b": 213.1,
+    "market_cap_b": 217.0,
     "turnaround_quarter": "이번 분기 흑자 예상",
     "trailing_eps": -3.13,
     "consensus_eps": 10.15,
     "analyst_count": 26,
-    "current_price": 171.8,
-    "projected_pe": 16.9,
+    "current_price": 174.92,
+    "projected_pe": 17.2,
     "sig_proj_pe": "yellow",
     "recent_eps": [
      -6.75,
@@ -1187,13 +1187,13 @@
     "rank": 2,
     "ticker": "VMRK",
     "name": "Vivmark Residential",
-    "market_cap_b": 50.7,
+    "market_cap_b": 51.4,
     "turnaround_quarter": "다음 분기 흑자 예상",
     "trailing_eps": -0.15,
     "consensus_eps": 0.4,
     "analyst_count": 21,
-    "current_price": 65.44,
-    "projected_pe": 162.6,
+    "current_price": 66.39,
+    "projected_pe": 165.0,
     "sig_proj_pe": "red",
     "recent_eps": [
      1.0428,
@@ -1204,13 +1204,13 @@
     "rank": 3,
     "ticker": "TTWO",
     "name": "Take-Two Interactive Software, ",
-    "market_cap_b": 42.9,
+    "market_cap_b": 43.5,
     "turnaround_quarter": "이번 분기 흑자 예상",
     "trailing_eps": -1.31,
     "consensus_eps": 10.48,
     "analyst_count": 28,
-    "current_price": 229.2,
-    "projected_pe": 21.9,
+    "current_price": 232.38,
+    "projected_pe": 22.2,
     "sig_proj_pe": "yellow",
     "recent_eps": [
      -0.18,
@@ -1221,13 +1221,13 @@
     "rank": 4,
     "ticker": "RKLB",
     "name": "Rocket Lab Corporation",
-    "market_cap_b": 40.5,
+    "market_cap_b": 37.6,
     "turnaround_quarter": "내년 연간 흑자 예상",
     "trailing_eps": -0.37,
     "consensus_eps": 0.07,
     "analyst_count": 22,
-    "current_price": 60.13,
-    "projected_pe": 840.0,
+    "current_price": 55.93,
+    "projected_pe": 781.4,
     "sig_proj_pe": "red",
     "recent_eps": [
      -0.08,
@@ -1238,13 +1238,13 @@
     "rank": 5,
     "ticker": "MSTR",
     "name": "Strategy Inc",
-    "market_cap_b": 30.2,
+    "market_cap_b": 27.4,
     "turnaround_quarter": "이번 분기 흑자 예상",
     "trailing_eps": -52.33,
     "consensus_eps": 17.24,
     "analyst_count": 16,
-    "current_price": 70.96,
-    "projected_pe": 4.1,
+    "current_price": 64.4,
+    "projected_pe": 3.7,
     "sig_proj_pe": "green",
     "recent_eps": [
      -24.45,
@@ -1255,13 +1255,13 @@
     "rank": 6,
     "ticker": "COIN",
     "name": "Coinbase Global, Inc.",
-    "market_cap_b": 25.8,
+    "market_cap_b": 24.2,
     "turnaround_quarter": "다음 분기 흑자 예상",
     "trailing_eps": -2.77,
     "consensus_eps": 2.53,
     "analyst_count": 36,
-    "current_price": 97.38,
-    "projected_pe": 38.5,
+    "current_price": 91.32,
+    "projected_pe": 36.1,
     "sig_proj_pe": "red",
     "recent_eps": [
      -1.36,
@@ -1272,13 +1272,13 @@
     "rank": 7,
     "ticker": "MOS",
     "name": "Mosaic Company (The)",
-    "market_cap_b": 7.0,
+    "market_cap_b": 6.8,
     "turnaround_quarter": "다음 분기 흑자 예상",
-    "trailing_eps": -3.66,
-    "consensus_eps": 1.11,
+    "trailing_eps": -3.54,
+    "consensus_eps": 1.22,
     "analyst_count": 18,
-    "current_price": 21.88,
-    "projected_pe": 19.7,
+    "current_price": 21.4,
+    "projected_pe": 17.5,
     "sig_proj_pe": "yellow",
     "recent_eps": [
      0.13,
@@ -1288,7 +1288,7 @@
   ]
  },
  "m5": {
-  "period": "2026-11-19 ~ 2026-12-03",
+  "period": "2026-11-20 ~ 2026-12-04",
   "buy": [
    {
     "ticker": "PLTR",
@@ -1351,19 +1351,19 @@
     "title": "이사",
     "transaction": "매수",
     "date": "2026-11-24",
-    "amount_usd": 1346032,
-    "shares": 203880,
+    "amount_usd": 851188,
+    "shares": 133760,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
    {
-    "ticker": "PLD",
-    "insider_name": "KELLY ALFRED F JR",
+    "ticker": "HSIC",
+    "insider_name": "DANIEL WILLIAM K",
     "title": "이사",
     "transaction": "매수",
-    "date": "2026-11-18",
-    "amount_usd": 587350,
-    "shares": 4700,
+    "date": "2026-12-03",
+    "amount_usd": 833130,
+    "shares": 10000,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
@@ -1425,6 +1425,18 @@
   ],
   "sell": [
    {
+    "ticker": "MRNA",
+    "insider_name": "Hoge Stephen",
+    "title": "President",
+    "transaction": "매도",
+    "date": "2026-12-03",
+    "amount_usd": 220161180,
+    "shares_sold_pct": 41.1,
+    "plan_10b5_1": true,
+    "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
+    "signal_type": "neutral"
+   },
+   {
     "ticker": "CPAY",
     "insider_name": "Clarke Ronald",
     "title": "CEO & Chairman of BOD",
@@ -1434,6 +1446,18 @@
     "shares_sold_pct": 8.2,
     "plan_10b5_1": false,
     "signal": "재량 매도 (보유분 대비 소규모)",
+    "signal_type": "neutral"
+   },
+   {
+    "ticker": "PLTR",
+    "insider_name": "Sankar Shyam",
+    "title": "See Remarks",
+    "transaction": "매도",
+    "date": "2026-12-01",
+    "amount_usd": 77714429,
+    "shares_sold_pct": 25.9,
+    "plan_10b5_1": true,
+    "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
     "signal_type": "neutral"
    },
    {
@@ -1449,18 +1473,6 @@
     "signal_type": "neutral"
    },
    {
-    "ticker": "PLTR",
-    "insider_name": "Sankar Shyam",
-    "title": "See Remarks",
-    "transaction": "매도",
-    "date": "2026-11-20",
-    "amount_usd": 57531492,
-    "shares_sold_pct": 25.9,
-    "plan_10b5_1": false,
-    "signal": "보유 지분의 25.9% 재량 매도 — 주의",
-    "signal_type": "bearish"
-   },
-   {
     "ticker": "ANET",
     "insider_name": "BECHTOLSHEIM ANDREAS",
     "title": "10% 대주주",
@@ -1468,6 +1480,30 @@
     "date": "2026-11-18",
     "amount_usd": 56110513,
     "shares_sold_pct": 0.2,
+    "plan_10b5_1": true,
+    "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
+    "signal_type": "neutral"
+   },
+   {
+    "ticker": "MSI",
+    "insider_name": "BROWN GREGORY Q",
+    "title": "Chairman and CEO",
+    "transaction": "매도",
+    "date": "2026-12-01",
+    "amount_usd": 54554440,
+    "shares_sold_pct": 45.6,
+    "plan_10b5_1": false,
+    "signal": "보유 지분의 45.6% 재량 매도 — 주의",
+    "signal_type": "bearish"
+   },
+   {
+    "ticker": "ABNB",
+    "insider_name": "Chesky Brian",
+    "title": "CEO and Chairman",
+    "transaction": "매도",
+    "date": "2026-12-01",
+    "amount_usd": 44242530,
+    "shares_sold_pct": 2.3,
     "plan_10b5_1": true,
     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
     "signal_type": "neutral"
@@ -1485,6 +1521,18 @@
     "signal_type": "bearish"
    },
    {
+    "ticker": "ALAB",
+    "insider_name": "ALBA MANUEL",
+    "title": "이사",
+    "transaction": "매도",
+    "date": "2026-12-01",
+    "amount_usd": 41456977,
+    "shares_sold_pct": 45.3,
+    "plan_10b5_1": true,
+    "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
+    "signal_type": "neutral"
+   },
+   {
     "ticker": "DIS",
     "insider_name": "IGER ROBERT A",
     "title": "이사",
@@ -1495,54 +1543,6 @@
     "plan_10b5_1": false,
     "signal": "보유 지분의 58.0% 재량 매도 — 주의",
     "signal_type": "bearish"
-   },
-   {
-    "ticker": "AAPL",
-    "insider_name": "Khan Sabih",
-    "title": "COO",
-    "transaction": "매도",
-    "date": "2026-11-25",
-    "amount_usd": 38810200,
-    "shares_sold_pct": 9.8,
-    "plan_10b5_1": false,
-    "signal": "재량 매도 (보유분 대비 소규모)",
-    "signal_type": "neutral"
-   },
-   {
-    "ticker": "PANW",
-    "insider_name": "GOETZ JAMES J",
-    "title": "이사",
-    "transaction": "매도",
-    "date": "2026-11-30",
-    "amount_usd": 38225925,
-    "shares_sold_pct": 30.2,
-    "plan_10b5_1": false,
-    "signal": "보유 지분의 30.2% 재량 매도 — 주의",
-    "signal_type": "bearish"
-   },
-   {
-    "ticker": "MSI",
-    "insider_name": "BROWN GREGORY Q",
-    "title": "Chairman and CEO",
-    "transaction": "매도",
-    "date": "2026-11-30",
-    "amount_usd": 35355100,
-    "shares_sold_pct": 45.6,
-    "plan_10b5_1": false,
-    "signal": "보유 지분의 45.6% 재량 매도 — 주의",
-    "signal_type": "bearish"
-   },
-   {
-    "ticker": "GILD",
-    "insider_name": "Dickinson Andrew D",
-    "title": "Chief Financial Officer",
-    "transaction": "매도",
-    "date": "2026-12-01",
-    "amount_usd": 32924583,
-    "shares_sold_pct": 54.4,
-    "plan_10b5_1": true,
-    "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
-    "signal_type": "neutral"
    }
   ],
   "buy_tickers": [
@@ -1551,7 +1551,7 @@
    "ELV",
    "ETN",
    "HOOD",
-   "PLD",
+   "HSIC",
    "PLTR",
    "SKYD",
    "TJX",
@@ -1717,209 +1717,212 @@
  },
  "market_brief": {
   "stance": "방어적",
-  "stance_reason": "① 지수는 반등했지만 추세는 아직 돌아서지 않았다. 11/27 S&P500은 7,297.49로 주간 +5.6%(2025년 4월 이후 최대)를 기록했지만, 여전히 125일선(7,575) 아래이고 10/6 고점(7,818.93)보다 약 6.7% 낮다. 11/20(6,910.39) 조정 진입 뒤 1주일 반등만으로 바닥이 확인됐다고 보기 어렵다. ② 금리는 오히려 더 매파적으로 바뀌었다. 3분기 GDP가 3.4%에서 4.3%(연율)로 상향 수정되면서 CME FedWatch는 12/9 FOMC 인상을 거의 100% 반영하고 1월 추가 인상까지 예상한다. 성장주 멀티플에는 역풍이 이어진다. ③ 보유 종목의 비가격 위험이 그대로다. NVDA는 캘리포니아 법무장관 조사, 증권 집단소송·대표소송, 이사회 독립 조사, 12/1~3 의회 면담·청문회가 남았고, 11/19 시행된 BIS 원격 접근 규정으로 네오클라우드 수요 일부가 막혔다. ADBE는 12/9 첫 FY27 가이던스 전이다. ④ CNN 공포·탐욕 지수는 15.6에서 24.9로 올라 '극단적 공포' 안에서 회복 중이다. 10 미만 매수 가중 구간과는 거리가 멀다. 그래서 방어적 스탠스를 유지하고, 신규 매수는 검증 완료이면서 기준가 이하인 종목만 섹터 한도 안에서 분할로 한다. allocation은 따로 조정하지 않는다.",
-  "market_env": "추수감사절 주간 미국 증시는 11/23 NVDA CEO 복귀를 계기로 크게 반등했다. 11/27 단축 거래에서도 S&P500 +1.60%(7,297.49), 나스닥 +2.31%(24,129.50), 다우 +1.18%(50,774.94)로 마감했고, 주간으로는 S&P500 +5.6%, 나스닥 약 +6.7%, 다우 약 +5.5%다. 그래도 S&P500은 125일선(7,575) 아래이고, NVDA는 이번 주 급등에도 11월 −28%, 연초 대비 −21%다. 거시 쪽은 '강한 성장 + 인상 사이클'이다. 3분기 GDP 2차 추정치 4.3%와 11월 종합 PMI 54.6 모두 경기 확장을 가리키고, 시장은 12월 인상을 사실상 확정으로, 1월 추가 인상까지 반영한다. 섹터 이익 추정치(30일)는 에너지 +1.21%·IT +0.85%만 상향이고 소재·경기소비재·부동산은 하향이다. 사이클 지표는 반도체 7종목 중 4종목이 내년 EPS 둔화를 전망하고 빅테크 CapEx는 전년비 중앙값 +114%로 '투자는 확대, 이익 전망은 둔화'의 엇갈림이 이어진다. 공포·탐욕 지수는 24.9로 정크본드 수요·안전자산 수요·풋/콜이 여전히 극단적 공포다.",
-  "key_change": "이번 주 바뀐 것은 두 가지다. 첫째, 지수가 하루 반등이 아니라 주간 +5.6%로 반등했다. 지난주 7일 연속 하락의 직접 원인이던 NVDA 경영 공백이 메워졌기 때문이다. 다만 NVDA 자체는 11/23 +31.5% 뒤 상승분을 상당 부분 반납했고, 반등은 AMZN·AVGO·META 등 다른 대형 기술주로 넓어졌다. 둘째, 금리 쪽은 오히려 나빠졌다. GDP 상향 수정(3.4%→4.3%)으로 '인상 1회 뒤 멈춤' 시나리오가 약해지고 1월 추가 인상이 가격에 들어왔다. 정리하면 꼬리 위험(NVDA 경영 공백)은 줄었지만 할인율 위험(연속 인상)은 커졌다. 그래서 이번 반등은 스탠스를 바꿀 근거가 아니라, 기준가 안쪽 종목을 선별할 기회 정도로 본다.",
+  "stance_reason": "① 추세가 다시 꺾였다. 12/4 나스닥은 OpenAI 4분기 매출이 내부 목표에 못 미친다는 WSJ 보도로 −2.4% 하락했고, S&P500(7,297)은 여전히 125일선(7,570) 아래다. CNN 공포·탐욕 지수는 하루 만에 47.1에서 39.8로 내려왔고, 시장 모멘텀 항목은 8.8(극단적 공포)이다. 다만 최근 5일 최저가 30이라 10 미만 매수 가중 구간과는 거리가 멀다. ② 금리는 여전히 역풍이다. 11월 고용이 −6,000명으로 예상 밖 감소했는데도 12/8~9 FOMC에서 인상이 유력하다는 전망(Reuters·OECD)이 유지되고, 2027년 두 차례 추가 인상까지 거론된다. CCC 등급 정크본드 금리는 18%를 넘었다. ③ 이익 추정치는 아직 버틴다. IT·기술 섹터 30일 EPS 수정률은 +0.61%(상승중)이고 빅테크 CapEx 중앙값은 전년 대비 +114%다. 그러나 반도체 7종목 중 3종목이 내년 EPS 둔화를 예상하고 강세장 신호는 '주의'다. ④ 보유 종목의 비가격 위험이 커졌다. NVDA는 10-Q 제출 기한(12/4)을 넘길 수 있다는 보도와 의회 청문회 후폭풍이 겹쳤고, ADBE는 12/9 첫 FY27 가이던스를 앞뒀다. 그래서 방어적 스탠스를 유지하고 allocation 은 조정하지 않는다. 신규 매수는 '검증 완료'이면서 기준가 이하인 종목만 섹터 한도 안에서 분할로 한다.",
+  "market_env": "시장은 '금리 인상 + AI 수요 의심'이 동시에 작동하는 국면이다. 연준은 9월 인상 뒤 10월 동결했고, 12/9 결정에서 추가 인상이 유력하다. 11월 고용이 6,000명 감소로 돌아섰지만 시장은 인플레이션을 우선하는 연준의 태도가 바뀌지 않는다고 본다. 12/4 금요일 나스닥은 −2.4%로 AI 체인(칩·네오클라우드·오라클)이 동반 급락했고, 오라클은 부채 우려로 2001년 이후 최악의 해를 향하고 있다. 신용시장에서는 CCC 등급 금리가 18%를 넘어 저신용 스트레스가 커졌고, 비트코인은 2년 만에 5만달러 아래로 내려가 암호자산 관련주가 크게 흔들렸다. 섹터 이익 추정치는 IT(+0.61%)만 상향 중이고 에너지·소재·부동산은 하향 중이다.",
+  "key_change": "이번 주 핵심 변화는 AI 수요 의심이 '한 번의 보도'에서 '반복 확인'으로 바뀐 것이다. 10월 OpenAI 연환산 매출 보도에 이어 4분기 매출도 내부 목표에 못 미친다는 WSJ 보도가 나오면서 네오클라우드·칩·오라클이 다시 급락했다. 같은 날 NVDA는 10-Q 제출 지연 가능성 보도로 공시 신뢰 문제가 새로 부각됐다. 그 결과 AI 인프라 체인은 실적 숫자보다 '고객사 자금 조달과 공시 신뢰'에 주가가 묶이는 구간에 들어섰다. 여기에 비트코인 5만달러 이탈로 MSTR 의 평균 매입가(약 7만5천달러)와 시세 차이가 크게 벌어졌다. 다음 주에는 FOMC·브로드컴·어도비 실적이 같은 날(12/9) 몰려 있어 변동성이 한 번 더 커질 수 있다.",
   "next_events": [
    {
-    "date": "2026-11-29",
-    "event": "OPEC+ 장관급 회의 — 2027년 생산 체계 결정. 유가·정제마진 방향과 APA 등 에너지 후보의 이익 전망에 영향"
-   },
-   {
-    "date": "2026-11-30",
-    "event": "MSCI 지수 리밸런싱 적용(장 마감 기준) — MSTR 제외에 따른 패시브 매도. 같은 날 MSTR 주간 8-K(BTC 매입·STRC 재매입), 사이버먼데이"
-   },
-   {
-    "date": "2026-12-01",
-    "event": "ADBE 새 CEO(아닐 차크라바르티) 취임 / 젠슨 황 하원 3개 위원회 비공개 면담(12/1~2, 중국 칩 유출·Megaspeed 관련)"
-   },
-   {
-    "date": "2026-12-02",
-    "event": "Salesforce FY27 3분기 실적(장 마감 후) — AI 시대 SaaS 수요와 가격 결정력, ADBE 가이던스의 선행 참고. NVDA 법무총괄 하원 면담"
-   },
-   {
-    "date": "2026-12-03",
-    "event": "젠슨 황 상원 은행위원회 공개 청문회 — 지배구조·수출통제 질의, NVDA 변동성 이벤트"
-   },
-   {
-    "date": "2026-12-04",
-    "event": "미국 11월 고용보고서(오전 8:30 ET) — 12월 인상 폭과 1월 추가 인상 여부의 마지막 핵심 지표 / NVDA 10-Q 제출 여부 확인"
-   },
-   {
     "date": "2026-12-08~09",
-    "event": "FOMC(12/9 결정, 25bp 인상 거의 100% 반영)·점도표 — 2027년 인상 경로"
+    "event": "FOMC(12/9 결정·경제전망 SEP) — 인상 폭과 2027년 점도표가 성장주 할인율을 결정"
    },
    {
     "date": "2026-12-09",
-    "event": "ADBE FY26 4분기 실적·첫 FY27 가이던스(장 마감 후, 한국 12/10 오전) — 보유 논리의 분기점"
+    "event": "어도비 4분기·FY26 실적과 첫 FY27 가이던스(보유 ADBE) — ARR 성장 8%·EPS 25달러 기준선 확인"
+   },
+   {
+    "date": "2026-12-09",
+    "event": "브로드컴 4분기 실적 — AI ASIC 수요와 하이퍼스케일러 주문 강도 확인 (NVDA 대체 위험)"
+   },
+   {
+    "date": "2026-12-09 전후",
+    "event": "NVDA 10-Q 제출 여부 — 기한(12/4) 후 연장 신청 시 5일 유예, 추가 위험 요인·회계 관련 문구 확인"
+   },
+   {
+    "date": "2026-12-10(예정)",
+    "event": "미국 11월 CPI — 인상 사이클 지속 여부를 가를 물가 확인"
+   },
+   {
+    "date": "2026-12-10~14(미확정)",
+    "event": "오라클 FY27 2분기 실적 — OpenAI 관련 수주잔고·부채 조달·데이터센터 CapEx 확인"
+   },
+   {
+    "date": "2026-12-17",
+    "event": "마이크론 FY27 1분기 실적 — AI 메모리 수요와 가격 확인"
+   },
+   {
+    "date": "2026-12-18",
+    "event": "12월 옵션·선물 동시 만기(쿼드러플 위칭) — 지수 변동성 확대 가능"
    }
   ],
   "news": [
    {
-    "title": "NVDA 8-K: 경영진·이사 변경",
-    "source": "SEC EDGAR (기업 공시)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-    "published": "2026-11-23",
-    "kind": "공시",
-    "summary": "NVDA가 11/23 8-K로 젠슨 황의 CEO·이사 복귀를 공시했고 주가는 하루 +31.5% 올랐다. 리더십 공백은 메워졌지만 회계·수출통제·지배구조 조사는 그대로다.",
-    "insight": "NVDA 원래 논리(AI 인프라 독점 공급·고성장 비고평가)의 사업 가정은 그대로이고, '약화'의 근거(10-Q 미제출·조사 미해소)도 이 공시로 풀리지 않았다. 확신도·경고 단계를 바꿀 사건이 아니다.",
-    "fact": "NVDA는 11/23 Item 5.02 8-K로 경영진·이사 변경을 공시했다. 이사회가 젠슨 황을 CEO·사장·이사로 복귀시킨 내용이고, 주가는 그날 하루 +31.5%(165.05달러) 올랐다.",
-    "interpretation": "리더십 공백이라는 꼬리 위험은 공식 공시로 해소됐다. 하지만 복귀는 조사 결과가 아니라 정치적 결정이어서 회계·수출통제·지배구조 조사는 그대로 남는다.",
-    "thesis_impact": "변화 없음",
-    "stars": 4,
+    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+    "source": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "published": "2026-12-04",
+    "kind": "뉴스",
+    "summary": "엔비디아가 12/4 10-Q 제출 기한을 넘길 수 있다는 보도에 주가가 하락했다. 연장은 가능하지만 회계 감시가 커질 수 있어, 숫자보다 공시 신뢰가 할인 요인이 됐다.",
+    "insight": "NVDA 편입 논리의 전제인 '검증 가능한 실적'이 흔들린다. 10-Q가 나와 재무제표와 위험 요인이 확인되기 전까지 '검증 대기'를 유지하고, 기준가 도달만으로 추가 매수하지 않는다.",
+    "fact": "MarketWatch는 엔비디아가 12/4인 분기보고서(10-Q) 제출 기한을 지키지 못할 수 있다는 보도에 주가가 하락했다고 전했다. SEC 규정상 연장 신청은 가능하지만, 연장하면 회계에 대한 감시가 더 커질 수 있다는 전문가 의견이 함께 실렸다.",
+    "interpretation": "평소 실적 발표 당일 10-Q를 내던 회사가 기한까지 미룬다는 것은 내부 조사·추가 위험 공시를 정리 중이라는 신호로 읽힌다. 숫자 자체보다 공시 신뢰가 주가 할인 요인이 됐다.",
+    "thesis_impact": "약화",
+    "stars": 5,
     "tickers": [
      "NVDA"
     ]
    },
    {
-    "title": "Nvidia's billion-dollar board bet: Who's protected as lawsuits mount?",
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
     "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/25/nvidias-billion-dollar-board-bet-whos-protected-as-lawsuits-mount.html",
-    "published": "2026-11-27",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "published": "2026-12-04",
     "kind": "뉴스",
-    "summary": "캘리포니아 법무장관 조사, 증권 집단소송·대표소송, 이사회 독립 조사가 동시에 진행 중이다. CEO 복귀와 별개로 NVDA 공시 신뢰성 위험은 수 분기 이어질 수 있다.",
-    "insight": "NVDA의 '검증 대기'와 '반대 근거 미해소'를 연장하는 사실이다. 소송은 주장 단계지만 10-Q의 우발채무·내부통제 공시 내용이 확신도 회복의 전제 조건이 됐다.",
-    "fact": "캘리포니아 법무장관이 NVDA의 투자자 오도 여부를 조사하고 있다. 11/9 증권 집단소송(2025-10-09~2026-11-08 매수자 대상)과 11/11 대표소송(약 20억달러 내부자 매도 주장)이 제기됐고, 11/8 시작된 이사회 독립 조사도 진행 중이다.",
-    "interpretation": "리더십이 돌아왔어도 법적 절차는 이제 시작 단계다. 공시 신뢰성 문제는 수 분기에 걸쳐 헤드라인 위험으로 남는다.",
-    "thesis_impact": "약화",
-    "stars": 4,
-    "tickers": [
-     "NVDA"
-    ]
-   },
-   {
-    "title": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs, sources say",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
-    "published": "2026-11-26",
-    "kind": "뉴스",
-    "summary": "BIS의 새 원격 접근 규정(11/19 시행)으로 중국계 임차 고객을 둔 네오클라우드가 NVDA 칩을 살 수 없게 됐다. 규제가 우회 수요까지 막기 시작했다는 뜻이다.",
-    "insight": "NVDA의 데이터센터 수요 가정 중 '중국 외 지역을 통한 간접 수요'가 줄어든다. 금액은 공개되지 않았지만, 직전에 확인된 동남아 출하 중단과 같은 방향이라 FY28 EPS 하단(12.27달러) 쪽 위험이 커진다.",
-    "fact": "미 상무부 BIS가 11/16 발표하고 11/19 시행한 잠정 최종 규정은 중국 기업이 해외 데이터센터의 첨단 미국 GPU를 원격으로 임차하는 경로를 막는다. 칩 판매사들은 중국계 임차 고객에게 용량을 빌려주는 네오클라우드에는 NVDA 칩을 공급하지 않겠다고 통보했다.",
-    "interpretation": "그동안 우회 수요로 남아 있던 중국계 원격 수요가 공식적으로 막혔다. 원래 중국 고객용이던 GPU는 새 구매자를 찾아야 해 네오클라우드 투자 심리에 부담이다.",
-    "thesis_impact": "약화",
-    "stars": 4,
-    "tickers": [
-     "NVDA",
-     "HPE"
-    ]
-   },
-   {
-    "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-    "source": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
-    "published": "2026-11-27",
-    "kind": "뉴스",
-    "summary": "3분기 GDP가 4.3%로 상향 수정돼 연준의 12월 인상이 사실상 확정되고 1월 추가 인상까지 가격에 들어왔다. 성장주 할인율 위험이 커졌다.",
-    "insight": "고PER 성장주보다는 저PER·고FCF 종목이 상대적으로 유리하다. ADBE(향후 12개월 PER 약 8배)는 멀티플 방어력이 있지만, NVDA·KEYS·VRT처럼 성장 기대가 반영된 AI 체인은 멀티플 압박이 이어진다.",
-    "fact": "11/25 발표된 3분기 GDP 2차 추정치는 연율 4.3%로 속보치 3.4%에서 0.9%p 올랐다. 트럼프 대통령은 '기록적 오류'라며 조사를 요구했지만, 이 수정폭은 1990년 이후 공동 16위로 이례적인 수준은 아니다. CME FedWatch는 12월 인상을 거의 100%, 1월 추가 인상까지 반영한다.",
-    "interpretation": "경기가 강해 연준이 연속 인상할 명분이 커졌다. 지난주까지 '12월 한 번'이던 시장 기대가 '12월+1월'로 옮겨가 할인율 위험이 커졌다.",
+    "summary": "OpenAI 4분기 매출이 내부 목표에 못 미친다는 WSJ 보도로 칩·네오클라우드가 급락하고 나스닥은 −2.4% 마감했다. AI 수요 숫자 미달이 반복되며 AI 체인 할인율이 높아졌다.",
+    "insight": "NVDA의 '하이퍼스케일러·AI 랩 CapEx 지속' 가정과 VRT의 '데이터센터 전력·냉각 수주 지속' 가정이 동시에 시험대에 올랐다. 다만 2027 CapEx 가이던스 감소는 아직 공식화되지 않아 붕괴 조건은 아니다.",
+    "fact": "WSJ는 OpenAI가 4분기 매출이 내부 목표에 못 미치고 있다고 보도했고, 이 보도로 네오클라우드와 칩 종목이 급락했다. 같은 날 나스닥은 −2.4%로 마감했다.",
+    "interpretation": "10월 연환산 매출 보도에 이은 두 번째 '수요 숫자 미달' 신호다. AI 인프라 투자의 최종 수요처가 자금 조달·IPO 일정에 쫓기고 있다는 뜻이어서 AI 체인 전체의 할인율이 올라간다.",
     "thesis_impact": "약화",
     "stars": 5,
     "tickers": [
      "NVDA",
-     "ADBE",
-     "KEYS"
+     "VRT",
+     "ORCL",
+     "MU"
     ]
    },
    {
-    "title": "U.S. Stocks Close Sharply Higher in Shortened Black Friday Session and Post Big Weekly Gains",
-    "source": "JBizNews",
-    "url": "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/",
-    "published": "2026-11-27",
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "published": "2026-12-04",
     "kind": "뉴스",
-    "summary": "S&P500이 주간 +5.6%로 2025년 4월 이후 최대 상승을 기록했지만 여전히 125일선 아래다. 연휴 주간의 얇은 거래 속 반등이라 추세 전환으로 보기엔 이르다.",
-    "insight": "가격만 바뀌었고 보유·후보 종목의 이익 가정은 바뀌지 않았다. ASML(1,325.82달러 ≤ 1,395달러)·KEYS(278.74달러 ≤ 280달러)는 아직 기준가 안쪽이고, VRT·APP·FIX는 기준가에서 더 멀어졌다.",
-    "fact": "11/27 단축 거래에서 S&P500 +1.60%(7,297.49), 나스닥 +2.31%(24,129.50), 다우 +1.18%(50,774.94)로 마감했다. 주간으로는 S&P500 +5.6%로 2025년 4월 이후 최대 상승이고, 필라델피아 반도체지수는 이날 약 +4.7% 올랐다.",
-    "interpretation": "조정 진입(11/20) 뒤 1주일 만에 낙폭의 상당 부분을 되찾았다. 하지만 지수는 125일선(7,575) 아래이고 거래량이 얇은 연휴 주간이라 추세 전환 신호로는 약하다.",
+    "summary": "비트코인이 양자 보안 우려로 2년 만에 5만달러 아래로 내려갔고 하루 40억달러 실현 손실이 났다. 비트코인 보유 기업의 자본 조달 여력이 줄어든다.",
+    "insight": "MSTR의 순자산가치는 비트코인 가격에 거의 1:1로 연동되고, 평균 매입가(약 7만5천달러)를 크게 밑돌게 됐다. CRCL은 스테이블코인 준비금 이자 모델이라 직접 영향은 작지만 암호자산 심리 악화는 부담이다.",
+    "fact": "비트코인이 2년 만에 처음으로 5만달러 아래로 내려갔다. 양자컴퓨터·AI가 암호를 깰 수 있다는 우려가 계기였고, Glassnode는 보유자들이 하루 40억달러의 실현 손실을 낸 '사상 최대 항복일'이라고 집계했다.",
+    "interpretation": "하락이 실적 뉴스가 아니라 기술 위험 서사로 촉발됐다는 점에서 단기 반등이 와도 할인 요인이 남는다. 레버리지로 비트코인을 보유한 기업의 자본 조달 여력이 직접 줄어든다.",
+    "thesis_impact": "약화",
+    "stars": 4,
+    "tickers": [
+     "MSTR",
+     "CRCL"
+    ]
+   },
+   {
+    "title": "MSTR 8-K: 공정공시(IR 자료) · 기타 중요 사항",
+    "source": "SEC EDGAR (기업 공시)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+    "published": "2026-11-30",
+    "kind": "공시",
+    "summary": "MSTR이 11/23~29 약 1,195 BTC를 추가 매입해 누적 852,500 BTC(평균 약 7만5천달러)를 공시했다. 비트코인 5만달러 이탈로 보유분 전체가 평가손 구간이다.",
+    "insight": "MSTR은 '보통주 발행 → 비트코인 매입' 구조가 주가가 순자산가치 근처일 때 희석만 키운다. 매수 기준가 도달은 가격 조건일 뿐이며, 비트코인 가격·mNAV·우선주 배당 부담을 함께 재확인해야 한다.",
+    "fact": "Strategy(MSTR)는 11/30 8-K에서 11/23~29 약 1,195 BTC를 약 7,150만달러에 매입해 누적 보유량이 852,500 BTC(평균 매입가 약 7만5,424달러)라고 공시했다. 매입 자금 일부는 보통주(ATM) 매각 대금이었다.",
+    "interpretation": "비트코인이 6만달러 부근일 때도 매입을 이어갔지만 규모는 작아졌고, 이후 5만달러 아래로 내려가면서 보유분 전체가 평가손 구간에 들어갔다.",
+    "thesis_impact": "약화",
+    "stars": 4,
+    "tickers": [
+     "MSTR"
+    ]
+   },
+   {
+    "title": "Fed rate hike seen next week, with two on tap in 2027",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+    "published": "2026-12-04",
+    "kind": "뉴스",
+    "summary": "연준의 12월 인상과 2027년 두 차례 추가 인상이 예상된다. 고용 둔화에도 인상 경로가 유지되면 성장주 멀티플 회복은 늦어진다.",
+    "insight": "선행 PER이 낮은 NVDA·ADBE는 멀티플 추가 압축 여지가 상대적으로 작지만, VRT·FIX·EME 같은 고멀티플 AI 인프라 산업재는 할인율 상승에 더 민감하다.",
+    "fact": "Reuters는 연준이 다음 주(12/8~9) 금리를 인상하고 2027년에도 두 차례 더 올릴 것으로 예상된다고 전했다. OECD도 같은 날 연준이 12월과 2027년 초 인상할 것으로 내다봤다.",
+    "interpretation": "고용 둔화에도 인상 경로가 유지되면 성장주 멀티플 회복은 늦어진다. 시장이 이미 12월 인상을 반영했으므로 관건은 2027년 점도표다.",
+    "thesis_impact": "약화",
+    "stars": 4,
+    "tickers": [
+     "SPY",
+     "QQQ",
+     "TLT"
+    ]
+   },
+   {
+    "title": "Here’s What the November Jobs Report Says About the US Labor Market",
+    "source": "Investopedia",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXEwcGsxSkNidHdvT19RVTBvZTU2RXJaeDU1T29qOGpEd2VZcVhTODVSWDFWMGpJcUthVzVVdlZpV1Z5NGptRFJYRGNldlNGaU56NmRjUFV6RWwyX2FMamlYaVlMSUo1SkpNVnpndkVrYkhIUkVMdlEybDZ2RFYtN2oxMVRJNmZoVGVSODZoVGNoM3dyTVl4cGFaLXFpdUhuTXlHXzdESVU?oc=5",
+    "published": "2026-12-04",
+    "kind": "뉴스",
+    "summary": "11월 고용이 6,000명 감소로 예상 밖 마이너스였지만 실업률은 내렸다. 연준의 물가 우선 기조를 바꿀 정도는 아니라는 해석이 우세하다.",
+    "insight": "경기 둔화가 이어지면 2027년 인상 경로가 짧아질 수 있어 금리 측면에서는 성장주에 중장기적으로 도움이 된다. 다만 광고·소비 경기에 민감한 APP·ADBE의 신규 고객 성장에는 부담이다.",
+    "fact": "11월 비농업 고용이 6,000명 감소해 예상 밖 마이너스를 기록했다. 실업률은 소폭 내렸고, 10년물 국채 금리는 발표 뒤 하락했다.",
+    "interpretation": "'적게 뽑고 적게 자르는' 노동시장이 감소로 넘어가는 첫 신호지만, 실업률이 내려 연준이 물가 대응을 멈출 근거로는 부족하다는 해석이 우세하다.",
     "thesis_impact": "변화 없음",
     "stars": 3,
     "tickers": [
      "SPY",
-     "QQQ",
-     "SMH"
+     "TLT"
     ]
    },
    {
-    "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
+    "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
     "source": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-    "published": "2026-11-27",
+    "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+    "published": "2026-12-04",
     "kind": "뉴스",
-    "summary": "NVDA는 CEO 복귀 랠리에도 11월 −28%, 연초 대비 −21%다. 시장은 경영 공백보다 조사·규제 위험을 더 길게 할인하고 있다.",
-    "insight": "NVDA는 FY28 EPS 컨센서스 기준 약 9배로 싸지만, 지금 할인의 원인이 이익이 아니라 신뢰라서 밸류에이션만으로 추가 매수할 근거는 아니다. 오늘 재점검에서 수출통제 집행 위험을 반영해 buy_below를 148달러에서 144달러로 내렸고, 현재가 150.49달러는 그보다 위다.",
-    "fact": "MarketWatch는 NVDA가 이번 주 급등했지만 11월 한 달 약 −28%, 연초 대비 약 −21%라고 전했다.",
-    "interpretation": "CEO 복귀 반등이 11월 낙폭을 되돌리지 못했다. 시장이 '경영 공백'보다 '조사·규제 위험'을 더 오래 할인하고 있다는 뜻이다.",
+    "summary": "OpenAI 성장 의문으로 오라클 주식·회사채가 함께 약세다. 차입으로 AI 데이터센터를 짓는 기업의 신용 위험이 공급망 수주 위험으로 번질 수 있다.",
+    "insight": "VRT(전력·냉각)와 NVDA의 수주는 결국 오라클·네오클라우드 같은 차입 의존 고객의 조달 능력에 달려 있다. 12월 중순 오라클 실적의 CapEx·부채 계획이 확인 대상이다.",
+    "fact": "오라클 주가가 2001년 이후 최악의 해를 향해 하락하고 있다. OpenAI 성장 경로에 대한 새 의문이 주식과 회사채 시장 모두에 부담이 되고 있다.",
+    "interpretation": "AI 데이터센터를 부채로 짓는 기업의 신용 위험이 주가와 채권에 같이 반영되기 시작했다. 고객사 자금 조달이 막히면 장비·전력 공급망 수주가 늦어질 수 있다.",
+    "thesis_impact": "약화",
+    "stars": 4,
+    "tickers": [
+     "ORCL",
+     "NVDA",
+     "VRT"
+    ]
+   },
+   {
+    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+    "published": "2026-12-04",
+    "kind": "뉴스",
+    "summary": "CCC 이하 정크본드 금리가 18%를 넘어 저신용 스트레스가 커졌다. 차입 의존 기업부터 조달 비용이 급등하는 경로다.",
+    "insight": "후보·보유 종목(NVDA·ADBE·VRT·KEYS 등)은 순현금이거나 차입이 적어 직접 영향은 작다. MSTR처럼 전환사채·우선주로 자금을 조달하는 구조는 조달 비용 상승에 노출된다.",
+    "fact": "CCC 이하 등급 정크본드 금리가 18%를 넘었고 스프레드가 넓어지고 있다. 반면 BB 등급은 상대적으로 견조하다.",
+    "interpretation": "신용 스트레스가 저신용 기업에 집중되고 있다. 금리 인상기에 차입 의존도가 높은 기업부터 자금 조달 비용이 급등하는 전형적 경로다.",
     "thesis_impact": "변화 없음",
     "stars": 3,
     "tickers": [
-     "NVDA"
+     "HYG",
+     "MSTR"
     ]
    },
    {
-    "title": "KEYS 8-K: 실적 발표",
-    "source": "SEC EDGAR (기업 공시)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1601046/000160104626000040/keys-20261119.htm",
-    "published": "2026-11-19",
-    "kind": "공시",
-    "summary": "KEYS가 수주 +53%와 컨센서스를 웃도는 1분기 가이던스를 공시했다. 편입 조건은 충족하지만 IT 섹터 2종목 한도로 편입은 보류 중이다.",
-    "insight": "KEYS는 '편입 적합'·확신도 4이고 현재가 278.74달러가 기준가 280달러 이하다. 하지만 IT·기술 섹터 보유가 이미 2종목(NVDA·ADBE)이라 섹터당 2종목 한도 때문에 실제 편입은 막혀 있다. 한도가 풀리거나 교체 조건이 생기면 1순위 후보다.",
-    "fact": "KEYS는 11/19 8-K(Item 2.02)로 FY26 4분기 실적을 공시했다. 매출 19.9억달러(+41%), 수주 23.4억달러(+53%, book-to-bill 1.17), non-GAAP EPS 3.61달러이고, FY27 1분기 EPS 가이던스는 3.63~3.69달러로 컨센서스(약 3.25달러)를 웃돈다.",
-    "interpretation": "AI 유선·데이터센터 계측 수요가 수주로 확인됐고, 가이던스가 컨센서스를 크게 넘어 추정치 상향 여지가 남아 있다.",
-    "thesis_impact": "강화",
-    "stars": 3,
-    "tickers": [
-     "KEYS"
-    ]
-   },
-   {
-    "title": "HPE 8-K: 실적 발표 · 공정공시(IR 자료)",
-    "source": "SEC EDGAR (기업 공시)",
-    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/hpe-20261123.htm",
-    "published": "2026-11-23",
-    "kind": "공시",
-    "summary": "HPE는 FY26 4분기 실적과 FY27 가이던스 상향을 발표했지만, Cloud & AI 마진 하락도 함께 예고했다. 싸지만 정점 이익 위험이 풀리지 않았다.",
-    "insight": "HPE는 가이던스 기준 PER 약 7.7배로 싸지만, 회사가 직접 마진 하락을 예고해 '관찰' 판단이 바뀌지 않는다. 현재가 42.76달러는 기준가 37달러보다 15.6% 높다.",
-    "fact": "HPE는 11/23 8-K(Item 2.02)로 FY26 4분기 실적을 공시했다. 매출 +50%, non-GAAP EPS 1.43달러(가이던스 상단 1.30달러 상회)였고, FY27 EPS 가이던스는 5.05~5.35달러, FCF 55억달러 이상이다. 회사는 Cloud & AI 영업이익률이 18.4%에서 약 14%로 내려간다고 밝혔다.",
-    "interpretation": "AI 서버·Juniper 통합으로 외형은 크게 늘었지만, 이익의 상당 부분이 메모리 판가 전가에서 나와 정점 이익 논쟁이 남는다.",
+    "title": "AirTrunk To Invest $20B In Japan AI Data Centers By 2029",
+    "source": "Forbes Middle East",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWXhOTHljMjMxM0ZIaFNkbnFNaGt0SkNBcU02S0xiY2JSdUVGNjBscVljVlZCdXc1R0JhbmZrLUV1elFnb0lpRkc2d3FSQlVVWmtPYUNvT3d3dkFDQWktckZKTFRRS1V2TVNDeVZTUVVKeVRORTl3LUxQRGtyY0JKRTVTSURfRC1lVVpKOTJpeXdJM3JtbnMyX243OVNrM3JmZGd2WGpWZkJ5ZXZ6NTEzWW1GSERoUEVvN3ROWlhrWVluWHBLM1hTYlU0Z3poMTN4Tm00Y1RYa3NaRl90MWdCdlF3?oc=5",
+    "published": "2026-12-04",
+    "kind": "뉴스",
+    "summary": "AirTrunk가 2029년까지 일본 AI 데이터센터에 200억달러를 투자한다. 미국 밖 AI 인프라 투자가 이어져 전력·냉각 수요가 분산된다.",
+    "insight": "VRT의 아시아·태평양 수주 기반에는 우호적이지만, 미국 AI 고객의 자금 조달 위험을 상쇄할 규모는 아니다.",
+    "fact": "AirTrunk가 2029년까지 일본 AI 데이터센터에 200억달러를 투자한다고 밝혔다.",
+    "interpretation": "미국 하이퍼스케일러 밖에서도 AI 데이터센터 투자가 이어지고 있어 전력·냉각 장비 수요의 지역 분산이 진행된다.",
     "thesis_impact": "변화 없음",
     "stars": 2,
     "tickers": [
-     "HPE"
+     "VRT"
     ]
    },
    {
-    "title": "Adobe Suffers Early Loss in 'Firefly Foundry' Trademark Dispute",
-    "source": "Bloomberg Law",
-    "url": "https://news.bloomberglaw.com/ip-law/adobe-suffers-early-loss-in-firefly-foundry-trademark-dispute",
-    "published": "2026-11-17",
+    "title": "Vanguard Economists See Modest Returns (Only 5% to 8%) for U.S. Stocks in 3 to 5 Years",
+    "source": "Nasdaq",
+    "url": "https://www.nasdaq.com/articles/vanguard-economists-see-modest-returns-only-5-8-us-stocks-3-5-years",
+    "published": "2026-12-04",
     "kind": "뉴스",
-    "summary": "법원이 Adobe의 'Firefly Foundry' 명칭 사용을 예비 가처분으로 금지했다. 명칭 문제라 재무 영향은 작아 보이지만, 이행 합의 내용은 아직 확인되지 않았다.",
-    "insight": "ADBE 논리(현금창출·자사주 감소·저PER 논쟁주)의 핵심 가정은 바뀌지 않는다. 이행 합의가 '명칭 변경'에 그치면 영향이 없고, 제품 공급 중단으로 번지면 AI-first ARR 가정을 다시 봐야 한다.",
-    "fact": "캘리포니아 북부 연방지법은 11/15 Foundry Visionmongers(Roper 자회사)가 낸 소송에서 Adobe의 'Firefly Foundry' 명칭 사용을 금지하는 예비 가처분을 내렸다. 법원은 10일 안에 이행 방식(명칭 변경 범위·시점)에 대한 합의서나 공동 의견서를 내라고 했는데, 11/28 현재 그 제출 내용은 확인되지 않는다.",
-    "interpretation": "판결 대상이 제품이 아니라 명칭이어서 직접적인 재무 영향은 작을 가능성이 높다. 다만 Disney 등 기업 고객 계약에 쓰인 브랜드를 바꾸는 비용과 혼선은 남는다.",
-    "thesis_impact": "변화 없음",
-    "stars": 2,
-    "tickers": [
-     "ADBE"
-    ]
-   },
-   {
-    "title": "Catalyst Watch: Jobs report, Jensen Huang in DC, and Cyber Monday",
-    "source": "Seeking Alpha",
-    "url": "https://seekingalpha.com/news/4677053-catalyst-watch-jobs-report-jensen-huang-in-dc-and-cyber-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-    "published": "2026-11-27",
-    "kind": "뉴스",
-    "summary": "다음 주는 고용보고서, 젠슨 황 의회 출석, Salesforce·Marvell 실적, OPEC+ 회의가 몰린 주다. 금리·AI 반도체 신뢰·소프트웨어 수요를 동시에 확인한다.",
-    "insight": "Salesforce(12/2) 실적은 12/9 ADBE 가이던스를 앞두고 AI 시대 SaaS 좌석·가격 결정력을 미리 볼 기회다. 황 청문회(12/3)는 NVDA '반대 근거 미해소' 판단에 바로 연결된다.",
-    "fact": "Seeking Alpha의 다음 주 일정 정리에 따르면 11월 고용보고서, 젠슨 황의 워싱턴 의회 일정, 사이버먼데이가 주요 이벤트다. Salesforce·Marvell·Snowflake·MongoDB·Okta 실적과 OPEC+ 회의도 같은 주에 있다.",
-    "interpretation": "다음 주는 금리(고용), AI 반도체 신뢰(황 청문회), 소프트웨어 수요(Salesforce·Snowflake)를 한꺼번에 확인하는 주다.",
+    "summary": "뱅가드가 미국 주식의 3~5년 연 수익률을 5~8%로 전망했다. 지수 기대수익이 낮을수록 종목 선별과 현금의 상대 매력이 커진다.",
+    "insight": "기대수익 10% 미만 후보는 편입하지 않는다는 규칙이 이런 환경에서 더 중요하다. 좋은 후보가 없으면 현금 유지가 정답이다.",
+    "fact": "뱅가드는 2027년 전망에서 미국 주식의 향후 3~5년 연환산 수익률을 5~8%로 낮게 제시했다.",
+    "interpretation": "지수 전체의 기대수익이 낮아진 환경에서는 밸류에이션이 낮고 현금흐름이 확실한 개별 종목 선택과 현금 이자(연 2.5%)의 상대 매력이 커진다.",
     "thesis_impact": "해당없음",
     "stars": 2,
     "tickers": [
-     "NVDA",
-     "ADBE",
-     "CRM"
+     "SPY"
     ]
    }
   ],
