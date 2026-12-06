@@ -1816,266 +1816,8 @@
    "version": 1,
    "buy_below": 112,
    "last_price": 132.01,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
-  }
- },
- "CPAY": {
-  "analyzed_date": "2026-10-11",
-  "price": 397.92,
-  "eps_next_fy": 31.50614,
-  "next_earnings": "2026-11-04",
-  "analysis": {
-   "one_line_thesis": "Corpay는 법인결제(크로스보더·지급자동화) 비중을 늘려 유기적 매출 성장률을 10%대로 끌어올렸습니다. 여기에 매년 약 7%씩 주식수를 줄이는 자사주 매입이 더해져 2026년 현금 EPS가 28% 늘어날 전망이고, 주가는 향후 12개월 추정 EPS 기준 13배입니다. 다만 2026년 이익 성장의 상당 부분은 높은 유가·환율 같은 매크로 순풍과 인수 효과에서 나왔습니다. 기준 시나리오 기대수익이 약 +11%에 그치므로, 3분기 실적과 2027년 가이던스로 성장의 질을 확인하거나 375달러 이하로 내려올 때 분할 편입하는 편이 낫습니다.",
-   "quality": {
-    "score": 4,
-    "moat": "해자는 세 가지입니다. 첫째, 법인카드·가상카드·지급(AP) 자동화·크로스보더 송금을 한 플랫폼에 묶은 B2B 결제 네트워크입니다. 둘째, 미국·브라질·유럽 차량결제(주유카드)의 가맹점·고객 기반입니다. 셋째, 고객 유지율 93.0%로 드러나는 전환비용입니다. 2026년 2분기 조정 EBITDA 마진은 57.3%로 1년 전보다 1.0%p 올라 규모의 경제와 가격결정력을 보여줍니다. 반면 FTC가 미국 차량결제의 미고지 수수료 관행을 문제 삼아 1억 달러 합의와 수수료 부과 시 명시적 동의 의무를 받아냈습니다. 과거 수익의 일부가 불투명한 수수료에서 나왔다는 점은 해자의 질에 흠입니다.",
-    "growth_durability": "2분기 매출은 13.39억 달러로 21% 늘었고, 유기적 성장률은 10%로 5개 분기 연속 두 자릿수입니다. 법인결제 부문은 보고 기준 +42%(5.49억 달러), 유기적 +16%로 성장을 이끌었고, 차량결제는 유기적 +8%, 숙박은 +2%로 회복 초입입니다. 신규 계약(bookings)이 30% 늘었고 Alpha 인수와 AvidXchange 투자가 분기 EPS에 0.39달러를 더해 구조적 성장 요인이 있습니다. 다만 2026년 1분기에는 매크로(유가·환율)가 매출 6,400만 달러, EPS 0.41달러를 보탰습니다. 보고 기준 성장률은 유기적 체력보다 부풀려져 있습니다.",
-    "summary": "사업 구성을 법인결제 중심으로 바꾸고 비핵심 차량 자산(PayByPhone, epyx 등)을 팔면서 성장의 질은 개선되고 있습니다. 반면 2026년 현금 EPS 성장률 28%에는 유가 갤런당 4.02달러 가정과 인수·자사주 효과가 섞여 있습니다. 유기적 10%가 지속되는지가 품질 판단의 핵심입니다."
-   },
-   "financial_health": {
-    "score": 3,
-    "cash_flow": "공식 현금흐름표로 계산한 TTM 영업현금흐름은 18.47억 달러입니다(FY25 15.00억 + 2026 상반기 14.13억 − 2025 상반기 10.66억). 설비투자를 빼면 FCF 약 16.4억 달러, 매출 대비 약 32.6%로 대시보드와 일치합니다. 다만 고객예치금 등 운전자본 변동이 크게 반영됩니다. FY24 영업현금흐름 19.41억 달러가 FY25 15.00억 달러로 줄었고, 2026 상반기에는 운전자본이 4.58억 달러를 보탰습니다. 회사가 쓰는 FCF(=조정순이익) 가이던스는 2026년 18억 달러입니다.",
-    "debt": "2026년 6월 말 차입금은 유동 22.3억 달러와 비유동 61.0억 달러를 합친 약 83억 달러입니다. 여기에 매출채권 담보 유동화 차입 23억 달러가 따로 있고, 회사 기준 레버리지는 2.55배(대시보드 순부채/EBITDA 2.7배)입니다. 지난 9개월간 차입 구조 전체를 재조달했고 리볼빙 한도를 37억 달러로 늘렸습니다. 2026년 이자비용 가이던스는 4.35억~4.65억 달러입니다. 경영진이 향후 150억 달러 규모의 자본 배치(자사주·인수합병)를 언급하고 있어 대형 인수 시 레버리지가 다시 오를 수 있습니다.",
-    "dilution": "희석 주식수는 2025년 2분기 7,140만 주에서 2026년 2분기 6,630만 주로 7.1% 줄었습니다. 2026 상반기 자사주 매입은 11.1억 달러이며, 2분기에만 100만 주를 3.21억 달러에 샀고 잔여 승인 한도는 14억 달러입니다. 주식보상비용은 2026년 가이던스 1.5억 달러로 매출의 약 2.8%에 불과해 순소각 구조가 뚜렷합니다. 다만 GAAP EPS 가이던스(19.50~19.90달러)와 현금 EPS(27.15~27.55달러)의 격차가 약 40%로 큽니다. 무형자산 상각 3.3억 달러와 기타 조정 2.86억 달러가 이 격차를 만듭니다.",
-    "summary": "현금창출력과 자사주 소각은 우수합니다. 그러나 2.5배대 레버리지, 유동화 차입, 고객예치금에 좌우되는 영업현금흐름 변동성, 큰 비GAAP 조정 폭 때문에 재무 점수는 중간입니다. 4분기 이후 매각대금 자사주 매입과 150억 달러 자본 배치가 레버리지 규율을 지키며 진행되는지 확인해야 합니다."
-   },
-   "valuation": {
-    "score": 3,
-    "current_view": "주가 397.92달러는 향후 12개월 추정 EPS 30.6달러 기준 13.0배입니다. 2026년 현금 EPS 가이던스 중간값 27.35달러 기준으로는 14.5배, 다음 회계연도(FY27) 컨센서스 31.51달러 기준으로는 12.6배입니다. GAAP 기준 트레일링 PER은 24.2배이고, FCF 수익률은 현금흐름표 기준 6.3%입니다. 다만 EPS에 높은 유가(갤런당 4.02달러 가정)와 환율 순풍이 들어 있어, 매크로가 정상화되면 실질 배수는 표면보다 높습니다. 주가는 1년간 42% 올라 52주 고점 대비 −6.4% 위치에 있습니다.",
-    "upside_scenario": "유기적 10% 성장, 법인결제 중반 10%대 성장, 연 5~7% 주식수 감소가 이어지고 4분기 현금 EPS 연환산 29달러 이상(경영진 언급)이 확인된다고 가정합니다. 이 경우 FY27 EPS 33달러대에 16배를 적용하면 530달러대(+35%)가 가능합니다. 애널리스트 평균 목표가 461달러(+16%)는 FY27 EPS 기준 약 14.6배에 해당합니다. 이를 정당화하려면 매크로 순풍이 줄어도 FY27 현금 EPS 가이던스가 31달러 이상으로 나와야 합니다.",
-    "summary": "성장 대비 절대 배수(PEG 0.75)는 싸 보입니다. 하지만 이익 일부가 매크로 의존적이고 주가가 이미 1년간 42% 올랐습니다. 기준 시나리오 상승여력(약 +11%)은 약세 시 하락폭(약 −31%)보다 작습니다. 가격 매력은 중간 수준입니다."
-   },
-   "catalysts": [
-    {
-     "event": "2026년 3분기 실적 발표",
-     "timing": "2026-11-04 예정(대시보드 기준)",
-     "impact": "불확실",
-     "detail": "회사 가이던스는 매출 13.45억~13.65억 달러(+16%), 현금 EPS 7.05~7.25달러(+26%)입니다. 법인결제 유기적 성장이 중반 10%대를 유지하고 숙박이 하반기 가속을 확인시키는지가 핵심입니다. 최근 4개 분기 EPS 서프라이즈가 +1~6%여서 기대치는 높아져 있습니다."
-    },
-    {
-     "event": "epyx·r2c·Business Gateway(비핵심 차량 정비 사업) 매각 완료 및 매각대금 자사주 매입",
-     "timing": "2026년 가을(가이던스는 9/1 완료 가정)",
-     "impact": "긍정",
-     "detail": "OEConnection(Francisco Partners)에 매각하며 2026년 매출이 약 4,000만 달러 줄지만, 매각대금을 자사주에 써 현금 EPS에는 중립이 되도록 설계했습니다. PayByPhone 매각(4월 완료)에 이은 포트폴리오 단순화가 법인결제 중심 재평가로 이어질 수 있습니다."
-    },
-    {
-     "event": "FTC 동의명령 최종 확정",
-     "timing": "2026년 9월 발표 후 30일 의견수렴, 2026년 4분기 확정 예상",
-     "impact": "불확실",
-     "detail": "1억 달러 합의금은 2분기에 이미 비용으로 반영해 오래된 법적 불확실성이 해소되는 긍정 요인입니다. 반면 수수료 부과 시 고객의 명시적 사전 동의를 의무화하는 명령이 붙어 미국 차량결제의 수수료 매출이 줄 위험이 남습니다."
-    },
-    {
-     "event": "2026년 4분기 실적 및 FY2027 가이던스",
-     "timing": "2027년 2월 초",
-     "impact": "불확실",
-     "detail": "유가·환율 가정이 바뀌면서 매크로 순풍이 역풍으로 돌아설 수 있는 첫 시점입니다. 컨센서스 FY27 EPS 31.51달러(+15%)를 충족하는 가이던스가 나오면 13배 배수가 재평가될 근거가 되고, 30달러 미만이면 성장 둔화 논리가 강해집니다."
-    },
-    {
-     "event": "150억 달러 자본 배치(자사주 vs 인수합병)",
-     "timing": "향후 수년, 수시",
-     "impact": "불확실",
-     "detail": "경영진은 자사주 매입이나 인수합병에 150억 달러를 쓸 계획입니다. 자사주 중심이면 주당이익이 연 5~7% 추가로 늘지만, 대형 인수는 통합 리스크와 레버리지 상승(현재 2.55배)을 동반합니다. Alpha 거래량의 80% 이상이 이미 플랫폼으로 이전돼 통합 실적은 양호합니다."
-    },
-    {
-     "event": "AI 에이전트·Agent Card 등 지출관리 제품 확장 및 기관 수급",
-     "timing": "2026년 4분기~2027년",
-     "impact": "긍정",
-     "detail": "9월 24일 Corpay Complete 안의 AI 에이전트 확대를 발표했고, 7월에는 에이전트 결제용 Agent Card 기능을 공개했습니다. 'Go Left' 전략(지출 결정 이전 단계로 확장)의 매출화가 관건이며, 대시보드상 Chase Coleman(Tiger Global)이 최근 분기에 신규 매수했습니다."
-    }
-   ],
-   "bear_case": {
-    "summary": "가장 강한 약세 논리는 2026년 현금 EPS 28% 성장이 체력보다 매크로·인수·자사주로 부풀려졌다는 점입니다. 유기적 성장은 10%이고, 1분기에만 매크로가 EPS 0.41달러를 더했으며, 가이던스는 유가 갤런당 4.02달러를 전제합니다. 유가와 환율이 정상화되면 FY27 EPS 컨센서스 31.5달러가 하향되고 배수도 함께 낮아질 수 있습니다. 여기에 FTC가 인정한 미고지 수수료 관행, 2.5배대 레버리지, GAAP과 현금 EPS의 약 40% 격차가 '이익의 질' 논쟁을 남깁니다.",
-    "key_risks": [
-     "매크로 역전: 2026년 가이던스는 유가 갤런당 4.02달러, 2025년 평균 수준의 유가 스프레드를 가정합니다. 유가 하락과 달러 강세가 겹치면 차량결제 매출과 EPS가 직접 줄어듭니다.",
-     "규제·평판: FTC 1억 달러 합의와 함께 수수료 부과 시 명시적 동의 의무가 생겨 미국 차량결제의 수수료 매출이 줄어들 수 있습니다. 법원은 CEO 개인에 대한 판결도 대부분 유지했습니다.",
-     "레버리지·자본 배치: 차입금 약 83억 달러와 유동화 차입 23억 달러가 있고, 150억 달러 자본 배치가 대형 인수로 향하면 통합 실패와 레버리지 상승 위험이 커집니다.",
-     "이익의 질: 2026년 GAAP EPS 가이던스 19.70달러 대비 현금 EPS 27.35달러로, 상각·주식보상·기타 조정 합계가 6.44억 달러입니다. 2분기 GAAP 순이익은 13% 줄었습니다.",
-     "숙박 부문 부진과 법인결제 단가 하락: 숙박 유기적 성장은 2%에 그쳤고, 대기업 고객 비중이 커지면서 법인결제 지출액 대비 수익률은 0.70%에서 0.58%로 낮아졌습니다."
-    ],
-    "thesis_breakers": [
-     "법인결제 부문 유기적 매출 성장률이 한 분기라도 12% 미만으로 떨어지거나, 전사 유기적 성장률이 7% 미만으로 내려가는 경우.",
-     "FY2027 현금 EPS 가이던스 중간값이 30달러 미만(약 10% 미만 성장)으로 제시되는 경우.",
-     "대형 인수나 차입 확대로 회사 기준 레버리지가 3.5배를 넘거나, 자사주 매입이 중단돼 주식수 감소 추세가 멈추는 경우.",
-     "고객 유지율(revenue retention)이 91% 미만으로 떨어지거나, FTC 명령 이후 미국 차량결제 매출이 전년 대비 감소로 전환되는 경우.",
-     "새로운 규제 조치나 집단소송으로 수수료 모델 전반이 문제 되는 경우."
-    ]
-   },
-   "thesis_status": "해당없음",
-   "thesis_status_reason": "신규 편입 후보라 기존 보유 논리가 없습니다. 편입 시 기준점은 세 가지입니다. ① 전사 유기적 성장 10% 내외와 법인결제 유기적 성장 중반 10%대 유지 ② 연 5% 이상 주식수 감소 ③ 레버리지 3배 이하. 분기마다 이 세 가지를 점검합니다.",
-   "verdict": "관찰",
-   "verdict_reason": "공식 자료로 핵심 수치는 모두 검증했습니다(TTM FCF 마진 약 32.6%, 향후 12개월 기준 PER 13배, 2분기 매출 +21%, 유기적 +10%, 주식수 −7.1%). 법인결제 중심 전환과 자사주 소각이 만드는 주당이익 성장도 실재합니다. 그러나 2026년 EPS 성장의 상당 부분이 유가·환율 순풍과 인수 효과에서 나왔고 주가는 1년간 42% 올랐습니다. 기준 시나리오(FY27 EPS 31.5달러 × 14배 = 441달러) 상승여력은 약 +11%로 약세 시 하락폭 약 −31%보다 작습니다. 3분기 실적(11/4)과 FY27 가이던스로 매크로 제외 성장을 확인하거나, 주가가 375달러 이하로 내려오면 분할 편입을 검토하는 '관찰'이 적절합니다.",
-   "conviction": 3,
-   "sources": [
-    {
-     "title": "Corpay Reports Second Quarter Financial Results (2026-08-05, 공식 보도자료·재무제표)",
-     "url": "https://www.corpay.com/corporate-newsroom/20371/corpay-reports-second-quarter-financial-results"
-    },
-    {
-     "title": "Corpay Reports Second Quarter Financial Results (Investor Relations)",
-     "url": "https://investor.corpay.com/news-releases/news-release-details/corpay-reports-second-quarter-financial-results-0"
-    },
-    {
-     "title": "Corpay Q2 2026 Earnings Release Supplement",
-     "url": "https://investor.corpay.com/static-files/7d195866-7dc7-4b7f-8b66-11337c62342d"
-    },
-    {
-     "title": "Corpay Reports Fourth Quarter and Full Year Financial Results (2026-02-04, FY2025 현금흐름표)",
-     "url": "https://www.corpay.com/en-GB/corporate-newsroom/19651/corpay-reports-fourth-quarter-and-full-year-financial-results"
-    },
-    {
-     "title": "Corpay Reports First Quarter Financial Results (2026-05-07)",
-     "url": "https://investor.corpay.com/news-releases/news-release-details/corpay-reports-first-quarter-financial-results-0"
-    },
-    {
-     "title": "Corpay Announces Agreement to Sell Non-Core Vehicle Payments Business (2026-08-05)",
-     "url": "https://investor.corpay.com/news-releases/news-release-details/corpay-announces-agreement-sell-non-core-vehicle-payments"
-    },
-    {
-     "title": "FTC: FleetCor Agrees to Pay $100 Million to Resolve Administrative Action (2026-09-17)",
-     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/09/fleetcor-agrees-pay-100-million-resolve-administrative-action-after-federal-court-finds-it-violated"
-    },
-    {
-     "title": "Corpay Agrees to Settle FTC Matter (2026-09-18)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/corpay-agrees-settle-ftc-matter-150100219.html"
-    },
-    {
-     "title": "Corpay, Inc. Q2 2026 Earnings Call Summary (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/corpay-inc-q2-2026-earnings-123000678.html"
-    },
-    {
-     "title": "CPAY Stock Rises 14.6% in Three Months: Here's What You Should Know (Zacks, 2026-10-08)",
-     "url": "https://es.tradingview.com/news/zacks:1a0016594094b:0-cpay-stock-rises-14-6-in-three-months-here-s-what-you-should-know/"
-    },
-    {
-     "title": "Corpay Completes Sale of Vehicle Payments Asset (PayByPhone, 2026-04-06)",
-     "url": "https://www.corpay.com/corporate-newsroom/19981/corpay-completes-sale-of-vehicle-payments-asset"
-    }
-   ],
-   "alert_level": "해당없음",
-   "data_checks": [
-    {
-     "metric": "FCF 마진(TTM)",
-     "dashboard_value": "32.6% (FCF 16.4억 달러 / 매출 50.2억 달러)",
-     "verified_value": "약 32.6%: 영업현금흐름 TTM 18.47억 달러(FY25 15.00억 + 2026 상반기 14.13억 − 2025 상반기 10.66억)에서 설비투자 약 2.1억 달러를 빼면 약 16.4억 달러. 고객예치금 등 운전자본 변동 영향이 크며, 회사 FCF(조정순이익) 가이던스는 18억 달러",
-     "source": "Q2 2026 보도자료 현금흐름표, FY2025 4분기 보도자료 현금흐름표",
-     "status": "일치"
-    },
-    {
-     "metric": "PER 기준",
-     "dashboard_value": "pe_ntm_est 13.0 / pe_current_fy 14.5 / pe_next_fy 12.6",
-     "verified_value": "397.92달러 ÷ 향후 12개월 추정 EPS 30.6달러 = 13.0배(판단 근거). 회사 2026년 현금 EPS 가이던스 중간값 27.35달러 기준 14.5배로 대시보드 FY 컨센서스 27.41달러와 일치",
-     "source": "Q2 2026 보도자료 가이던스(조정 EPS 27.15~27.55달러)",
-     "status": "일치"
-    },
-    {
-     "metric": "최근 분기 매출 성장률",
-     "dashboard_value": "21.5%",
-     "verified_value": "21.5% (13.388억 / 11.020억 달러), 유기적 성장 10%, 법인결제 유기적 16%",
-     "source": "Q2 2026 보도자료",
-     "status": "일치"
-    },
-    {
-     "metric": "최근 분기 EPS 성장률(GAAP)",
-     "dashboard_value": "-7%",
-     "verified_value": "GAAP 희석 EPS 3.70달러(-7%, FTC 합의 1억 달러 비용 포함), 조정 EPS 7.00달러(+36%)",
-     "source": "Q2 2026 보도자료",
-     "status": "일치"
-    },
-    {
-     "metric": "주식수 변화",
-     "dashboard_value": "-7.02% (2025-06→2026-06)",
-     "verified_value": "희석 주식수 7,140만 주에서 6,630만 주로 -7.1%",
-     "source": "Q2 2026 보도자료 Exhibit 1",
-     "status": "일치"
-    },
-    {
-     "metric": "레버리지",
-     "dashboard_value": "순부채/EBITDA 2.7배",
-     "verified_value": "회사 기준 레버리지 2.55배(정의 차이). 차입금 약 83.2억 달러와 별도로 유동화 차입 23억 달러",
-     "source": "Q2 2026 보도자료(CFO 발언, 재무상태표)",
-     "status": "일치"
-    }
-   ],
-   "verified_metrics": {
-    "fcf_margin_pct": 32.6,
-    "fcf_yield_pct": 6.3,
-    "pe_ntm": 13,
-    "pe_basis_note": "향후 12개월 추정 EPS 30.6달러 기준 13.0배(참고: 2026년 현금 EPS 가이던스 27.35달러 기준 14.5배, FY27 컨센서스 31.51달러 기준 12.6배)"
-   },
-   "evidence": {
-    "data_verified": "검증 완료",
-    "bear_case_status": "부분 해소",
-    "estimate_dispersion": "FY27 EPS 추정치는 저 29.42달러, 평균 31.51달러, 고 34.50달러로 분산 16.1%입니다. 중간 수준이며, 유가·환율 가정과 자사주·인수합병 배분 차이가 분산을 만듭니다. 최근 90일 상향 +2.94%, 30일 상향 13건 대 하향 2건으로 수정 방향은 우호적입니다.",
-    "reward_risk": "기준 441달러(+10.8%), 강세 536달러(+34.7%), 약세 275달러(-30.9%)입니다. 기준 손익비는 약 0.35, 강세 기준 약 1.1로 현재가에서는 비대칭이 불리합니다. 375달러에 매수하면 기준 +17.6%, 약세 -26.7%로 개선됩니다.",
-    "conviction_basis": "핵심 수치는 공식 자료로 검증 완료했고, FTC 리스크는 1억 달러 합의로 상당 부분 해소됐습니다. 하지만 최대 약세 논리인 매크로 의존 이익은 FY27 가이던스 전까지 미해소이고, 현재가 기준 손익비가 0.35에 불과합니다. 그래서 확신도 4가 아닌 3으로 둡니다."
-   },
-   "decision_table": {
-    "action": "매수 보류",
-    "buy_below": 375,
-    "price_logic": "기준 FY27 EPS 31.5달러 × 적정 PER 14배 = 441달러에 15% 안전마진을 적용해 약 375달러입니다. 현재가 397.92달러는 이보다 약 6% 높습니다.",
-    "scenarios": [
-     {
-      "name": "약세",
-      "eps": 25,
-      "pe": 11,
-      "price": 275,
-      "horizon": "12개월",
-      "assumption": "유가·환율 순풍이 역전되고 유기적 성장이 6~7%로 둔화되며 FTC 명령 이후 미국 수수료 매출이 감소해, FY27 현금 EPS가 컨센서스 대비 약 21% 낮은 25달러에 그치고 배수도 11배로 하락하는 경우."
-     },
-     {
-      "name": "기준",
-      "eps": 31.5,
-      "pe": 14,
-      "price": 441,
-      "horizon": "12개월",
-      "assumption": "유기적 10% 성장과 법인결제 중반 10%대 성장, 매각대금 자사주 매입이 이어져 FY27 컨센서스 31.5달러를 달성하고 배수가 소폭 오른 14배로 거래되는 경우."
-     },
-     {
-      "name": "강세",
-      "eps": 33.5,
-      "pe": 16,
-      "price": 536,
-      "horizon": "12개월",
-      "assumption": "숙박 회복과 Alpha·Avid 시너지에 150억 달러 자본 배치가 자사주 중심으로 집행되며, 4분기 연환산 29달러 이상의 탄력이 이어져 FY27 EPS가 상단 부근 33.5달러가 되고 법인결제 비중 확대로 16배로 재평가되는 경우."
-     }
-    ],
-    "next_checks": [
-     {
-      "metric": "3분기 현금 EPS와 법인결제 유기적 성장률",
-      "threshold": "현금 EPS 7.15달러(가이던스 중간값) 이상, 법인결제 유기적 14% 이상, 전사 유기적 10% 이상",
-      "date": "2026-11-04"
-     },
-     {
-      "metric": "epyx 매각 완료와 매각대금 자사주 매입, 레버리지",
-      "threshold": "매각 완료 공시, 분기 자사주 매입 3억 달러 이상, 레버리지 3.0배 이하",
-      "date": "2026-11-04"
-     },
-     {
-      "metric": "FY2027 현금 EPS·매출 가이던스와 유가 가정",
-      "threshold": "현금 EPS 중간값 31달러 이상, 유기적 성장 가이던스 10% 내외 유지",
-      "date": "2027-02-04"
-     }
-    ],
-    "change_triggers": [
-     {
-      "condition": "주가가 375달러 이하로 내려오고 3분기 전사 유기적 성장 10% 이상, 법인결제 유기적 14% 이상이 확인되는 경우",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "FY27 현금 EPS 가이던스 31달러 이상, 유기적 10% 성장 가이던스가 나오고 주가가 400달러 이하인 경우",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "3분기 법인결제 유기적 성장 12% 미만 또는 FY27 현금 EPS 가이던스 30달러 미만",
-      "new_action": "관망"
-     },
-     {
-      "condition": "레버리지 3.5배를 넘는 대형 차입 인수 발표 또는 신규 규제 조치 발생",
-      "new_action": "관망"
-     }
-    ]
-   }
   }
  },
  "MPC": {
@@ -2634,405 +2376,8 @@
    "version": 1,
    "buy_below": 225,
    "last_price": 218.6,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
-  }
- },
- "ALL": {
-  "analyzed_date": "2026-10-11",
-  "price": 229.43,
-  "eps_next_fy": 28.0522,
-  "next_earnings": "2026-11-04",
-  "analysis": {
-   "one_line_thesis": "자동차보험 마진 회복, 낮은 재해손실, 투자이익 급증이 겹쳐 TTM 조정 ROE 44.2%라는 고점 이익을 내는 미국 1위권 개인 손해보험사입니다. 시장은 FY27 EPS 컨센서스 -20.7%(2026년 $35.4 → 2027년 $28.1)로 이익이 정상화될 것으로 보고, Meta Muse 같은 AI 비교쇼핑이 고객 충성도를 약하게 만들 수 있다는 우려까지 반영해 향후 12개월 기준 PER을 7.7배로 낮췄습니다. 다만 평범한 손해보험 사이클의 하락 국면에서 쓸 PER(8배 안팎)과 큰 차이가 없어 안전마진이 아직 얇고, 3분기 실적으로 자동차 마진과 유지율을 확인할 때까지는 '관찰'이 적합합니다.",
-   "quality": {
-    "score": 3,
-    "moat": "Allstate의 경쟁우위는 규모(손해보험 계약 3,890만 건, 전체 보유계약 2.16억 건), 전속 대리점·독립 대리점·다이렉트를 모두 갖춘 판매망, 그리고 자동차와 주택을 묶는 번들링입니다. 특히 주택보험은 2분기 원수보험료 +8.1%, 평균 보험료 +5.8%로 가격결정력이 남아 있어 회사도 이 부문을 경쟁우위로 내세웁니다. 반면 자동차보험은 가격만으로 비교되는 상품이라 Progressive 등과의 가격 경쟁, AI 비교쇼핑 에이전트 확산에 구조적으로 노출돼 있습니다. 해자의 실체는 브랜드보다 데이터·비용 효율성에 가깝습니다.",
-    "growth_durability": "2분기 연결 매출 185.96억 달러는 +11.8%였지만 투자·파생 순이익 10.55억 달러(전년 -1.44억 달러)가 끼어 있습니다. 이를 빼면 성장률은 약 +4.6%이고, 손해보험 경과보험료는 +4.0%, 자동차 원수보험료는 +0.4%에 그쳤습니다. 자동차 신계약 +8.8%, 계약 수 +2.8%로 고객 수는 늘고 있지만 계약당 평균 보험료가 내려가는 국면입니다. 매출 성장의 상당 부분이 주택보험 가격 인상과 투자이익(순투자수익 10.09억 달러, +33.8%)에서 나옵니다.",
-    "summary": "운영은 잘하고 있습니다. 2분기 손해보험 합산비율 86.6, 자동차 83.3이고, 주택보험도 흑자로 돌아섰습니다. 하지만 현재 이익은 사이클 고점 근처의 마진, 1분기 사고의 유리한 손해액 재추정(+2.4pt), 낮은 재해손실이 동시에 받쳐준 결과라 지속성은 '평균 이상이지만 고점'으로 봐야 합니다. 주택보험 기초 합산비율이 61.5로 2.9pt 나빠진 것도 손해 비용 재상승의 초기 신호입니다."
-   },
-   "financial_health": {
-    "score": 4,
-    "cash_flow": "공시 기준 TTM 영업현금흐름은 124.7억 달러입니다(2025년 101.1억 + 2026년 상반기 61.96억 - 2025년 상반기 38.37억). 설비투자 약 2.2억 달러를 빼면 FCF는 약 122.5억 달러, FCF 마진은 약 17.6%로 대시보드 값과 같습니다. 다만 보험사의 영업현금흐름에는 보험료 선수(float) 증가가 섞여 있어 FCF 수익률 21%는 실제 배당 가능 현금을 부풀린 값입니다. 주주환원 여력은 TTM 조정 순이익 약 119억 달러(주당 약 $45)로 보는 편이 맞습니다.",
-    "debt": "6월 말 차입금은 74.9억 달러, 보통주+우선주 자본은 337억 달러로 부채/총자본 약 18%이고, 순부채/EBITDA는 0.1배 수준입니다. 지주사의 배치 가능 자본은 약 95억 달러입니다. 손해액 준비금 409.8억 달러가 핵심 부채인데, 최근 몇 분기 동안 오히려 환입(유리한 재추정)이 나오고 있습니다.",
-    "dilution": "보통주는 2.538억 주에서 2.535억 주로 1년간 3.9% 줄었고, 7월 16일 기준 2.529억 주입니다. 2분기 자사주 매입은 10억 달러, 배당은 2.8억 달러였고, 최근 1년 주주환원은 35억 달러로 시가총액의 6.7%입니다. 40억 달러 매입 프로그램 가운데 약 26억 달러가 남아 있습니다. 8월에는 COO Mario Rizzo가 $264.48에 약 1,490만 달러어치를 매도했습니다.",
-    "summary": "레버리지가 낮고 자본이 남아 연 4% 안팎의 주식 소각이 가능합니다. 주당 장부가치는 $123.38로 1년 만에 +49.7% 늘었습니다. 다만 FCF 지표는 보험업 특성상 과대 계상되므로, 재해손실이 커지는 해에는 매입 규모가 줄어들 수 있다는 점을 감안해야 합니다."
-   },
-   "valuation": {
-    "score": 3,
-    "current_view": "주가 $229.43는 향후 12개월 컨센서스 조정 EPS $29.68 기준 7.7배, 2026년 컨센서스 $35.38 기준 6.5배, 다음 회계연도(FY27) $28.05 기준 8.2배입니다. 실제 TTM 조정 EPS 약 $45.0 기준으로는 5.1배, GAAP 기준 4.6배입니다. 주가순자산비율(P/B)은 장부가 $123.38 기준 1.86배입니다. 표면상 아주 싸 보이지만 시장은 이미 2027년 EPS가 약 21% 줄어든다고 보고 있으므로, 판단은 고점 이익이 아니라 FY27 정상화 EPS에 몇 배를 줄지가 기준이어야 합니다.",
-    "upside_scenario": "자동차 기초 합산비율이 90 안팎에서 유지되고, 주택보험 가격 인상과 투자수익(포트폴리오 878억 달러)이 이어지며, 연 4% 소각이 계속되면 FY27 EPS는 $32 수준이 가능합니다. 여기에 AI 쇼핑 우려가 완화돼 10.5배를 받으면 약 $336(+46%)입니다. 이를 정당화하려면 3분기와 4분기에 자동차 평균 보험료 하락폭이 제한되고 유지율이 안정됐다는 숫자 확인이 필요합니다.",
-    "summary": "가격은 낙관이 아니라 '이익 정점과 해자 약화' 우려를 반영하고 있습니다. 다만 FY27 기준 8.2배는 손해보험 하락 사이클에서 흔한 멀티플이라 깊은 할인은 아닙니다. 기준 시나리오 기대수익은 +10% 안팎으로 약세 시 하락폭(-27%)에 비해 비대칭이 불리합니다."
-   },
-   "catalysts": [
-    {
-     "event": "9월 재해손실 발표(3분기 재해손실 확정)",
-     "timing": "2026년 10월 중순(10/15 전후 예상)",
-     "impact": "불확실",
-     "detail": "7월 6.82억 + 8월 7.48억 = 14.3억 달러(세후 11.3억 달러, 주당 약 $4.4)가 이미 쌓였습니다. 9월에 허리케인급 사건이 없으면 3분기 조정 EPS는 컨센서스 범위 안에 들 수 있지만, 9월 손실이 7억 달러를 넘으면 3분기 합계가 20억 달러를 넘어 컨센서스 하향 압력이 생깁니다."
-    },
-    {
-     "event": "2026년 3분기 실적 발표(컨퍼런스콜 11/5)",
-     "timing": "2026년 11월 4일 장 마감 후",
-     "impact": "불확실",
-     "detail": "핵심은 자동차 원수보험료 증가율(2분기 +0.4%)과 평균 보험료 추이, 자동차 기초 합산비율(2분기 87.6), 계약 수 증가율(2분기 +2.8%), 유지율입니다. 가격 인하로 신계약은 늘지만 마진이 2pt 이상 악화되면 FY27 컨센서스($28.05)가 하향될 수 있습니다."
-    },
-    {
-     "event": "자사주 매입 지속과 신규 프로그램 승인 가능성",
-     "timing": "분기별 상시, 신규 승인은 2027년 2월 4분기 실적 전후 예상",
-     "impact": "긍정",
-     "detail": "40억 달러 프로그램 중 약 26억 달러가 남아 있고 지주사 배치 가능 자본은 약 95억 달러입니다. 현 주가에서 분기 10억 달러를 매입하면 연간 주식 수의 약 7%에 해당해 주당 장부가치를 끌어올립니다."
-    },
-    {
-     "event": "AI 쇼핑 에이전트(Meta Muse 등)의 보험 비교 접근 여부",
-     "timing": "2026년 4분기~2027년",
-     "impact": "부정",
-     "detail": "9월 8일 Muse 출시 후 Allstate 주가는 5일간 6% 넘게 하락했습니다. 9월 23일 Insurify가 Muse를 차단하면서 일시 반등했지만, 보험사나 비교 플랫폼이 에이전트용 API를 열면 쇼핑 빈도가 높아져 가격 경쟁이 심해질 수 있습니다. 반면 Allstate는 다이렉트 채널 가격이 대리점보다 7% 낮아 대응 여력이 있습니다."
-    },
-    {
-     "event": "허리케인 시즌 종료와 4분기 재해손실",
-     "timing": "2026년 11월 30일 시즌 종료, 4분기 실적은 2027년 2월 초",
-     "impact": "불확실",
-     "detail": "상반기 재해손실은 29.6억 달러로 전년 대비 -29.3%였던 유리한 환경이 하반기에는 7~8월부터 정상화되고 있습니다. 4분기 재해손실이 크면 2026년 EPS $35.4 달성과 자사주 매입 속도가 동시에 흔들립니다."
-    }
-   ],
-   "bear_case": {
-    "summary": "가장 강한 약세 논리는 '지금 이익은 손해보험 사이클의 정점'이라는 것입니다. 2022~2023년 대규모 요율 인상으로 자동차 마진이 회복됐고, 이제 업계가 계약 수 확보를 위한 가격 인하 국면에 들어섰습니다(Allstate 자동차 원수보험료 +0.4%, 신계약 +8.8%). 손해율이 다시 오르는 시점과 겹치면 이익이 컨센서스(-21%)보다 더 크게 줄 수 있습니다. 여기에 AI 쇼핑 에이전트가 쇼핑 비용을 0에 가깝게 만들면 전속 대리점 기반의 유지율 프리미엄이 약해질 수 있습니다. 8월 이후 KBW(시장수익률 하회), Citi(매도, 목표 $215), Barclays(비중 축소, $221), Argus(보유) 등 하향이 이어진 것도 같은 논리입니다.",
-    "key_risks": [
-     "자동차 가격 경쟁: 2분기 자동차 원수보험료 +0.4%, 경과보험료 +1.2%로 계약 수 증가(+2.8%) 대비 평균 보험료가 하락하고 있습니다. 기초 합산비율 87.6에서 업계의 '적정' 수준인 90대 중반으로 회귀하면 자동차 인수이익(2분기 16억 달러)이 크게 줄어듭니다.",
-     "준비금 환입 효과 소멸: 2분기 자동차 기초 합산비율에는 1분기 사고의 유리한 손해액 재추정 2.4pt가 들어 있고, 손해보험 전체 합산비율 개선도 상당 부분 직전 연도 준비금 환입 덕분입니다. 손해 비용 추세가 바뀌면 이 효과가 반대로 작용합니다.",
-     "재해손실 정상화: 상반기 재해손실이 -29%로 유리했으나 7~8월에만 14.3억 달러가 발생했습니다(8월 21건). 주택보험 기초 합산비율도 61.5로 2.9pt 악화돼 손해 비용 인플레이션 신호가 있습니다.",
-     "AI 쇼핑 에이전트에 따른 고객 이탈: Meta Muse 출시 후 주가가 5일간 6% 넘게 하락했고, Goldman은 보험을 AI 에이전트가 전환 비용을 낮추는 대표 업종으로 지목했습니다. 유지율이 1~2pt만 떨어져도 획득 비용 증가와 가격 인하가 동시에 필요해집니다.",
-     "투자이익 변동성: 2분기 순투자수익 +33.8% 중 성과연동(사모·부동산) 이익이 2.39억 달러로 전년(0.79억)의 3배였습니다. 반복성이 낮아 EPS 추정 분산(38.5%)을 키웁니다."
-    ],
-    "thesis_breakers": [
-     "자동차 기초 합산비율이 2개 분기 연속 92를 넘거나, 3분기 자동차 원수보험료 증가율이 마이너스로 전환하는 경우(가격 인하가 마진 훼손으로 이어지는 것 확인).",
-     "자동차 계약 수 증가율이 1% 미만으로 떨어지거나 회사가 유지율 하락을 공시하는 경우(AI 쇼핑·가격 경쟁에 따른 이탈 확인).",
-     "직전 연도 준비금이 불리하게 재추정(증액)돼 1분기 기준 1pt 이상의 합산비율 악화가 나타나는 경우.",
-     "분기 자사주 매입이 5억 달러 미만으로 줄거나, 대형 재해 후 자본 보강 신호(배당 동결, 신규 차입)가 나오는 경우.",
-     "FY27 컨센서스 EPS가 $25 아래로 하향되는 경우(현재 저점 추정 $23.5 근처로 컨센서스가 수렴)."
-    ]
-   },
-   "thesis_status": "해당없음",
-   "thesis_status_reason": "신규 편입 후보라 기존 보유 논리는 없습니다. 편입한다면 점검 기준은 ① 자동차 기초 합산비율 90 이하 유지, ② 자동차 계약 수 증가율 2% 이상과 유지율 안정, ③ 분기 자사주 매입 7.5억 달러 이상 지속의 세 가지가 될 것입니다.",
-   "verdict": "관찰",
-   "verdict_reason": "재무 건전성(부채/자본 18%, 주식 수 -3.9%, 장부가 +49.7%)과 운영 성과(2분기 합산비율 86.6, 조정 ROE 44.2%)는 우수합니다. 그러나 현재 가격은 FY27 정상화 EPS $28.05 기준 8.2배로, 사이클 하락기에 받을 만한 멀티플과 큰 차이가 없습니다. 기준 시나리오 12개월 기대수익은 약 +10%인데 약세 시 -27%여서 손익비가 0.4배에 불과합니다. 자동차 평균 보험료 하락과 AI 쇼핑 우려는 11월 4일 3분기 실적에서 처음 숫자로 검증되므로 그 전까지는 관찰하고, $214 이하이거나 3분기 자동차 마진 유지가 확인되면 분할 편입을 검토하는 것이 합리적입니다.",
-   "conviction": 3,
-   "sources": [
-    {
-     "title": "Allstate Reports Excellent Operating Results (2026년 2분기 실적 보도자료, PR Newswire, 2026-08-05)",
-     "url": "https://www.prnewswire.com/news-releases/allstate-reports-excellent-operating-results-302844238.html"
-    },
-    {
-     "title": "Allstate 2분기 실적 보도자료 Exhibit 99.1 (Allstate IR)",
-     "url": "https://www.allstateinvestors.com/static-files/9a7f61ff-f520-4046-8b84-5464fa15c58c"
-    },
-    {
-     "title": "The Allstate Corporation Form 10-Q (2026-06-30, SEC)",
-     "url": "https://www.sec.gov/Archives/edgar/data/899051/000089905126000118/all-20260630.htm"
-    },
-    {
-     "title": "Allstate Second Quarter 2026 Earnings Presentation (Allstate IR)",
-     "url": "https://www.allstateinvestors.com/static-files/d60e2594-bfe6-43e7-9890-e045297901e5"
-    },
-    {
-     "title": "Allstate 1분기 실적 보도자료 (2026-03-31, Allstate IR)",
-     "url": "https://www.allstateinvestors.com/static-files/74c40863-b465-4bfe-b7ed-08304531a117"
-    },
-    {
-     "title": "August 2026 Monthly Release: 재해손실 7.48억 달러 (Allstate Newsroom)",
-     "url": "https://www.allstatenewsroom.com/news/august-2026-monthly-release"
-    },
-    {
-     "title": "4분기 2025 실적 자료: 40억 달러 자사주 매입 프로그램 승인 (Allstate IR)",
-     "url": "https://www.allstateinvestors.com/static-files/097402a1-9f4d-434c-95c6-0ed59fe5f2a1"
-    },
-    {
-     "title": "The Muse AI Panic Is More of a Test Than a Total Knockout for Allstate Stock (Barchart, 2026-09-28)",
-     "url": "https://www.barchart.com/story/news/4837073/the-muse-ai-panic-is-more-of-a-test-than-a-total-knockout-for-allstate-stock"
-    },
-    {
-     "title": "Insurify Blocks Meta's Muse Agent From Its Insurance Marketplace (PR Newswire, 2026-09-23)",
-     "url": "https://www.prnewswire.com/news-releases/insurify-blocks-metas-muse-agent-from-its-insurance-marketplace-302888038.html"
-    },
-    {
-     "title": "Citigroup Cuts Allstate Price Target to $215.00 (MarketBeat, 2026-10-02)",
-     "url": "https://www.marketbeat.com/instant-alerts/analyst-citigroup-cuts-allstate-nyse-all-price-target-to-21500-2026-10-02"
-    },
-    {
-     "title": "The Allstate Corporation (ALL) Analyst Ratings (StockAnalysis)",
-     "url": "https://stockanalysis.com/stocks/all/ratings"
-    },
-    {
-     "title": "Stock market news for Oct. 7, 2026: HSBC, Allstate 매수로 상향 (CNBC)",
-     "url": "https://www.cnbc.com/2026/10/06/stock-market-today-live-updates.html"
-    }
-   ],
-   "alert_level": "해당없음",
-   "data_checks": [
-    {
-     "metric": "FCF 마진(TTM)",
-     "dashboard_value": "17.7% (FCF 122.5억 달러)",
-     "verified_value": "약 17.6%. 영업현금흐름 TTM 124.7억 달러(2025년 101.1억 + 2026년 상반기 61.96억 - 2025년 상반기 38.37억)에서 설비투자 약 2.2억 달러를 빼 FCF 약 122.5억 달러, 공시 매출 TTM 약 695억 달러로 나눈 값. 보험료 선수 증가가 포함돼 실제 배당 가능 현금보다 과대 계상됨",
-     "source": "2026년 2분기 10-Q 현금흐름표, 2025년 10-K",
-     "status": "일치"
-    },
-    {
-     "metric": "PER 기준",
-     "dashboard_value": "향후 12개월 7.7배 / 2026년 6.5배 / FY27 8.2배",
-     "verified_value": "향후 12개월 컨센서스 조정 EPS $29.68 기준 7.7배를 주 기준으로 사용. 2026년 상반기 공시 조정 EPS $19.65로 보면 2026년 컨센서스 $35.38은 하반기 $15.7을 가정. TTM 공시 조정 EPS 약 $45.0(2025년 $34.83 + 2026년 상반기 $19.65 - 2025년 상반기 $9.46) 기준으로는 5.1배",
-     "source": "2분기 실적 보도자료 조정 순이익 대사표, 2025년 연간 조정 EPS $34.83",
-     "status": "일치"
-    },
-    {
-     "metric": "최근 분기 매출 성장률",
-     "dashboard_value": "+11.8%",
-     "verified_value": "+11.8% 일치(185.96억 vs 166.33억 달러). 다만 투자·파생 순이익 10.55억 달러(전년 -1.44억)를 빼면 약 +4.6%. 대시보드의 분기 매출 183.4억은 공시 185.96억과 소폭 차이",
-     "source": "2분기 실적 보도자료 손익계산서",
-     "status": "일치"
-    },
-    {
-     "metric": "최근 분기 EPS 성장률",
-     "dashboard_value": "+61.2%",
-     "verified_value": "GAAP 희석 EPS $12.51 vs $7.76으로 +61.2% 일치. 조정 EPS는 $8.99 vs $5.94로 +51.3%",
-     "source": "2분기 실적 보도자료",
-     "status": "일치"
-    },
-    {
-     "metric": "주식 수 변화",
-     "dashboard_value": "-3.7%",
-     "verified_value": "발행 보통주 2.535억 주 vs 2.638억 주로 -3.9%(2026-06 vs 2025-06)",
-     "source": "2분기 실적 보도자료",
-     "status": "일치"
-    }
-   ],
-   "verified_metrics": {
-    "fcf_margin_pct": 17.6,
-    "fcf_yield_pct": 21.1,
-    "pe_ntm": 7.7,
-    "pe_basis_note": "향후 12개월 컨센서스 조정 EPS $29.68 기준 7.7배(FY27 EPS $28.05 기준 8.2배, TTM 공시 조정 EPS 약 $45.0 기준 5.1배). FCF는 보험료 선수 증가가 포함돼 과대 계상된 값"
-   },
-   "evidence": {
-    "data_verified": "검증 완료",
-    "bear_case_status": "미해소",
-    "estimate_dispersion": "FY27 EPS 추정치는 저 $23.55, 평균 $28.05, 고 $34.35로 분산이 38.5%에 달합니다. 재해손실, 자동차 가격 경쟁, 준비금 재추정, 성과연동 투자수익의 불확실성이 크다는 뜻이고, 같은 가격에서도 PER이 6.7배에서 9.7배까지 달라집니다. 최근 30일 상향 3건, 하향 0건(90일 +6.0%)은 추정이 바닥에 가까워진 신호일 수 있으나 3분기 재해손실이 반영되기 전입니다.",
-    "reward_risk": "기준 $252(+10%), 강세 $336(+46%) 대 약세 $168(-27%)로 기준 시나리오 손익비는 약 0.4배입니다. 강세까지 확률 가중해도 약세 하락폭이 기준 상승폭의 2.7배라 지금 가격에서는 비대칭이 불리합니다.",
-    "conviction_basis": "핵심 수치는 공시로 검증을 마쳤습니다(FCF, 조정 EPS, 주식 수 모두 일치). 다만 가장 강한 반대 논리인 '사이클 고점 이익 + 자동차 가격 경쟁 + AI 쇼핑 이탈'이 3분기 숫자로 아직 검증되지 않아 미해소 상태입니다. EPS 추정 분산도 38.5%로 높아 확신도는 3입니다."
-   },
-   "decision_table": {
-    "action": "매수 보류",
-    "buy_below": 214,
-    "price_logic": "기준 FY27 조정 EPS $28.0 × 손해보험 사이클 하락기 적정 PER 9배 = $252, 여기에 15% 안전마진을 적용해 약 $214. 장부가 $123.38 대비 P/B 약 1.7배로, 조정 ROE 20%대 정상화를 가정해도 무리 없는 수준입니다.",
-    "scenarios": [
-     {
-      "name": "약세",
-      "eps": 21,
-      "pe": 8,
-      "price": 168,
-      "horizon": "12개월",
-      "assumption": "업계 가격 인하와 AI 쇼핑 확산으로 자동차 평균 보험료가 3~5% 하락하고 기초 합산비율이 93~94로 악화되며, 재해손실 정상화와 준비금 환입 소멸이 겹쳐 FY27 EPS가 컨센서스 대비 25% 낮아지는 경우입니다."
-     },
-     {
-      "name": "기준",
-      "eps": 28,
-      "pe": 9,
-      "price": 252,
-      "horizon": "12개월",
-      "assumption": "자동차 기초 합산비율이 90 안팎으로 완만히 오르고 주택보험 가격 인상·투자수익·연 4% 주식 소각이 이를 일부 상쇄해, 컨센서스대로 FY27 EPS $28 수준으로 정상화되는 경우입니다."
-     },
-     {
-      "name": "강세",
-      "eps": 32,
-      "pe": 10.5,
-      "price": 336,
-      "horizon": "12개월",
-      "assumption": "자동차 마진이 80대 후반에서 유지되고 유지율이 안정돼 AI 쇼핑 우려가 걷히며, 재해손실이 평년 수준에 머물고 분기 10억 달러 매입이 이어져 EPS가 컨센서스 고점 근처로 나오는 경우입니다."
-     }
-    ],
-    "next_checks": [
-     {
-      "metric": "9월 재해손실 발표 후 3분기 누적 재해손실",
-      "threshold": "3분기 합계 20억 달러 초과(7~8월 14.3억 + 9월 5.7억 초과) 시 3분기 EPS 하향 위험",
-      "date": "2026-10-15"
-     },
-     {
-      "metric": "3분기 자동차 기초 합산비율과 원수보험료 증가율",
-      "threshold": "기초 합산비율 90 이하, 원수보험료 증가율 0% 이상, 자동차 계약 수 증가율 2% 이상 유지",
-      "date": "2026-11-04"
-     },
-     {
-      "metric": "3분기 자사주 매입액과 잔여 한도",
-      "threshold": "분기 매입 7.5억 달러 이상 유지(2분기 10억 달러)",
-      "date": "2026-11-04"
-     },
-     {
-      "metric": "4분기 실적과 2027년 자본 환원 계획(신규 자사주 매입 프로그램)",
-      "threshold": "신규 프로그램 30억 달러 이상, FY27 컨센서스 EPS $26 이상 유지",
-      "date": "2027-02-04"
-     }
-    ],
-    "change_triggers": [
-     {
-      "condition": "주가 $214 이하이면서 3분기 자동차 기초 합산비율 90 이하와 계약 수 +2% 이상 유지 확인",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "3분기 자동차 기초 합산비율 92 초과 또는 자동차 원수보험료 증가율 마이너스 전환",
-      "new_action": "관망"
-     },
-     {
-      "condition": "회사가 유지율 하락을 공시하거나 AI 비교쇼핑 확산(주요 플랫폼의 에이전트 접근 허용)으로 가격 인하 가속을 언급",
-      "new_action": "관망"
-     },
-     {
-      "condition": "FY27 컨센서스 EPS가 $25 미만으로 하향",
-      "new_action": "매수 보류"
-     }
-    ]
-   }
-  }
- },
- "FSLR": {
-  "analyzed_date": "2026-10-11",
-  "price": 177.82,
-  "eps_next_fy": 23.15513,
-  "next_earnings": "2026-10-29",
-  "analysis": {
-   "one_line_thesis": "미국 유일의 대형 비실리콘(CdTe) 모듈 제조사가 Section 232 수입 하한가(모듈 와트당 0.38달러+15% 관세, 12월 4일 발효)와 45X 세액공제라는 정책 해자 덕분에 2027년 예상 EPS 기준 PER 7.7배까지 싸졌습니다. 다만 이익의 약 80%가 45X 보조금이고 신규 수주와 백로그가 줄고 있습니다. 그래서 '싸지만 정책 의존도가 높은 종목'으로 보고, 10월 29일 3분기 실적에서 Section 232 이후 수주와 단가가 실제로 붙는지 확인한 뒤 편입을 판단하는 것이 맞습니다.",
-   "quality": {
-    "score": 3,
-    "moat": "해자는 세 가지입니다. 중국 폴리실리콘 공급망과 무관한 CdTe 박막 기술, 2027년 약 17.7GW에 이를 미국 내 수직계열화 생산능력, 그리고 FEOC(우려 외국기관) 규정 적합성입니다. 백로그 45.1GW 중 약 41GW에 미국산 사용(domestic content) 요건이 붙어 있습니다. Google 데이터센터용 Steel River(1단계 1.6GW) 등 하이퍼스케일러 프로젝트가 '공급 확실성'을 이유로 이 회사를 고르고 있습니다. 반면 이 해자의 상당 부분은 기술 우위보다 정책(45X 세액공제, Section 232, 301 관세)이 만든 것이어서 정책이 바뀌면 함께 약해질 수 있습니다.",
-    "growth_durability": "2025년 매출은 52.2억달러(+24%)였지만 2026년 가이던스는 49~52억달러로 정체 내지 감소입니다. 2분기 매출도 10.6억달러(-4%)로 줄었는데, 전년 계약해지 수익이 빠진 영향이 큽니다. 2분기 EPS 3.92달러(+23%)와 총이익률 57%(+12%p)에는 일회성 IEEPA 관세 환급 효과 8,900만달러(세전 주당 약 0.8달러)가 들어 있습니다. 이를 빼면 컨센서스(2.90달러) 대비 초과폭은 약 10%로 줄어듭니다. 이익 성장의 주된 동력은 45X 적격 물량 확대(2026년 공제액 21.0억~21.9억달러 가이던스)입니다.",
-    "summary": "회사 자체의 질은 좋지만 이익 구조를 보면 2026년 조정 EBITDA 가이던스(26억~28억달러)의 약 75~84%가 45X 세액공제입니다. 공제가 없다면 영업 경제성은 훨씬 얇습니다. 백로그도 1분기 말 47.9GW에서 2분기 말 45.1GW로 줄어 출하가 신규 수주를 앞지르고 있습니다. CuRe 기술 상용화와 페로브스카이트 파일럿(2027년 상반기)은 기술 해자를 넓힐 수 있는 요소지만 아직 실적으로 확인되지는 않았습니다."
-   },
-   "financial_health": {
-    "score": 4,
-    "cash_flow": "TTM FCF는 15억달러(FCF 마진 29.7%), 주식보상비용은 2,000만달러에 불과합니다. 보상비를 빼도 시가총액 191억달러 대비 약 7.7%의 FCF 수익률입니다. 다만 2026년 상반기 영업현금흐름은 -3.6억달러, 설비투자는 2.8억달러였습니다. 현금흐름은 45X 공제를 일괄 매각하는 시점에 크게 좌우되며, 순현금은 2025년 말 24억달러에서 6월 말 17억달러로 줄었습니다.",
-    "debt": "2분기에 인도 DFC 대출을 전액 조기상환해 총현금과 순현금이 모두 17억달러가 됐습니다. 순부채/EBITDA는 -0.64배로 사실상 무차입입니다. 2026년 연말 순현금 가이던스는 17억~23억달러로, 회사가 목표로 하는 장기 현금 범위(15억~20억달러) 안에 있습니다.",
-    "dilution": "1년간 주식수는 0.21% 늘어 희석은 거의 없습니다. 반면 자사주 매입도 없습니다. 현금은 사우스캐롤라이나 공장(약 3.3억달러), 페로브스카이트 R&D, 설비투자(2026년 8억~10억달러 가이던스)에 우선 배분돼 주주환원으로 주당가치가 늘어나는 구조는 아닙니다.",
-    "summary": "부채 위험이 없고 보상비 희석도 미미해 재무 건전성은 우수합니다. 다만 FCF의 원천이 상당 부분 45X 공제 매각이라 보조금 의존도가 높고, 자사주 매입이 없어 주가 저평가를 회사가 직접 활용하지는 않습니다. 금리 상승(9월 24일 10년물 5.2%)은 회사 재무보다 고객 프로젝트 자금조달을 통해 수요 쪽에 부담을 줍니다."
-   },
-   "valuation": {
-    "score": 4,
-    "current_view": "주가 177.82달러는 TTM EPS 16.22달러 대비 11.0배, 2026년 추정 EPS(약 17.6달러) 대비 약 10배, 2027년 컨센서스 23.16달러 대비 7.7배입니다. EV(약 174억달러)는 2026년 조정 EBITDA 중간값의 약 6.4배입니다. 주가는 6월 3일 고점(약 321달러) 대비 -44%, 연초 대비 약 -32%이고, 애널리스트 평균 목표가 274달러와는 약 54% 차이가 납니다. 시장은 45X 공제가 2030년부터 단계적으로 줄어드는 점과 수주 둔화를 반영해 '보조금을 뺀 이익'에 낮은 배수를 주고 있습니다.",
-    "upside_scenario": "Section 232가 12월 4일 발효된 뒤 수입 모듈 가격이 와트당 0.40달러 이상으로 굳으면(현재 현물가 약 0.46달러, Intertek CEA) 신규 수주 단가가 기존 백로그 평균(약 0.30달러)보다 크게 높아집니다. 실제로 최근 수주 단가는 0.36달러였습니다. 이 경우 2027년 EPS 23달러에 11배만 적용해도 약 255달러(+43%)가 나옵니다. 2026~2029년 45X 공제만 연 20억달러 이상, 누적 80억달러 이상이 법으로 정해져 있다는 점도 하방을 받쳐 줍니다. 이 시나리오가 정당화되려면 백로그가 다시 늘고, 신규 수주 단가가 0.35달러 이상으로 유지돼야 합니다.",
-    "summary": "숫자상으로는 확실히 싸지만, 싼 이유(이익의 약 80%가 보조금, 매출 정체, 백로그 감소, 금리 민감도)도 분명합니다. 정책 환경은 오히려 개선됐습니다(Section 232 확정, 45X 유지). 그래서 '정책 수혜가 수주로 이어지는지'만 확인되면 재평가 여지가 크다고 봅니다."
-   },
-   "catalysts": [
-    {
-     "event": "2026년 3분기 실적 발표",
-     "timing": "2026-10-29 (예상)",
-     "impact": "불확실",
-     "detail": "회사 가이던스는 판매량 3.9~4.5GW, 조정 EBITDA 6.25억~7.75억달러입니다. 핵심은 Section 232 발표(8월 6일) 이후의 신규 수주량과 단가입니다. 7월에 이미 약 2GW를 수주했고, 선행조건부 계약 2GW 이상과 협상 중인 2GW가 더 있다고 밝혔습니다. 이것이 확정 수주로 전환돼 백로그가 반등하는지가 투자 판단의 1차 검증 지점입니다."
-    },
-    {
-     "event": "Section 232 폴리실리콘·파생상품 수입 하한가(MIP) 및 15% 관세 발효",
-     "timing": "2026-12-04",
-     "impact": "긍정",
-     "detail": "모듈 와트당 0.38달러, 셀 0.22달러의 최저수입가격에 15% 종가세와 기존 301조 관세(10~12.5%)가 겹칩니다. CdTe 기반인 이 회사는 적용 대상 밖이라 상대 가격경쟁력과 신규 수주 단가 협상력이 직접 개선됩니다. 다만 8월 6일 이전 고정가 계약에는 예외가 있어 효과는 2027년 계약부터 본격화될 가능성이 큽니다."
-    },
-    {
-     "event": "사우스캐롤라이나 3.7GW 마감(finishing) 공장 1단계 가동",
-     "timing": "2026년 하반기 (2단계는 2027년 중반)",
-     "impact": "긍정",
-     "detail": "해외(말레이시아·베트남) 반제품을 미국에서 마감해 FEOC 적합 미국산 물량을 늘리는 공장으로, 2027년 미국 생산능력 약 17.7GW 달성의 핵심입니다. 지금은 약 20% 수준으로 저가동 중인 동남아 공장의 활용도를 높여 분기 약 3,000만달러의 저가동 비용을 줄일 수 있습니다. 2단계가 2027년 중반으로 미뤄진 점은 일정 리스크입니다."
-    },
-    {
-     "event": "FY2026 4분기 실적 및 2027년 가이던스",
-     "timing": "2027-02 (예상)",
-     "impact": "불확실",
-     "detail": "컨센서스 2027년 EPS 23.16달러(+32%)를 뒷받침하는 판매량·단가·45X 규모가 제시되는지가 관건입니다. 2026년 2월에도 매출 가이던스(49억~52억달러)가 컨센서스(61.6억달러)를 크게 밑돌아 주가가 하루 13% 넘게 떨어진 전례가 있습니다."
-    },
-    {
-     "event": "FEOC 최종 규정 및 45X 관련 정책 결정",
-     "timing": "2026년 말~2027년 (시점 미정)",
-     "impact": "불확실",
-     "detail": "최종 FEOC 규정이 엄격할수록 중국 공급망에 의존하는 경쟁사가 불리해져 이 회사에 유리합니다. 반대로 45X 공제의 축소나 조기 종료 논의가 다시 나오면 이익의 약 80%가 흔들릴 수 있는 최대 변수입니다."
-    },
-    {
-     "event": "TOPCon 특허 소송 진행(JA Solar·American Panel Solutions 제소) 및 동남아 공장 장기 활용 결정",
-     "timing": "2026-10 이후 순차",
-     "impact": "불확실",
-     "detail": "9월 15일 ITC 337조 제소를 철회하고 연방법원 소송으로 전환해 빠른 수입금지 기대가 사라졌고, 이 소식으로 주가가 크게 빠졌습니다. 10월 1일 JA Solar 제소로 로열티나 합의 수익 가능성은 남아 있습니다. 약 1.8GW 해외 완제품 생산능력을 어떻게 쓸지에 대한 결정도 대기 중입니다."
-    }
-   ],
-   "bear_case": {
-    "summary": "가장 강한 약세 논리는 '이 회사는 보조금으로 이익을 내는 제조사'라는 것입니다. 2026년 45X 공제 21억~21.9억달러가 조정 EBITDA의 약 80%이고, 공제는 2030년부터 단계적으로 줄어듭니다. 그 사이 매출은 정체돼 있고 백로그는 47.9GW에서 45.1GW로 줄었습니다. 여기에 10년물 5.2%, 30년물 5.48%의 고금리가 유틸리티급 프로젝트의 자금조달을 압박합니다. 동남아 공장 저가동, 국내 운송비 상승, 관세 비용(순 6,000만~8,000만달러)도 부담입니다. 내부자 순매도와 집단소송도 투자심리를 누르고 있습니다.",
-    "key_risks": [
-     "정책 의존: 45X 공제가 이익의 약 75~84%를 차지합니다. 입법이나 행정 변화로 공제 금액, 양도성, 적격 요건이 바뀌면 EPS가 크게 줄어듭니다.",
-     "수주 둔화와 백로그 소진: 분기당 출하 약 4GW 대비 신규 수주가 부족해 백로그가 1분기 47.9GW에서 2분기 45.1GW로 줄었습니다. 경영진이 '수량보다 가격'을 우선하는 선별 수주 전략을 이어 가고 있어 2028년 이후 물량 가시성이 낮아질 수 있습니다.",
-     "금리와 프로젝트 금융: 고금리로 유틸리티급 태양광 프로젝트의 경제성이 나빠지면 주문 지연이나 해지(de-booking) 위험이 커집니다. 9월 24일 금리 급등일에 주가가 하루 10.3% 떨어지며 52주 신저가를 기록한 것이 그 민감도를 보여 줍니다.",
-     "이익의 질: 2분기 EPS 서프라이즈(+36%)에는 일회성 IEEPA 관세 환급 효과 8,900만달러가 포함돼 있습니다. 반복 가능한 이익 개선 폭은 헤드라인보다 작습니다.",
-     "경쟁 기술: 미국 내에서 TOPCon 셀·모듈 조립이 늘면 수입 하한가 효과가 줄고 시장가격이 와트당 0.30달러 수준으로 돌아갈 수 있습니다(Intertek CEA 전망). ITC 제소 철회로 특허를 통한 방어 속도도 느려졌습니다."
-    ],
-    "thesis_breakers": [
-     "3분기(10/29)와 4분기 실적에서 분기 신규 수주가 출하량에 못 미쳐 백로그가 2개 분기 연속 감소하고 40GW 아래로 내려가는 경우",
-     "Section 232 발효(12/4) 이후에도 신규 미국 수주 단가가 와트당 0.33달러 이하로 떨어지는 경우(최근 0.36달러, 기존 백로그 평균 약 0.30달러)",
-     "45X 공제 축소·조기 종료 법안이 통과되거나, FEOC 등 하위 규정으로 이 회사의 공제 적격 물량이 줄어드는 경우",
-     "2027년 가이던스에서 조정 EBITDA가 2026년 수준(26억~28억달러)을 밑돌거나 판매량 증가가 제시되지 않는 경우",
-     "고객 계약 해지(de-booking)가 분기 1GW 이상으로 늘거나 하이퍼스케일러 대형 프로젝트가 취소·연기되는 경우",
-     "사우스캐롤라이나 공장 1단계 가동이 2027년 상반기 이후로 다시 미뤄지는 경우"
-    ]
-   },
-   "thesis_status": "해당없음",
-   "thesis_status_reason": "신규 편입 후보라 기존 보유 논리가 없습니다. 편입을 검토할 때의 기준점은 '백로그 반등 + 신규 수주 단가 와트당 0.35달러 이상 + 45X 제도 유지' 세 가지입니다.",
-   "verdict": "관찰",
-   "verdict_reason": "2027년 예상 기준 PER 7.7배, EV/EBITDA 약 6.4배, 순현금 17억달러, SBC를 빼고도 7%대인 FCF 수익률은 매우 싸 보입니다. 정책 환경도 Section 232 확정(12월 4일 발효)과 45X 유지로 오히려 좋아졌습니다. 그러나 이익의 약 80%가 보조금이고, 매출은 정체(-4%)돼 있으며, 백로그는 줄고 있고, 2분기 서프라이즈의 상당 부분이 일회성입니다. 이번 주가 하락이 비합리적이라고 단정하기 어렵습니다. 특히 가장 중요한 검증(Section 232 이후 수주량과 단가가 실제로 반등하는지)이 3주 뒤인 10월 29일 3분기 실적에서 바로 확인됩니다. 그래서 지금은 '관찰'로 두고, 그 실적에서 백로그 순증과 와트당 0.35달러 이상의 신규 수주가 확인되면 편입 적합으로 올리는 것을 권합니다.",
-   "conviction": 3,
-   "sources": [
-    {
-     "title": "First Solar, Inc. Announces Second Quarter 2026 Financial Results and Reaffirms Guidance (Business Wire, 2026-07-30)",
-     "url": "https://www.businesswire.com/news/home/20260730673319/en/First-Solar-Inc.-Announces-Second-Quarter-2026-Financial-Results-and-Reaffirms-Guidance"
-    },
-    {
-     "title": "First Solar (FSLR) Q2 2026 Earnings Call Transcript (StockAnalysis)",
-     "url": "https://stockanalysis.com/stocks/fslr/transcripts/658589-q2-2026"
-    },
-    {
-     "title": "First Solar, Inc. Announces First Quarter 2026 Financial Results and Reaffirms Guidance (SEC EX-99.1)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1274494/000127449426000108/ex991pressreleaseq1-2026.htm"
-    },
-    {
-     "title": "First Solar Q2 2026 net cash decrease and South Carolina capex (AOL / Business Wire)",
-     "url": "https://www.aol.com/articles/first-solar-inc-announces-second-200200000.html"
-    },
-    {
-     "title": "Adjusting Imports of Polysilicon and its Derivatives into the United States (The White House, 2026-08-06)",
-     "url": "https://www.whitehouse.gov/presidential-actions/2026/08/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states/"
-    },
-    {
-     "title": "First Solar Applauds Comprehensive Section 232 Action on Polysilicon and Derivatives (Business Wire)",
-     "url": "https://www.businesswire.com/news/home/20260806572170/en/First-Solar-Applauds-Comprehensive-Section-232-Action-on-Polysilicon-and-Derivatives"
-    },
-    {
-     "title": "Section 232 tariffs push U.S. module prices to 2023 levels, but analysts see a path back to 30 cents per watt (pv magazine USA)",
-     "url": "https://pv-magazine-usa.com/2026/08/31/section-232-tariffs-push-u-s-module-prices-to-2023-levels-but-analysts-see-a-path-back-to-30-cents-per-watt"
-    },
-    {
-     "title": "Solar Stocks Slide as High Borrowing Costs Weigh on Project Financing: First Solar Sinks 8% (24/7 Wall St.)",
-     "url": "https://247wallst.com/investing/2026/09/24/solar-stocks-slide-as-high-borrowing-costs-weigh-on-project-financing-first-solar-sinks-8-solaredge-falls-5-enphase-energy-drops-4/"
-    },
-    {
-     "title": "First Solar Falls as Investors Weigh Patent-Case Shift and a Lower Price Target (Quiver Quantitative)",
-     "url": "https://www.quiverquant.com/news/First+Solar+Falls+as+Investors+Weigh+Patent-Case+Shift+and+a+Lower+Price+Target"
-    },
-    {
-     "title": "Why First Solar (FSLR) Is Down 13.9% After Rising Tax Credits Meet ITC Trade Scrutiny (Simply Wall St)",
-     "url": "https://simplywall.st/stocks/us/semiconductors/nasdaq-fslr/first-solar/news/why-first-solar-fslr-is-down-139-after-rising-tax-credits-me"
-    },
-    {
-     "title": "First Solar (FSLR) Falls Following Disappointing Guidance for Q1 2026 (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/news/first-solar-fslr-falls-following-152057026.html"
-    },
-    {
-     "title": "First Solar Selects South Carolina for New US Production Facility (Business Wire)",
-     "url": "https://www.businesswire.com/news/home/20251114690346/en/First-Solar-Selects-South-Carolina-for-New-US-Production-Facility"
-    },
-    {
-     "title": "First Solar, Inc., News (Investor Relations: TOPCon IP strategy, JA Solar lawsuit)",
-     "url": "https://investor.firstsolar.com/news/default.aspx"
-    }
-   ]
   }
  },
  "MSTR": {
@@ -3306,7 +2651,7 @@
    "version": 1,
    "buy_below": 54.0,
    "last_price": 64.4,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -3567,7 +2912,7 @@
    "version": 1,
    "buy_below": 37,
    "last_price": 44.7,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -4605,7 +3950,7 @@
    "version": 1,
    "buy_below": 900,
    "last_price": 1183.17,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -5164,7 +4509,7 @@
    "version": 1,
    "buy_below": 1060,
    "last_price": 1339.74,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -7035,7 +6380,7 @@
    "version": 1,
    "buy_below": 42,
    "last_price": 45.36,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -8095,7 +7440,7 @@
    "version": 1,
    "buy_below": 318,
    "last_price": 387.49,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -8580,7 +7925,7 @@
    "version": 1,
    "buy_below": 146.0,
    "last_price": 172.42,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  },
@@ -8824,7 +8169,7 @@
    "version": 1,
    "buy_below": 132.0,
    "last_price": 177.92,
-   "observed_date": "2026-12-06",
+   "observed_date": "2026-12-07",
    "pending": false
   }
  }
