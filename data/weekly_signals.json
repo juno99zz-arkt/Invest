@@ -1,6 +1,6 @@
 {
- "built_at_kst": "2026-12-06 06:14",
- "week": "2026-12-06",
+ "built_at_kst": "2026-12-07 06:14",
+ "week": "2026-12-07",
  "universe_size": 519,
  "m1": {
   "investors": [
@@ -732,30 +732,30 @@
     "sector": "Industrials",
     "sector_kr": "산업재",
     "stocks": 80,
-    "eps_revision_pct_30d": 0.28,
+    "eps_revision_pct_30d": 0.25,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.63,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.01,
-     0.29,
-     0.97,
-     1.16
+     0.26,
+     0.81,
+     1.07
     ]
    },
    {
     "sector": "Healthcare",
     "sector_kr": "헬스케어",
     "stocks": 61,
-    "eps_revision_pct_30d": 0.26,
+    "eps_revision_pct_30d": 0.14,
     "eps_revision_pct_7d": 0.0,
     "upgrade_ratio": 0.61,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.01,
-     0.14,
+     0.11,
      0.27,
      0.33
     ]
@@ -765,8 +765,8 @@
     "sector_kr": "유틸리티",
     "stocks": 31,
     "eps_revision_pct_30d": 0.13,
-    "eps_revision_pct_7d": 0.01,
-    "upgrade_ratio": 0.65,
+    "eps_revision_pct_7d": 0.02,
+    "upgrade_ratio": 0.66,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
@@ -797,15 +797,15 @@
     "sector_kr": "필수소비재",
     "stocks": 32,
     "eps_revision_pct_30d": -0.01,
-    "eps_revision_pct_7d": -0.01,
-    "upgrade_ratio": 0.56,
+    "eps_revision_pct_7d": -0.0,
+    "upgrade_ratio": 0.57,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      -0.03,
      0.02,
      -0.26,
-     -0.21
+     -0.19
     ]
    },
    {
@@ -846,14 +846,14 @@
     "stocks": 30,
     "eps_revision_pct_30d": -0.53,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.39,
+    "upgrade_ratio": 0.41,
     "momentum": "↓하락중",
     "sparkline": [
      0.0,
      0.0,
      -0.17,
      -0.73,
-     -0.43
+     -0.39
     ]
    },
    {
@@ -862,7 +862,7 @@
     "stocks": 21,
     "eps_revision_pct_30d": -0.85,
     "eps_revision_pct_7d": -0.13,
-    "upgrade_ratio": 0.61,
+    "upgrade_ratio": 0.58,
     "momentum": "↓하락중",
     "sparkline": [
      0.0,
@@ -1288,7 +1288,7 @@
   ]
  },
  "m5": {
-  "period": "2026-11-21 ~ 2026-12-05",
+  "period": "2026-11-22 ~ 2026-12-06",
   "buy": [
    {
     "ticker": "PLTR",
