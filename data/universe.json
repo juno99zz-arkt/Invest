@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "tickers": [
 [
 "A",
@@ -56,10 +56,6 @@
 [
 "AEP",
 "American Electric Power"
-],
-[
-"AES",
-"AES Corporation"
 ],
 [
 "AFL",
@@ -1610,6 +1606,10 @@
 "Rocket Lab Corporation Common Stock"
 ],
 [
+"RKT",
+"Rocket Companies"
+],
+[
 "RL",
 "Ralph Lauren Corporation"
 ],
@@ -1680,6 +1680,10 @@
 [
 "SMCI",
 "Supermicro"
+],
+[
+"SN",
+"SharkNinja"
 ],
 [
 "SNA",
@@ -1772,10 +1776,6 @@
 [
 "TDY",
 "Teledyne Technologies"
-],
-[
-"TECH",
-"Bio-Techne"
 ],
 [
 "TEL",
