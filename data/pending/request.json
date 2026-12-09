@@ -196,8 +196,8 @@
     "eps_ntm_est": 27.6,
     "forward_pe_yahoo": 7.5,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 13.08,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 12.7,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 262.51575,
     "analyst_rating_mean_1buy_5sell": 2.97436,
     "analysts": 33.0
@@ -221,8 +221,8 @@
     "fcf_ttm_b": 10.59,
     "sbc_ttm_b": 2.07,
     "buyback_ttm_b": 9.29,
-    "fcf_margin_pct": 36.0,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 38.5,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": 0.12,
     "share_count_change_pct": -6.9,
@@ -273,12 +273,12 @@
    "return_1y_pct": -39.4,
    "from_52w_high_pct": -41.8,
    "quant_score": {
-    "score": 71.4,
+    "score": 71.6,
     "quality": 82,
     "health": 69,
-    "value": 80,
+    "value": 81,
     "revisions": 57,
-    "score_before": null
+    "score_before": 71.4
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -321,8 +321,8 @@
     "eps_ntm_est": 15.73,
     "forward_pe_yahoo": 8.0,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 3.96,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 4.4,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 236.59035,
     "analyst_rating_mean_1buy_5sell": 1.67188,
     "analysts": 58.0
@@ -346,8 +346,8 @@
     "fcf_ttm_b": 127.01,
     "sbc_ttm_b": 7.24,
     "buyback_ttm_b": 55.31,
-    "fcf_margin_pct": 27.4,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 41.1,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -0.24,
     "share_count_change_pct": -0.82,
@@ -398,12 +398,12 @@
    "return_1y_pct": -27.4,
    "from_52w_high_pct": -44.4,
    "quant_score": {
-    "score": 81.4,
-    "quality": 94,
+    "score": 82.7,
+    "quality": 96,
     "health": 72,
-    "value": 65,
+    "value": 69,
     "revisions": 91,
-    "score_before": null
+    "score_before": 81.4
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -435,8 +435,8 @@
     "eps_ntm_est": 5.8,
     "forward_pe_yahoo": 7.7,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 13.83,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 13.8,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 50.15385,
     "analyst_rating_mean_1buy_5sell": null,
     "analysts": 26.0
@@ -460,8 +460,8 @@
     "fcf_ttm_b": 2.08,
     "sbc_ttm_b": null,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": 22.8,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 22,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": 0.53,
     "share_count_change_pct": -4.4,
@@ -517,7 +517,7 @@
     "health": 65,
     "value": 77,
     "revisions": 89,
-    "score_before": null
+    "score_before": 76.8
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -547,8 +547,8 @@
     "eps_ntm_est": 12.07,
     "forward_pe_yahoo": 14.4,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 4.67,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 5.8,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 205.8,
     "analyst_rating_mean_1buy_5sell": 2.42105,
     "analysts": 15.0
@@ -572,8 +572,8 @@
     "fcf_ttm_b": 1.65,
     "sbc_ttm_b": 0.4,
     "buyback_ttm_b": 0.85,
-    "fcf_margin_pct": 16.3,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 24.1,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -0.39,
     "share_count_change_pct": -2.0,
@@ -624,12 +624,12 @@
    "return_1y_pct": 53.8,
    "from_52w_high_pct": -24.4,
    "quant_score": {
-    "score": 76.3,
-    "quality": 76,
+    "score": 78.4,
+    "quality": 79,
     "health": 73,
-    "value": 57,
+    "value": 63,
     "revisions": 95,
-    "score_before": null
+    "score_before": 76.3
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -657,8 +657,8 @@
     "eps_ntm_est": 20.54,
     "forward_pe_yahoo": 20.9,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 3.37,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 3.6,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 466.43668,
     "analyst_rating_mean_1buy_5sell": 1.54286,
     "analysts": 33.0
@@ -682,8 +682,8 @@
     "fcf_ttm_b": 4.87,
     "sbc_ttm_b": null,
     "buyback_ttm_b": 3.23,
-    "fcf_margin_pct": 48.9,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 64.1,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": 0.06,
     "share_count_change_pct": -2.13,
@@ -734,12 +734,12 @@
    "return_1y_pct": -37.9,
    "from_52w_high_pct": -40.4,
    "quant_score": {
-    "score": 70.0,
+    "score": 71.1,
     "quality": 95,
     "health": 69,
-    "value": 36,
+    "value": 40,
     "revisions": 78,
-    "score_before": null
+    "score_before": 70.0
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -769,8 +769,8 @@
     "eps_ntm_est": 4.09,
     "forward_pe_yahoo": 47.3,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": -2.14,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": -2.18,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 253.03384,
     "analyst_rating_mean_1buy_5sell": 1.68293,
     "analysts": 39.0
@@ -794,8 +794,8 @@
     "fcf_ttm_b": -40.16,
     "sbc_ttm_b": 4.74,
     "buyback_ttm_b": 5.03,
-    "fcf_margin_pct": null,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": -122.2,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -4.31,
     "share_count_change_pct": 3.85,
@@ -840,12 +840,12 @@
    "return_1y_pct": -14.3,
    "from_52w_high_pct": -34.7,
    "quant_score": {
-    "score": 66.9,
-    "quality": 62,
-    "health": 74,
-    "value": 35,
+    "score": 56.6,
+    "quality": 53,
+    "health": 53,
+    "value": 19,
     "revisions": 93,
-    "score_before": null
+    "score_before": 66.9
    },
    "data_conflicts": [
     {
@@ -885,8 +885,8 @@
     "eps_ntm_est": 66.25,
     "forward_pe_yahoo": 17.3,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 6.02,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 6.1,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 1694.75,
     "analyst_rating_mean_1buy_5sell": 1.57143,
     "analysts": 12.0
@@ -910,8 +910,8 @@
     "fcf_ttm_b": 2.44,
     "sbc_ttm_b": 0.04,
     "buyback_ttm_b": 0.44,
-    "fcf_margin_pct": 17.0,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 19.5,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -0.81,
     "share_count_change_pct": -0.2,
@@ -962,12 +962,12 @@
    "return_1y_pct": 13.8,
    "from_52w_high_pct": -43.8,
    "quant_score": {
-    "score": 73.9,
-    "quality": 67,
+    "score": 74.5,
+    "quality": 68,
     "health": 74,
-    "value": 70,
+    "value": 72,
     "revisions": 83,
-    "score_before": null
+    "score_before": 73.9
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -995,8 +995,8 @@
     "eps_ntm_est": 9.76,
     "forward_pe_yahoo": 18.7,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 4.37,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 4.3,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 321.05267,
     "analyst_rating_mean_1buy_5sell": 1.4375,
     "analysts": 30.0
@@ -1020,8 +1020,8 @@
     "fcf_ttm_b": 3.11,
     "sbc_ttm_b": 0.06,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": 22.6,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 23.9,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -0.11,
     "share_count_change_pct": 0.72,
@@ -1072,12 +1072,12 @@
    "return_1y_pct": 1.9,
    "from_52w_high_pct": -50.8,
    "quant_score": {
-    "score": 73.6,
+    "score": 73.9,
     "quality": 74,
     "health": 71,
-    "value": 62,
+    "value": 63,
     "revisions": 85,
-    "score_before": null
+    "score_before": 73.6
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -1105,8 +1105,8 @@
     "eps_ntm_est": 5.48,
     "forward_pe_yahoo": 10.2,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 12.21,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 13,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 71.11111,
     "analyst_rating_mean_1buy_5sell": 2.25,
     "analysts": 27.0
@@ -1130,8 +1130,8 @@
     "fcf_ttm_b": 6.64,
     "sbc_ttm_b": null,
     "buyback_ttm_b": 0.21,
-    "fcf_margin_pct": 19.7,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 28.1,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": 0.59,
     "share_count_change_pct": 1.48,
@@ -1182,12 +1182,12 @@
    "return_1y_pct": 32.1,
    "from_52w_high_pct": -17.1,
    "quant_score": {
-    "score": 67.3,
-    "quality": 59,
+    "score": 69.3,
+    "quality": 61,
     "health": 65,
-    "value": 61,
+    "value": 67,
     "revisions": 81,
-    "score_before": null
+    "score_before": 67.3
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -1218,8 +1218,8 @@
     "eps_ntm_est": 22.3,
     "forward_pe_yahoo": 4.1,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": -57.6,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": -0.1,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 233.26666,
     "analyst_rating_mean_1buy_5sell": 1.25,
     "analysts": 15.0
@@ -1243,8 +1243,8 @@
     "fcf_ttm_b": -17.37,
     "sbc_ttm_b": 0.05,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": -654.5,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": -5.7,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": null,
     "share_count_change_pct": 46.97,
@@ -1295,12 +1295,12 @@
    "return_1y_pct": -62.0,
    "from_52w_high_pct": -64.2,
    "quant_score": {
-    "score": 50.7,
-    "quality": 31,
+    "score": 51.2,
+    "quality": 33,
     "health": 28,
-    "value": 50,
+    "value": 51,
     "revisions": 82,
-    "score_before": null
+    "score_before": 50.7
    },
    "data_conflicts": [
     {
@@ -1339,8 +1339,8 @@
     "eps_ntm_est": 1.26,
     "forward_pe_yahoo": 35.5,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 5.58,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "fcf_yield_pct": 5.7,
+    "fcf_yield_basis": "AI 검증 확정값",
     "analyst_target_mean": 89.06846,
     "analyst_rating_mean_1buy_5sell": 2.35484,
     "analysts": 26.0
@@ -1364,8 +1364,8 @@
     "fcf_ttm_b": 0.7,
     "sbc_ttm_b": 0.21,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": 8.6,
-    "fcf_margin_basis": "Yahoo 요약",
+    "fcf_margin_pct": 22.1,
+    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -4.68,
     "share_count_change_pct": 7.47,
@@ -1416,12 +1416,12 @@
    "return_1y_pct": -44.8,
    "from_52w_high_pct": -63.3,
    "quant_score": {
-    "score": 33.7,
-    "quality": 33,
+    "score": 38.8,
+    "quality": 40,
     "health": 78,
-    "value": 21,
+    "value": 35,
     "revisions": 15,
-    "score_before": null
+    "score_before": 33.7
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -2287,67 +2287,77 @@
  },
  "scores": {
   "ADBE": {
-   "score": 71.4,
+   "score": 71.6,
    "quality": 82,
    "health": 69,
-   "value": 80,
+   "value": 81,
    "revisions": 57,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 36.0,
-   "fcf_yield_pct": 11.54,
+   "fcf_margin_pct": 38.5,
+   "fcf_yield_pct": 12.7,
    "net_debt_ebitda": 0.12,
    "parts": {
     "quality": {
      "gross": 0.9633,
      "op": 0.8475,
      "roe": 0.907,
-     "fcf_margin": 0.9278,
+     "fcf_margin": 0.9422680412371134,
      "rev_growth": 0.6419,
      "eps_growth": 0.6182
     },
     "health": {
      "net_debt": 0.8182,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.9348,
-     "fcf_yield": 0.9785,
+     "fcf_yield": 0.989247311827957,
      "peg": 0.5
     },
     "revisions": 0.5683
+   },
+   "score_before": 71.4,
+   "rescored": {
+    "fcf_margin": 0.385,
+    "fcf_yield": 0.127
    }
   },
   "NVDA": {
-   "score": 81.4,
-   "quality": 94,
+   "score": 82.7,
+   "quality": 96,
    "health": 72,
-   "value": 65,
+   "value": 69,
    "revisions": 91,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 27.4,
-   "fcf_yield_pct": 3.09,
+   "fcf_margin_pct": 41.1,
+   "fcf_yield_pct": 4.4,
    "net_debt_ebitda": -0.24,
    "parts": {
     "quality": {
      "gross": 0.8726,
      "op": 0.9826,
      "roe": 0.9804,
-     "fcf_margin": 0.8557,
+     "fcf_margin": 0.9525773195876288,
      "rev_growth": 0.9788,
      "eps_growth": 0.9648
     },
     "health": {
      "net_debt": 0.8802,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.9022,
-     "fcf_yield": 0.5484,
+     "fcf_yield": 0.6559139784946236,
      "peg": 0.5
     },
     "revisions": 0.9093
+   },
+   "score_before": 81.4,
+   "rescored": {
+    "fcf_margin": 0.41100000000000003,
+    "fcf_yield": 0.044000000000000004
    }
   },
   "APA": {
@@ -2358,284 +2368,329 @@
    "revisions": 89,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 22.8,
-   "fcf_yield_pct": 14.0,
+   "fcf_margin_pct": 22.0,
+   "fcf_yield_pct": 13.8,
    "net_debt_ebitda": 0.53,
    "parts": {
     "quality": {
      "gross": 0.9093,
      "op": 0.917,
      "roe": 0.7624,
-     "fcf_margin": 0.8,
+     "fcf_margin": 0.7876288659793814,
      "rev_growth": 0.861,
      "eps_growth": 0.0195
     },
     "health": {
      "net_debt": 0.7438,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.8571,
-     "fcf_yield": 0.9524,
+     "fcf_yield": 0.9523809523809523,
      "peg": 0.5
     },
     "revisions": 0.8912
+   },
+   "score_before": 76.8,
+   "rescored": {
+    "fcf_margin": 0.22,
+    "fcf_yield": 0.138
    }
   },
   "NTAP": {
-   "score": 76.3,
-   "quality": 76,
+   "score": 78.4,
+   "quality": 79,
    "health": 73,
-   "value": 57,
+   "value": 63,
    "revisions": 95,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 16.3,
-   "fcf_yield_pct": 3.68,
+   "fcf_margin_pct": 24.1,
+   "fcf_yield_pct": 5.8,
    "net_debt_ebitda": -0.39,
    "parts": {
     "quality": {
      "gross": 0.8108,
      "op": 0.6776,
      "roe": 0.9804,
-     "fcf_margin": 0.6639,
+     "fcf_margin": 0.8164948453608247,
      "rev_growth": 0.8832,
      "eps_growth": 0.5479
     },
     "health": {
      "net_debt": 0.8946,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.6196,
-     "fcf_yield": 0.5914,
+     "fcf_yield": 0.7634408602150538,
      "peg": 0.5
     },
     "revisions": 0.9488
+   },
+   "score_before": 76.3,
+   "rescored": {
+    "fcf_margin": 0.24100000000000002,
+    "fcf_yield": 0.057999999999999996
    }
   },
   "APP": {
-   "score": 70.0,
+   "score": 71.1,
    "quality": 95,
    "health": 69,
-   "value": 36,
+   "value": 40,
    "revisions": 78,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 48.9,
-   "fcf_yield_pct": 2.57,
+   "fcf_margin_pct": 64.1,
+   "fcf_yield_pct": 3.6,
    "net_debt_ebitda": 0.06,
    "parts": {
     "quality": {
      "gross": 0.9614,
      "op": 1.0,
      "roe": 0.9804,
-     "fcf_margin": 0.9753,
+     "fcf_margin": 0.9938144329896907,
      "rev_growth": 0.945,
      "eps_growth": 0.8086
     },
     "health": {
      "net_debt": 0.8264,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.2273,
-     "fcf_yield": 0.3478,
+     "fcf_yield": 0.4782608695652174,
      "peg": 0.5
     },
     "revisions": 0.783
+   },
+   "score_before": 70.0,
+   "rescored": {
+    "fcf_margin": 0.6409999999999999,
+    "fcf_yield": 0.036000000000000004
    }
   },
   "SPCX": {
-   "score": 66.9,
-   "quality": 62,
-   "health": 74,
-   "value": 35,
+   "score": 56.6,
+   "quality": 53,
+   "health": 53,
+   "value": 19,
    "revisions": 93,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": null,
-   "fcf_yield_pct": null,
+   "fcf_margin_pct": -122.2,
+   "fcf_yield_pct": -2.18,
    "net_debt_ebitda": -4.31,
    "parts": {
     "quality": {
      "gross": 0.6757,
      "op": 0.0309,
      "roe": 0.5,
-     "fcf_margin": 0.5,
+     "fcf_margin": 0.00823045267489712,
      "rev_growth": 0.9903,
      "eps_growth": 0.9941
     },
     "health": {
      "net_debt": 0.9876,
-     "fcf_positive": 0.5
+     "fcf_positive": 0.0
     },
     "value": {
      "fwd_pe": 0.0375,
-     "fcf_yield": 0.5,
+     "fcf_yield": 0.038461538461538464,
      "peg": 0.5
     },
     "revisions": 0.9317
+   },
+   "score_before": 66.9,
+   "rescored": {
+    "fcf_margin": -1.222,
+    "fcf_yield": -0.0218
    }
   },
   "FIX": {
-   "score": 73.9,
-   "quality": 67,
+   "score": 74.5,
+   "quality": 68,
    "health": 74,
-   "value": 70,
+   "value": 72,
    "revisions": 83,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 17.0,
-   "fcf_yield_pct": 5.24,
+   "fcf_margin_pct": 19.5,
+   "fcf_yield_pct": 6.1,
    "net_debt_ebitda": -0.81,
    "parts": {
     "quality": {
      "gross": 0.1988,
      "op": 0.3996,
      "roe": 0.8988,
-     "fcf_margin": 0.6784,
+     "fcf_margin": 0.7422680412371134,
      "rev_growth": 0.9363,
      "eps_growth": 0.8906
     },
     "health": {
      "net_debt": 0.9256,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.75,
-     "fcf_yield": 0.8571,
+     "fcf_yield": 0.8961038961038961,
      "peg": 0.5
     },
     "revisions": 0.8274
+   },
+   "score_before": 73.9,
+   "rescored": {
+    "fcf_margin": 0.195,
+    "fcf_yield": 0.061
    }
   },
   "VRT": {
-   "score": 73.6,
+   "score": 73.9,
    "quality": 74,
    "health": 71,
-   "value": 62,
+   "value": 63,
    "revisions": 85,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 22.6,
-   "fcf_yield_pct": 4.16,
+   "fcf_margin_pct": 23.9,
+   "fcf_yield_pct": 4.3,
    "net_debt_ebitda": -0.11,
    "parts": {
     "quality": {
      "gross": 0.3649,
      "op": 0.5425,
      "roe": 0.8616,
-     "fcf_margin": 0.7918,
+     "fcf_margin": 0.8123711340206186,
      "rev_growth": 0.9575,
      "eps_growth": 0.9121
     },
     "health": {
      "net_debt": 0.8533,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.65,
-     "fcf_yield": 0.7013,
+     "fcf_yield": 0.7272727272727273,
      "peg": 0.5
     },
     "revisions": 0.8505
+   },
+   "score_before": 73.6,
+   "rescored": {
+    "fcf_margin": 0.239,
+    "fcf_yield": 0.043
    }
   },
   "OXY": {
-   "score": 67.3,
-   "quality": 59,
+   "score": 69.3,
+   "quality": 61,
    "health": 65,
-   "value": 61,
+   "value": 67,
    "revisions": 81,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 19.7,
-   "fcf_yield_pct": 9.03,
+   "fcf_margin_pct": 28.1,
+   "fcf_yield_pct": 13.0,
    "net_debt_ebitda": 0.59,
    "parts": {
     "quality": {
      "gross": 0.8629,
      "op": 0.7548,
      "roe": 0.3864,
-     "fcf_margin": 0.7485,
+     "fcf_margin": 0.8597938144329897,
      "rev_growth": 0.7548,
      "eps_growth": 0.0156
     },
     "health": {
      "net_debt": 0.7335,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.619,
-     "fcf_yield": 0.7143,
+     "fcf_yield": 0.9047619047619048,
      "peg": 0.5
     },
     "revisions": 0.8114
+   },
+   "score_before": 67.3,
+   "rescored": {
+    "fcf_margin": 0.281,
+    "fcf_yield": 0.13
    }
   },
   "MSTR": {
-   "score": 50.7,
-   "quality": 31,
+   "score": 51.2,
+   "quality": 33,
    "health": 28,
-   "value": 50,
+   "value": 51,
    "revisions": 82,
    "eligible": true,
    "turnaround": true,
-   "fcf_margin_pct": -654.5,
-   "fcf_yield_pct": -10.75,
+   "fcf_margin_pct": -5.7,
+   "fcf_yield_pct": -0.1,
    "net_debt_ebitda": null,
    "parts": {
     "quality": {
      "gross": 0.7973,
      "op": 0.0019,
      "roe": 0.0124,
-     "fcf_margin": 0.0041,
+     "fcf_margin": 0.0865979381443299,
      "rev_growth": 0.084,
      "eps_growth": 0.9844
     },
     "health": {
      "net_debt": 0.5,
-     "fcf_positive": 0.0619
+     "fcf_positive": 0.0
     },
     "value": {
      "fwd_pe": 0.9674,
-     "fcf_yield": 0.043,
+     "fcf_yield": 0.06451612903225806,
      "peg": 0.5
     },
     "revisions": 0.8223
+   },
+   "score_before": 50.7,
+   "rescored": {
+    "fcf_margin": -0.057,
+    "fcf_yield": -0.001
    }
   },
   "CRCL": {
-   "score": 33.7,
-   "quality": 33,
+   "score": 38.8,
+   "quality": 40,
    "health": 78,
-   "value": 21,
+   "value": 35,
    "revisions": 15,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 8.6,
-   "fcf_yield_pct": 2.09,
+   "fcf_margin_pct": 22.1,
+   "fcf_yield_pct": 5.7,
    "net_debt_ebitda": -4.68,
    "parts": {
     "quality": {
      "gross": 0.2124,
      "op": 0.2181,
      "roe": 0.3967,
-     "fcf_margin": 0.4,
+     "fcf_margin": 0.7876288659793814,
      "rev_growth": 0.721,
      "eps_growth": 0.0605
     },
     "health": {
      "net_debt": 0.9897,
-     "fcf_positive": 0.5619
+     "fcf_positive": 1.0
     },
     "value": {
      "fwd_pe": 0.0411,
-     "fcf_yield": 0.0909,
+     "fcf_yield": 0.5,
      "peg": 0.5
     },
     "revisions": 0.1529
+   },
+   "score_before": 33.7,
+   "rescored": {
+    "fcf_margin": 0.221,
+    "fcf_yield": 0.057
    }
   }
  },
@@ -5825,7 +5880,7 @@
    "CRCL": "Financial Services"
   }
  },
- "finalized_at": null,
+ "finalized_at": "2026-12-10 06:39",
  "ranking": {
   "cutoff_final": 73.3,
   "eligible_count": 503,
@@ -7334,5 +7389,9 @@
     "status": "보유 종목 (매주 자동 재점검)"
    }
   ]
- }
+ },
+ "finalized_result_at": "2026-12-10 07:05",
+ "finalize_errors": [
+  "market_brief 없음"
+ ]
 }
