@@ -1815,8 +1815,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 112,
-   "last_price": 135.125,
-   "observed_date": "2026-12-09",
+   "last_price": 137.98,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -2375,8 +2375,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 225,
-   "last_price": 220.58,
-   "observed_date": "2026-12-09",
+   "last_price": 208.1,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -2650,8 +2650,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 54.0,
-   "last_price": 64.4,
-   "observed_date": "2026-12-09",
+   "last_price": 70.1,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -2911,8 +2911,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 37,
-   "last_price": 46.42,
-   "observed_date": "2026-12-09",
+   "last_price": 48.78,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -3956,8 +3956,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 900,
-   "last_price": 1136.89,
-   "observed_date": "2026-12-09",
+   "last_price": 1160.08,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -6121,8 +6121,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 165,
-   "last_price": 178.85,
-   "observed_date": "2026-12-09",
+   "last_price": 184.96,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -6386,8 +6386,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 42,
-   "last_price": 44.69,
-   "observed_date": "2026-12-09",
+   "last_price": 44.89,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -7183,8 +7183,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 52,
-   "last_price": 55.86,
-   "observed_date": "2026-12-02",
+   "last_price": 54.4,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -7446,8 +7446,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 318,
-   "last_price": 433.38,
-   "observed_date": "2026-12-09",
+   "last_price": 437.0,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
@@ -7931,8 +7931,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 146.0,
-   "last_price": 176.27,
-   "observed_date": "2026-12-09",
+   "last_price": 180.82,
+   "observed_date": "2026-12-10",
    "pending": false
   }
  },
