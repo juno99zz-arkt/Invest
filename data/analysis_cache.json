@@ -2098,283 +2098,256 @@
   }
  },
  "ADBE": {
-  "analyzed_date": "2026-12-02",
-  "price": 223.14,
-  "eps_next_fy": 27.40718,
+  "analyzed_date": "2026-12-10",
+  "price": 208.1,
+  "eps_next_fy": 27.60044,
   "next_earnings": "2026-12-09",
   "analysis": {
-   "one_line_thesis": "현금창출 논리는 회사 공시 기준으로 그대로입니다. TTM FCF 마진 40.8%, FCF 수익률 12.2%, 희석주식 연 6.9% 감소이고, 주가 223.14달러는 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배로 buy_below 225달러보다 0.8% 낮습니다. 그러나 12월 1일 CEO 교체가 정규 CFO·디지털미디어 부문장 선임 8-K 없이 진행됐고(SEC 제출 목록상 9/10 이후 8-K 없음), FY27 가이던스는 7일 뒤(12/9)에 나옵니다. 따라서 보류 사유는 가격이 아니라 비가격 위험입니다. 10% 비중은 유지하고, 추가 매수는 '가이던스 확인 AND 가격 조건'이 모두 충족될 때만 합니다.",
+   "one_line_thesis": "12월 9일 신임 CEO의 첫 가이던스에서 FY27 ending ARR 성장 목표가 약 3%로 나왔습니다. 편입 때 정한 논리 붕괴선(8% 미만)을 크게 밑돕니다. EPS 가이던스(28.00~28.20달러)와 non-GAAP 영업이익률(약 45%)은 기준을 넘었지만, 붕괴 조건은 OR이라 ARR 하나만 걸려도 붕괴입니다. 향후 12개월 EPS 28.10달러 기준 7.4배로 싸고 현금창출력도 그대로입니다. 그러나 '유기 성장 8% 이상이 유지되는 값싼 논쟁주'라는 편입 논리는 회사 스스로 부정했습니다. 주가가 아니라 논리가 깨졌으므로 10% 비중을 단계적으로 줄입니다.",
    "quality": {
-    "score": 4,
-    "moat": "Photoshop·Illustrator·Premiere의 전문가 워크플로 표준, 사실상 산업 규격인 PDF/Acrobat, 기업 마케팅 스택(AEP 등)의 교체비용이 해자의 실체입니다. TTM 총이익률 89.3%는 가격결정력이 아직 남아 있다는 근거입니다. MAX(11/9~12)에서 발표한 Disney 다년 AI 파트너십, Google Workspace·Gemini 연계, 외부 에이전트의 Photoshop·Premiere 직접 편집 허용은 AI 플랫폼이 Adobe의 유통 채널도 된다는 증거입니다. 반면 Wells Fargo CIO 설문(10/12, 'AI 평가 주기에서 예산 점유율을 잃는 쪽'), HSBC가 지적한 ArtCraft 무료 오픈소스 클론, 11/30 Anthropic CEO의 '외부 도구를 사내 도구로 대체' 발언이 해자 가장자리에 대한 의심을 계속 키우고 있습니다.",
-    "growth_durability": "회사 공식 수치는 9월 10일 3분기 발표 그대로입니다. 매출 67.6억달러(+12.9%), 총 ARR 275.0억달러(+11.2%, Semrush 포함), AI-first ARR 6.5억달러 이상, FY26 ending ARR 목표 +10.2%입니다. 4분기 매출 가이던스 68.0~68.5억달러는 전년 61.9억달러 대비 +9.8~10.6%이며, Piper Sandler(12/1)는 Semrush를 뺀 유기 성장률을 8.1%로 계산합니다. FY27 매출 성장은 Piper 7.7%, 컨센서스 9.1%로 추정되고, Citi는 순신규 ARR 15억달러(ARR 약 5.3%)를 예상합니다. 회사가 인정한 월 단위 계약 증가와 Acrobat 주 단위 계약 시험은 ARR 예측 가능성에 대한 경고로 남아 있습니다.",
-    "summary": "구독·표준 지위를 가진 고수익 사업이라는 점은 변함없습니다. 쟁점은 유기 성장이 8% 안팎을 지키느냐 하나입니다. 11/21 이후 이를 확인하거나 반박하는 회사 수치는 없고, 나온 것은 외부 추정과 업종 내러티브뿐이라 질 점수 4를 유지합니다. 판정은 12월 9일 순신규 ARR과 FY27 유기 ARR 목표로 내립니다."
+    "score": 3,
+    "moat": "PDF/Acrobat 표준과 기업 마케팅 스택의 교체비용은 그대로입니다. 4분기 Productivity 구독매출은 +14%, CXO는 +20% 늘었고 FY27 가이던스도 각각 한 자릿수 후반, 두 자릿수 초반 성장입니다. 그러나 해자의 핵심인 크리에이티브(Creativity) 구독매출은 FY26 약 118.9억달러로 고객군 구독매출의 약 46%를 차지하는데, FY27 가이던스가 '전년 대비 대체로 정체'입니다. 회사가 AI 경쟁 속에서 크리에이티브 툴의 가격결정력과 유료 시트 증가가 멈췄다고 사실상 인정한 셈입니다.",
+    "growth_durability": "FY26 매출은 266.4억달러(+12%), 4분기 매출은 68.7억달러(+11%)로 가이던스 상단을 소폭 넘었습니다. 하지만 ending ARR은 281.0억달러(+9.5%)로 연초 목표 +10.2%에 못 미쳤습니다. 4분기 순신규 ARR은 공시값으로 역산하면 약 6.0억달러(3분기 말 275.0억달러→281.0억달러)입니다. 전년 4분기 약 9.3억달러(공시 성장률로 역산)보다 약 35% 적습니다. FY27 매출 가이던스 279~281억달러는 +4.7~5.5%이고, 53주차 효과 약 5.2억달러를 빼면 약 +2.8~3.5%입니다. ending ARR 목표도 약 +3%여서 성장이 구조적으로 한 자릿수 초반까지 내려왔습니다.",
+    "summary": "현금을 버는 사업의 질은 남아 있지만, 성장의 지속성은 이번 가이던스로 한 단계 낮아졌습니다. 크리에이티브 정체, ARR +3%, 4분기 순신규 ARR 감소가 한꺼번에 나왔습니다. 그래서 질 점수를 4에서 3으로 내립니다. AI-first 매출은 FY26에 3배 넘게 늘어 4.5억달러를 넘었지만 매출의 2% 미만이라 크리에이티브 정체를 상쇄하지 못합니다."
    },
    "financial_health": {
     "score": 5,
-    "cash_flow": "TTM 영업현금흐름 108.1억달러에서 설비투자 2.1억달러를 빼면 FCF 105.9억달러이고, TTM 매출 259.7억달러 대비 FCF 마진은 40.8%입니다. 9/22 10-Q 이후 새 분기 공시는 없습니다(SEC 제출 목록 확인). 시가총액 약 868.5억달러(223.14달러 기준) 대비 FCF 수익률은 12.2%이고, 주식보상 20.7억달러를 빼도 9.8%입니다. Piper Sandler도 FCF 배수 기준으로 커버리지 내 최저가 종목 중 하나로 봅니다.",
-    "debt": "총차입 약 66.5억달러에서 현금·단기투자 56.4억달러(3분기 말)를 빼면 순부채는 약 10억달러이고, 순부채/EBITDA 0.12배로 사실상 무차입입니다. 'Firefly Foundry' 상표 가처분(11/15, N.D. Cal. 5:26-cv-02121)은 'Foundry'가 들어간 표장 사용을 소송 기간 중 금지합니다. 법원은 10일 안에 중단 방식·시점을 합의하도록 했지만, 12/2까지 합의서나 공동 의견서 내용은 공개 보도로 확인되지 않았습니다. 공급·판매 중단 보도도 없습니다. 보증금은 설정되지 않았고 손해배상은 정해지지 않아, 명칭 변경 비용 수준의 위험으로 봅니다.",
-    "dilution": "희석주식은 1년간 6.9% 감소했고(2025-08→2026-08), 잔여 매입 승인액 245.5억달러는 현재 시가총액의 약 28%입니다. TTM 자사주 매입 92.9억달러는 FCF의 약 88%입니다. 223.14달러에서는 편입가 242.27달러보다 같은 금액으로 약 8.6% 더 많은 주식을 소각할 수 있습니다. 11/17 Form 4(임시 CFO RSU 귀속) 이후 내부자 공시는 없습니다.",
-    "summary": "재무 건전성에는 흠이 거의 없습니다. 무차입에 가까운 대차대조표, SBC 차감 후 9.8% FCF 수익률, 연 6~7% 주식 수 감소가 하방을 받칩니다. 남은 약점은 거버넌스입니다. 6월 이후 임시 CFO 체제와 디지털미디어 부문장 공석이 CEO 교체일(12/1)을 넘겼고, 신임 CEO의 첫 가이던스를 임시 CFO가 내게 됐습니다."
+    "cash_flow": "FY26 영업현금흐름은 104.5억달러이고, 4분기만 28.0억달러(설비투자 0.5억달러)입니다. 연간 설비투자를 약 2억달러로 잡으면 FY26 FCF는 약 102.5억달러, FCF 마진은 약 38.5%입니다. 3분기 말 TTM 40.8%보다 내려왔는데, 구독 매출원가가 FY26에 +20%(4분기 +30%) 늘어 총이익률이 88.2%로 1.4%p 떨어진 영향입니다. FY27 영업현금흐름 가이던스는 약 110억달러입니다. 시가총액 약 810억달러(208.10달러) 대비 FCF 수익률은 약 12.7%, SBC 21.2억달러를 빼도 약 10%입니다.",
+    "debt": "3분기 말 기준 순부채는 약 10억달러, 순부채/EBITDA는 0.12배로 사실상 무차입입니다. 4분기 인수 지출은 순액 2.96억달러에 그쳐 대형 인수는 없었습니다. 'Firefly Foundry' 가처분(11/15)은 명칭 사용만 막고 손해배상은 정해지지 않았습니다. 12/10까지 Adobe의 항소나 새 명칭은 공개 보도로 확인되지 않았고, 제품 공급 중단 보도도 없습니다.",
+    "dilution": "FY26에 약 3,420만주를 매입했습니다(4분기 약 820만주, 20.2억달러). FY27 희석주식 가이던스는 약 3.65억주로, FY26 평균 3.99억주보다 약 8.5% 적습니다. FY27 non-GAAP EPS 증가율 +14.6%(24.52→28.10달러)의 대부분은 이 주식 수 감소와 53주차 효과입니다. 순이익 기준(EPS × 주식 수)으로는 약 97.8억→102.6억달러, +5% 안팎에 그칩니다. 자사주 매입 관련 붕괴 조건(FCF의 50% 미만, 대형 현금 인수)은 해당하지 않습니다.",
+    "summary": "재무 건전성은 여전히 최상급입니다. 사실상 무차입이고, SBC를 빼도 FCF 수익률이 약 10%이며, 주식 수가 연 8% 넘게 줄어듭니다. 다만 이제 EPS 성장은 사업 성장이 아니라 자본 환원이 만들어 냅니다. 정규 CFO도 아직 없습니다. 12/9 보도자료에 Steve Day가 여전히 '임시 CFO'로 기재됐습니다."
    },
    "valuation": {
-    "score": 5,
-    "current_view": "핵심 근거는 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배입니다(주가 223.14달러). FY26 non-GAAP EPS 가이던스 중간값 24.475달러 기준으로는 9.1배, 트레일링 GAAP 기준 12.5배이고, Citi 암시 EPS 약 22.85달러 기준으로도 9.8배입니다. 편입가 대비 −7.9%, 52주 고점 대비 −37.6%이며, 11월 한 달 −9.5%로 2008년 이후 가장 나쁜 11월이었습니다. 2026년 최저 종가는 6월의 193.41달러(선행 약 7.5배)입니다. 애널리스트 평균 목표가는 266.91달러(33명, 평균 의견 2.97 '보유')입니다.",
-    "upside_scenario": "시나리오는 11/21 분석과 같습니다. 새 회사 수치·가이던스가 없어 바꿀 근거가 없기 때문입니다. 기준(FY27 EPS 26.5달러 × 10배 = 265달러)은 +18.8%, 강세(ARR 9~10% 유지·재가속, EPS 28.5달러 × 12.5배 = 356달러)는 +59.5%입니다. 정당화 조건은 12월 9일 FY27 유기 ARR 목표 8% 이상, EPS 가이던스 중간값 26.5달러 이상, non-GAAP 영업이익률 43% 이상이고, 단기 계약 확대가 순신규 ARR을 깎지 않았다는 확인이 더해져야 합니다.",
-    "summary": "절대 밸류에이션(선행 8.1배, FCF 수익률 12.2%)은 최상위권입니다. 25/50/25 가중 기대 가격 261.75달러 대비 기대수익은 +17.3%로 평상시 최소 기준 10%를 넘습니다(11/21의 217.71달러 기준 +20.2%에서 가격 반등만큼 줄었음). 다만 이 PER은 아직 하향 전인 컨센서스 기준이어서, 12월 '하드 리셋'이 나오면 실제 PER은 9~10배가 됩니다."
+    "score": 4,
+    "current_view": "기준가 208.10달러는 FY27(≈향후 12개월) non-GAAP EPS 가이던스 중간값 28.10달러 기준 7.4배, FY26 실적 24.52달러 기준 8.5배, FY27 GAAP EPS 가이던스 중간값 21.35달러 기준 9.7배입니다. FCF 수익률은 약 12.7%입니다. 실적 발표 직후 시간외 거래에서는 약 7.4% 내린 192.69달러까지 하락했습니다(약 6.9배). 이 배수는 싸지만 성장률 3%짜리 기업의 배수라는 점이 이전과 다릅니다. EPS는 컨센서스 27.51달러를 넘었지만, 매출 가이던스는 컨센서스 약 290.5억달러보다 약 3.6% 낮습니다.",
+    "upside_scenario": "상승 여지는 이제 '성장 재평가'가 아니라 '자본 환원 + 저배수 유지'에서 나옵니다. FY27 가이던스대로 EPS 28.10달러를 달성하고 7.5배가 유지되면 약 210달러로 기준가와 비슷합니다. 하반기 ARR 순증이 회복되고 2027년 3월 1분기 실적에서 ARR 목표가 5% 이상으로 상향되면 9.5배, 약 276달러(+32.6%)까지 가능합니다. 다만 이것은 기존 편입 논리가 아니라 새 논리(저성장 현금 환원주)에 대한 가정입니다.",
+    "summary": "절대 배수는 여전히 싸지만, 기준 시나리오 기대수익은 약 +0.9%, 25/50/25 가중으로도 약 +2.6%여서 최소 기준 10%에 못 미칩니다. 가격이 싼 이유가 '성장 3%'로 확인됐기 때문에 밸류트랩 위험이 이론에서 현실이 됐습니다. 가치 점수는 5에서 4로 내립니다."
    },
    "catalysts": [
     {
-     "event": "FY26 4분기 실적 및 신임 CEO 첫 FY27 가이던스",
-     "timing": "2026-12-09(수) 장 마감 후, 오후 2시 PT 콜 (11/30 Business Wire 공지로 확정, 한국 12/10 07:00)",
+     "event": "FY26 10-K 제출(ARR 산정 방식, 세그먼트 재편, 소송 항목)",
+     "timing": "2027년 1월 중순 예상",
      "impact": "불확실",
-     "detail": "추가 매수·유지·붕괴를 가르는 단 하나의 분기점입니다. 4분기 가이던스는 매출 68.0~68.5억달러, non-GAAP EPS 6.30~6.35달러이고 컨센서스는 EPS 6.32~6.33달러입니다. FY26 ARR +10.2% 달성 여부, 4분기 순신규 ARR(3분기의 약 2배 필요), 단기 계약의 ARR 산정 영향, FY27 유기 ARR 8% 이상·EPS 중간값 26.5달러 이상·영업이익률 43% 이상 여부를 확인합니다."
+     "detail": "FY27부터 공시 기준이 Creativity·Productivity·CXO 구독매출로 바뀝니다. 기존 Digital Media 순신규 ARR과 AI-first ARR이 계속 공시되는지 확인해야 합니다. 이번 보도자료는 AI-first를 ARR이 아니라 매출(4.5억달러 이상)로 제시했습니다. 'Foundry' 가처분의 이행 내용과 항소 여부도 10-K 소송 항목에서 확인합니다."
     },
     {
-     "event": "정규 CFO·디지털미디어 부문장 선임(Item 5.02 8-K)",
-     "timing": "12/1 CEO 취임일까지 미선임 확인, 이후 시점 미정",
-     "impact": "부정",
-     "detail": "SEC 제출 목록상 12/2 현재 마지막 8-K는 9/10(Item 2.02)이고, 이후 제출물은 Form 4뿐입니다. 대시보드 경고 (b)의 기한(12/1)이 선임 없이 지났으므로, 첫 가이던스가 임시 CFO(Steven Day) 체제에서 보수적으로 나올 가능성이 높아졌습니다. 실적 전후로 선임 8-K가 나오면 FY27 계획의 신뢰도가 올라갑니다."
-    },
-    {
-     "event": "'Firefly Foundry' 상표 가처분 이행",
-     "timing": "11/15 명령, 10일 내(약 11/25) 합의·공동 의견서. 12/2까지 내용 미공개",
-     "impact": "부정",
-     "detail": "'Foundry'가 들어간 표장 사용을 소송 기간 중 금지합니다. 공개 보도로는 이행 합의 내용, 새 명칭, Disney 계약 영향이 확인되지 않았습니다. 다만 제품 공급·판매 중단 보도도 없어 위험 재평가 조건은 충족되지 않았습니다. Adobe는 2025년 10월에도 'AI Foundry'를 'Firefly Foundry'로 한 차례 바꾼 적이 있습니다."
-    },
-    {
-     "event": "소프트웨어 디레이팅·AI 대체 내러티브",
-     "timing": "11/30 Anthropic CEO 발언 후 업종 하락(ADBE −3.6%), 12/1 −1.45%, 상시",
+     "event": "FY27 1분기 실적(53주차 포함)",
+     "timing": "2027년 3월 중순 예상",
      "impact": "불확실",
-     "detail": "11/30 하락에는 회사 고유 뉴스(실적·전망·거래·의견 변경)가 없었고 업종 전체가 함께 내렸습니다. 내러티브가 이어지면 멀티플이 2026년 저점(약 7.5배) 아래로 밀릴 수 있습니다. 반대로 가이던스가 무난하면 비관 포지션이 되돌려질 여지도 큽니다."
+     "detail": "1분기 가이던스는 매출 73.0~73.5억달러, non-GAAP EPS 7.30~7.35달러, 영업이익률 약 46.5%입니다. 신임 CEO의 '리셋'이 보수적인 출발점이었는지, 아니면 하향의 시작인지를 가를 첫 분기입니다. 크리에이티브 구독매출 감소 여부와 ARR 목표 유지·상향 여부가 핵심입니다."
     },
     {
-     "event": "저가 자사주 매입",
-     "timing": "분기별 상시 (잔여 승인 245.5억달러)",
+     "event": "정규 CFO·디지털미디어(크리에이티브) 부문장 선임",
+     "timing": "미정(12/9 현재 임시 CFO 체제 유지)",
      "impact": "긍정",
-     "detail": "남은 승인액은 시가총액의 약 28%이고, TTM 매입액 92.9억달러는 FCF의 약 88%입니다. FCF 수익률 12.2%에서 소각하면 성장이 둔화돼도 주당 이익 증가를 받쳐 줍니다."
+     "detail": "6월 이후 임시 CFO 체제가 실적 발표까지 이어졌고, 4분기에는 영업조직 재편 구조조정비 4,400만달러가 반영됐습니다. 선임 8-K가 나오면 FY27 계획의 실행 신뢰도가 올라가지만, ARR 3%라는 숫자 자체를 바꾸지는 못합니다."
     },
     {
-     "event": "MAX 2026 파트너십·에이전트 제품 수익화",
-     "timing": "2026-11-09~11-12 발표, 상당수 베타",
+     "event": "대규모 자사주 소각",
+     "timing": "FY27 내내(희석주식 약 3.65억주 목표)",
      "impact": "긍정",
-     "detail": "Disney 다년 계약, Google Workspace·Gemini 연계, 외부 에이전트의 직접 편집 기능으로 유통 접점이 늘었지만 매출 기여 수치는 아직 없습니다. 12월 실적에서 AI-first ARR(현재 6.5억달러 이상)과 프리미엄 MAU의 유료 전환으로 확인해야 합니다."
+     "detail": "FY26 평균 3.99억주에서 약 8.5%를 줄이는 계획이며, 영업현금흐름 약 110억달러가 재원입니다. 저배수에서 소각하면 주당 지표는 받쳐지지만 사업 성장을 대신하지는 못합니다."
+    },
+    {
+     "event": "애널리스트 추정치·목표가 하향 조정",
+     "timing": "2026-12-10 이후 수일",
+     "impact": "부정",
+     "detail": "실적 전에 이미 Jefferies(250달러, ARR 8% 예상), RBC(280달러), Barclays(255달러)가 목표가를 내렸고, Citi는 Sell(207달러)입니다. 컨센서스 ARR 8% 대비 3%라는 격차 때문에 매출 추정치와 목표가가 추가로 내려갈 가능성이 큽니다. 반면 EPS 추정치는 가이던스가 컨센서스보다 높아 오히려 오를 수 있습니다."
     }
    ],
    "bear_case": {
-    "summary": "가장 강한 약세 논리는 이렇습니다. AI 경쟁 속에서 Adobe가 가격 인상 대신 사용자 확대(프리미엄 모델)와 유연한 계약(월·주 단위, 사용량 과금)으로 방어하면서 ARR 성장이 구조적으로 5~7%대로 내려가고, 12월 1일 취임한 신임 CEO가 12월 9일 이를 '하드 리셋'으로 공식화한다는 것입니다. Citi(Sell)는 FY27 ARR 약 5.3%, Piper는 FY27 매출 7.7%(컨센서스 9.1%)를 예상하고, Wells Fargo(Underweight)는 3분기 유기 순신규 ARR이 40% 넘게 줄었다고 추정합니다. 11/21 이후 이를 반박할 회사 사실은 없었고, CFO 공석이 취임일을 넘기면서 보수적 가이던스의 동기는 오히려 커졌습니다.",
+    "summary": "기존 약세 논리, 즉 AI 경쟁과 프리미엄 모델 전환으로 유료 크리에이티브 시트·가격 인상이 막히고 신임 CEO가 하드 리셋을 공식화한다는 시나리오가 그대로 현실화됐습니다. FY27 ending ARR 약 +3%, 크리에이티브 구독매출 정체, 매출 컨센서스 3.6% 하회, FY26 ARR 목표 미달(9.5% vs 10.2%), 4분기 순신규 ARR 약 35% 감소, 구독 원가 +30%가 동시에 나왔습니다. 이 조합이면 현재 7~8배 배수는 '할인'이 아니라 '적정가'일 수 있습니다.",
     "key_risks": [
-     "하드 리셋: Citi는 FY27 ARR 약 5.3%(순신규 15억달러), Piper는 매출 7.7%, Wells Fargo는 약 7%를 예상합니다. 회사가 FY27 유기 ARR을 8% 미만으로 가이던스하면 논리 붕괴선을 넘습니다.",
-     "ARR의 질 저하: 월 단위 계약 급증, Acrobat 주 단위 계약 시험, 사용량·성과 기반 과금으로 이탈이 쉬워지고 ARR 예측 가능성이 낮아집니다. ARR 정의나 공시 방식이 바뀌면 투명성 후퇴로 이어집니다.",
-     "리더십 공백: CEO 교체(12/1)를 넘기도록 정규 CFO와 디지털미디어 부문장 선임 8-K가 없습니다. 첫 가이던스를 보수적으로 잡을 동기가 크고, 전략 연속성도 불확실합니다(Piper가 지적).",
-     "AI 경쟁·내러티브: Canva·Figma·OpenAI·Google(파트너이자 경쟁자), ArtCraft 무료 클론, AI 기업의 사내 도구 대체 발언이 겹칩니다. 'Firefly Foundry' 명칭 사용 금지 가처분도 진행 중입니다.",
-     "멀티플 하향 고착: 성장이 한 자릿수 중반이면 8~9배가 오히려 적정가가 될 수 있고, 2026년 저점 종가 193.41달러(선행 약 7.5배)까지 하방이 열려 있습니다."
+     "성장 정체 고착: FY27 ARR +3%, 53주차를 뺀 매출 성장 약 3%. 크리에이티브(구독매출의 약 46%)가 정체에서 감소로 바뀌면 전체 ARR도 마이너스로 갈 수 있습니다.",
+     "AI 원가에 따른 마진 압박: 4분기 구독 매출원가 +30%, 총이익률 88.2%(−1.4%p). 영업이익률 약 45% 가이던스는 비용 통제에 기대고 있어 투자 확대 시 하향 위험이 있습니다.",
+     "공시 투명성: 세그먼트가 Creativity·Productivity·CXO로 바뀌고, 순신규 ARR과 AI-first ARR이 보도자료에서 빠졌습니다. 추세를 이어서 점검하기가 어려워졌습니다.",
+     "리더십 공백: 정규 CFO와 크리에이티브 부문장 미선임 상태에서 영업조직 구조조정이 진행 중입니다.",
+     "배수 추가 하락: 성장 3% 기업에 7배가 바닥이라는 보장은 없습니다. 시간외 192.69달러(6.9배)가 보여주듯 하방이 열려 있습니다."
     ],
     "thesis_breakers": [
-     "FY27 총 ending ARR 성장 목표가 8% 미만(Semrush 효과 소멸 후 순수 유기 기준)이거나, 실제 총 ARR 성장률이 2개 분기 연속 8% 미만인 경우.",
-     "FY27 non-GAAP EPS 가이던스 중간값이 25달러 미만(FY26 24.45~24.50달러 대비 사실상 정체)인 경우.",
-     "non-GAAP 영업이익률이 40% 미만으로 가이던스되거나, TTM FCF 마진이 32% 미만으로 2개 분기 연속 떨어지는 경우.",
-     "AI-first ARR 성장률이 전년 대비 50% 미만으로 꺾이거나, 프리미엄 MAU 증가에도 순신규 ARR이 2개 분기 더 전년 대비 감소하는 경우.",
-     "자사주 매입이 FCF의 50% 미만으로 줄거나, 대형 현금 인수로 희석주식 감소 추세(현재 연 −6.9%)가 멈추는 경우.",
-     "신임 CEO 체제에서 ARR·MAU 등 핵심 지표 공시가 축소되거나, 단기 계약 확대를 이유로 ARR 정의가 바뀌어 투명성이 후퇴하는 경우."
+     "[충족] FY27 총 ending ARR 성장 목표 8% 미만: 회사 가이던스 약 3% (2026-12-09 8-K).",
+     "FY27 non-GAAP EPS 가이던스 중간값 25달러 미만: 미충족(28.10달러). 다만 분기 실적에서 연간 EPS 가이던스를 27달러 미만으로 내리면 잔여 보유분도 즉시 정리합니다.",
+     "non-GAAP 영업이익률 40% 미만 가이던스 또는 TTM FCF 마진 32% 미만 2개 분기 연속: 미충족(가이던스 약 45%, FY26 FCF 마진 약 38.5%).",
+     "순신규 ARR 전년 대비 감소 2개 분기 지속: 3분기(Wells Fargo 추정)에 이어 4분기도 역산 기준 약 −35%로 2개 분기째 감소입니다.",
+     "자사주 매입이 FCF의 50% 미만이거나 대형 현금 인수: 미충족(FY27 주식 수 약 −8.5% 계획).",
+     "핵심 지표 공시 축소·ARR 정의 변경: ARR 정의 변경은 없으나 세그먼트가 재편되고 순신규 ARR·AI-first ARR이 보도자료에서 빠져 부분 해당. 10-K에서 확정합니다."
     ]
    },
-   "thesis_status": "유효",
-   "thesis_status_reason": "편입 논리('유기 ARR 8% 이상 + non-GAAP 영업이익률 40% 중반 + 연 5% 이상 주식 수 감소')를 바꾸는 회사 공시는 11/21 이후에도 없습니다. SEC 제출 목록상 마지막 제출은 11/17 Form 4이고 9/10 이후 8-K가 없습니다. 11/30 Business Wire 공지는 실적 일정만 확정했습니다. 11월 −9.5%와 11/30 −3.6%는 회사 고유 뉴스 없는 업종 디레이팅으로 보도됐고, 12/1 Piper Sandler는 Neutral·목표가 250달러를 유지했습니다. 가격만 바뀌었고 논리는 바뀌지 않았지만, 회사가 인정한 단기 계약 확대라는 질적 경고는 12월 실적에서 확인합니다.",
-   "verdict": "관찰",
-   "verdict_reason": "재심사 결론은 '가격 조건은 충족, 보류 사유는 비가격'입니다. 223.14달러는 buy_below 225달러보다 0.8% 낮고 가중 기대수익도 +17.3%여서, 가격 조건(225달러 이하 OR 기대수익 10% 이상)은 두 갈래 모두 충족합니다. 그러나 추가 매수 조건은 '전망 확인 AND 가격 조건'이고, 전망 확인(FY27 유기 ARR 8%+ AND EPS 중간값 26.5달러+ AND 영업이익률 43%+)은 7일 뒤인 12/9 전이라 미충족입니다. 비가격 위험도 그대로입니다. ① FY27 가이던스 미확인, ② 경고 (b) 기한(12/1)이 CFO·디지털미디어 부문장 선임 8-K 없이 지나 리셋 위험이 오히려 커졌음, ③ 경고 (a) 가처분 이행 내용이 공개되지 않았음(공급 중단 신호는 없음). 그래서 '추가 매수 중단' 경고를 유지합니다. 약세 하락률(−27.8%)이 기준 상승률(+18.8%)보다 커서 가이던스 1주 전에 비중을 늘리면 분산만 커집니다. 따라서 10%를 유지하며, 약세 시 계좌 손실은 약 2.8%로 한도 6% 이내입니다. 주가 하락만으로 팔 이유도 없습니다.",
-   "conviction": 3,
+   "thesis_status": "붕괴",
+   "thesis_status_reason": "편입 논리의 첫 번째 붕괴 조건인 'FY27 총 ending ARR 성장 목표 8% 미만'이 회사 공식 가이던스(약 3%)로 충족됐습니다. 사전에 정한 판정 규칙은 'ARR 8% 미만 OR EPS 25달러 미만 OR 영업이익률 40% 미만이면 붕괴'로, 세 조건 중 하나만 맞아도 붕괴입니다. EPS 중간값 28.10달러(기준 26.5달러 이상)와 영업이익률 약 45%(기준 43% 이상)는 통과했지만 OR 규칙상 결론은 바뀌지 않습니다. 함께 확인할 항목도 모두 부정적입니다. FY26 ending ARR은 +9.5%로 목표 +10.2%에 못 미쳤고, 4분기 순신규 ARR은 역산 기준 전년 대비 약 35% 줄었습니다. 정규 CFO·디지털미디어 부문장은 선임되지 않았고, 'Foundry' 가처분의 항소·새 명칭은 확인되지 않았습니다. ARR 정의 자체는 바뀌지 않았습니다.",
+   "verdict": "부적합",
+   "verdict_reason": "재심사 결론은 '가격 때문에 보류'가 아니라 '비가격 위험(논리 붕괴) 때문에 중단·축소'입니다. 기준가 208.10달러는 기존 buy_below 225달러보다 낮아 가격 조건만 보면 충족됩니다. 그러나 추가 매수 조건은 '전망 확인 AND 가격 조건'이었고, 전망 확인(ARR 8%+ AND EPS 26.5달러+ AND 영업이익률 43%+)은 ARR에서 실패했습니다. 그래서 추가 매수는 성립하지 않습니다. 붕괴 규칙(OR)도 충족돼 기존 논리로는 보유 근거가 없습니다. 주가 하락(편입가 대비 −14.1%, 시간외 −7.4%)은 매도 사유가 아니며, 매도 사유는 회사가 직접 제시한 ARR +3%입니다. 다만 배수 7.4배와 FCF 수익률 약 12.7%가 하방을 어느 정도 받치므로, 한 번에 전량 매도하기보다 10%를 5%로 먼저 줄이고 나머지는 2027년 3월 1분기 실적 전까지 정리할 것을 제안합니다. 저성장 현금 환원주로 다시 담을지는 별도의 신규 후보 심사로 판단합니다.",
+   "conviction": 2,
    "sources": [
     {
-     "title": "SEC EDGAR — Adobe Inc. 제출 목록(최근 11/17 Form 4, 마지막 8-K 9/10 Item 2.02·9.01, 이후 Item 5.02 없음)",
-     "url": "https://data.sec.gov/submissions/CIK0000796343.json"
+     "title": "ADOBE INC. Form 8-K EX-99.1: Adobe Reports Q4 and Fiscal Year 2026 Results, FY2027 Targets (2026-12-09)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm"
     },
     {
-     "title": "ADOBE INC. Form 8-K EX-99.1: Adobe Reports Record Q3 Results (FY2026 3분기, 4분기·연간 목표 포함)",
+     "title": "ADOBE INC. Form 8-K EX-99.1: Adobe Reports Record Q3 Results (FY2026 3분기, 2026-09-10)",
      "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm"
     },
     {
-     "title": "ADOBE INC. Form 8-K (2026-09-02): Anil Chakravarthy CEO 선임(12/1 발효)",
-     "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000144/adbe-20260902.htm"
+     "title": "Adobe guides to 3% ARR growth in fiscal 2027; shares fall 7% after hours (mlq.ai)",
+     "url": "https://mlq.ai/news/adobe-guides-to-3-arr-growth-in-fiscal-2027-shares-fall-7-after-hours/"
     },
     {
-     "title": "Adobe to Announce Q4 & FY2026 Earnings Results on Dec. 9, 2026 (Business Wire via Morningstar, 2026-11-30)",
-     "url": "https://www.morningstar.com/news/business-wire/20261130782590/adobe-to-announce-q4-fy2026-earnings-results-on-dec-9-2026"
+     "title": "Adobe (ADBE) Q4 2026 Earnings: Revenue Reaches $26.64 Billion (Panabee)",
+     "url": "https://panabee.com/news/adobe-earnings-q4-2026"
     },
     {
-     "title": "Adobe stock rating reiterated Neutral by Piper Sandler ahead of CEO's first earnings (Investing.com, 2026-12-01)",
-     "url": "https://www.investing.com/news/analyst-ratings/adobe-stock-rating-reiterated-neutral-by-piper-sandler-ahead-of-ceos-first-earnings-93CH-5058691"
+     "title": "Adobe Inc. Q4 2026 Earnings Call: Live Updates (TheStreet)",
+     "url": "https://www.thestreet.com/latest-news/adobe-adbe-q4-2026-earnings-call-stock-update"
     },
     {
-     "title": "Adobe (ADBE) Stock Just Had Its Worst November Since 2008 (24/7 Wall St., 2026-12-01)",
-     "url": "https://247wallst.com/investing/2026/12/01/adobe-adbe-stock-just-had-its-worst-november-since-2008-buy-the-dip-before-earnings/"
+     "title": "Adobe faces cautious 2027 outlook as discounting deepens, Jefferies says (Proactive Investors)",
+     "url": "https://www.proactiveinvestors.com/companies/news/1103087/adobe-faces-cautious-2027-outlook-as-discounting-deepens-jefferies-says-1103087.html"
     },
     {
-     "title": "Adobe Inc (ADBE) Shares Fall 3.6% (GuruFocus, 2026-11-30)",
-     "url": "https://www.gurufocus.com/news/9230718/adobe-inc-adbe-shares-fall-36-what-gf-score-of-91-tells-investors"
+     "title": "Adobe price target lowered to $250 from $275 at Jefferies (TipRanks/The Fly)",
+     "url": "https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-250-from-275-at-jefferies-thefly-news"
     },
     {
-     "title": "Adobe stock falls as the software derating scare puts creative tools under pressure (Kalkine)",
-     "url": "https://kalkine.com/news/technology/adobe-nasdaqadbe-stock-falls-as-the-software-derating-scare-puts-creative-tools-under-pressure"
+     "title": "Adobe price target lowered to $280 from $315 at RBC Capital (TipRanks/The Fly)",
+     "url": "https://www.tipranks.com/news/the-fly/adobe-price-target-lowered-to-280-from-315-at-rbc-capital-thefly-news"
     },
     {
-     "title": "The Foundry Visionmongers Ltd. v. Adobe Inc. — 가처분 결정 (CourtListener)",
-     "url": "https://www.courtlistener.com/opinion/11062666/the-foundry-visionmongers-ltd-v-adobe-inc/"
+     "title": "Court Orders Adobe to Stop Using 'Foundry' in Reverse Confusion Case (ArentFox Schiff)",
+     "url": "https://www.afslaw.com/perspectives/alerts/when-the-bigger-brand-the-problem-court-orders-adobe-stop-using-foundry-reverse"
     },
     {
-     "title": "Adobe temporarily blocked from using Firefly Foundry branding (Trademark Lawyer Magazine)",
-     "url": "https://trademarklawyermagazine.com/adobe-temporarily-blocked-from-using-firefly-foundry-branding/"
-    },
-    {
-     "title": "Adobe: Foundry-Namensverbot im Markenstreit (Dr. Web, 2026-11-17)",
-     "url": "https://www.drweb.de/adobe-foundry-namensverbot-markenstreit/"
-    },
-    {
-     "title": "Adobe Falls 4% as Wells Fargo Cuts to Underweight With $225 Target (Yahoo Finance, 2026-10-12)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-falls-4-wells-fargo-132946251.html"
-    },
-    {
-     "title": "HSBC downgrades Adobe stock rating on open-source competition (Investing.com)",
-     "url": "https://www.investing.com/news/analyst-ratings/hsbc-downgrades-adobe-stock-rating-on-opensource-competition-93CH-4945791"
-    },
-    {
-     "title": "Adobe Leadership — Steve Day, Interim Chief Financial Officer (2026년 6월 임시 선임)",
-     "url": "https://www.adobe.com/about-adobe/leaders/steve-day.html"
+     "title": "Adobe reports Wednesday with the stock down 38% and a new CEO setting 2027 targets (Startup Fortune)",
+     "url": "https://startupfortune.com/adobe-reports-wednesday-with-the-stock-down-38-and-a-new-ceo-setting-2027-targets/"
     }
    ],
-   "alert_level": "추가 매수 중단",
+   "alert_level": "논리 붕괴",
    "data_checks": [
     {
      "metric": "FCF 마진(TTM)",
-     "dashboard_value": "40.8%",
-     "verified_value": "40.8% (OCF 108.06억 − CapEx 2.14억 = FCF 105.92억 ÷ TTM 매출 259.7억달러). 9/22 10-Q 이후 새 분기 공시 없음(SEC 제출 목록 확인)",
-     "source": "FY25 4분기·FY26 1~3분기 실적 발표 현금흐름표(8-K EX-99.1), FY26 3분기 10-Q, SEC 제출 목록",
-     "status": "일치"
+     "dashboard_value": "36.0% (Yahoo 요약)",
+     "verified_value": "약 38.5% (FY26 영업현금흐름 104.5억달러 − 설비투자 약 2억달러(4분기 0.5억달러, 연간은 추정) ≈ FCF 102.5억달러 ÷ 매출 266.4억달러). 3분기 말 TTM 40.8%에서 하락",
+     "source": "FY26 4분기 8-K EX-99.1 현금흐름, FY26 3분기 10-Q",
+     "status": "불일치(수정)"
     },
     {
      "metric": "PER 기준",
-     "dashboard_value": "pe_ntm_est 8.1 / pe_current_fy 9.1 / pe_next_fy 8.1",
-     "verified_value": "현재가 223.14달러, 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배를 핵심 근거로 사용. FY26 가이던스 중간값 24.475달러 기준 9.1배, Citi 암시 EPS 약 22.85달러 기준 9.8배",
-     "source": "FY26 3분기 보도자료 재무 목표, dossier 컨센서스",
+     "dashboard_value": "pe_ntm_est 7.5 / pe_current_fy 8.5 / pe_next_fy 7.5 (컨센서스 EPS 27.60달러)",
+     "verified_value": "현재가 208.10달러, FY27(≈향후 12개월) non-GAAP EPS 가이던스 중간값 28.10달러 기준 7.4배를 핵심 근거로 사용. FY26 실적 24.52달러 기준 8.5배, FY27 GAAP EPS 가이던스 중간값 21.35달러 기준 9.7배",
+     "source": "FY26 4분기 8-K EX-99.1 FY27 목표",
      "status": "일치"
     },
     {
-     "metric": "FCF 수익률",
-     "dashboard_value": "12.2%",
-     "verified_value": "12.2% (FCF 105.9억 ÷ 시가총액 약 868.5억달러). SBC 20.7억 차감 시 9.8%. Piper Sandler도 TTM FCF 수익률 약 12%로 언급",
-     "source": "FY26 3분기 현금흐름, 223.14달러 기준 시가총액, Piper Sandler 12/1 노트",
+     "metric": "FY27 ending ARR 성장 목표(전망 확인 핵심)",
+     "dashboard_value": "기준 8% 이상(Jefferies 등 컨센서스 약 8%)",
+     "verified_value": "약 3%. 크리에이티브 구독매출 정체, Productivity 한 자릿수 후반, CXO 두 자릿수 초반. 매출 279~281억달러(+4.7~5.5%, 53주차 약 5.2억달러 포함)",
+     "source": "FY26 4분기 8-K EX-99.1, mlq.ai",
      "status": "일치"
     },
     {
-     "metric": "4분기 가이던스·실적일",
-     "dashboard_value": "다음 실적 2026-12-09",
-     "verified_value": "12/9 장 마감 후 발표·2시 PT 콜(11/30 Business Wire 공지). 4분기 매출 68.0~68.5억달러(+9.8~10.6%, Piper 유기 8.1%), non-GAAP EPS 6.30~6.35달러",
-     "source": "Business Wire 11/30, FY26 3분기 보도자료, Piper Sandler 12/1",
+     "metric": "FY27 non-GAAP EPS·영업이익률 가이던스",
+     "dashboard_value": "컨센서스 EPS 27.60달러, 기준 중간값 26.5달러·영업이익률 43%",
+     "verified_value": "EPS 28.00~28.20달러(중간값 28.10), non-GAAP 영업이익률 약 45%, GAAP 35.5%, 희석주식 약 3.65억주",
+     "source": "FY26 4분기 8-K EX-99.1",
      "status": "일치"
     },
     {
-     "metric": "경영진 선임 공시(Item 5.02)",
-     "dashboard_value": "기한 2026-12-01",
-     "verified_value": "12/2 현재 9/10 이후 8-K 없음. 정규 CFO·디지털미디어 부문장 미선임(임시 CFO Steven Day)",
-     "source": "SEC EDGAR 제출 목록, Adobe 리더십 페이지",
-     "status": "일치"
+     "metric": "FY26 ending ARR·4분기 순신규 ARR·RPO",
+     "dashboard_value": "목표 +10.2%, RPO +8% 이상 여부",
+     "verified_value": "ending ARR 281.0억달러 +9.5%(목표 미달). 4분기 순신규 ARR은 미공시이며, 역산하면 약 6.0억달러로 전년 약 9.3억달러 대비 약 −35%. RPO 233.6억달러(전분기 221.6억달러 대비 +5.4%), 전년 대비 성장률은 보도자료에 미기재",
+     "source": "FY26 4분기·3분기 8-K EX-99.1 (순신규 ARR은 공시 ARR·성장률로 역산)",
+     "status": "확인불가"
     },
     {
-     "metric": "'Firefly Foundry' 가처분 이행 합의 내용",
-     "dashboard_value": "기한 2026-11-25",
-     "verified_value": "11/15 가처분(5:26-cv-02121, 보증금 없음)은 확인됨. 10일 내 합의서·공동 의견서의 내용(새 명칭·시점·Disney 영향)은 공개 보도로 확인되지 않음. 제품 공급·판매 중단 보도 없음",
-     "source": "CourtListener 결정문, Trademark Lawyer Magazine, Dr. Web(11/17)",
+     "metric": "경영진 선임·'Foundry' 가처분",
+     "dashboard_value": "정규 CFO·디지털미디어 부문장 선임, 가처분 이행·항소",
+     "verified_value": "12/9 보도자료에 Steve Day가 '임시 CFO'로 기재돼 정규 CFO 미선임. 부문장 선임 발표 없음. 가처분 항소·새 명칭은 공개 보도로 확인 안 됨, 제품 공급 중단 보도 없음",
+     "source": "FY26 4분기 8-K EX-99.1, ArentFox Schiff",
      "status": "확인불가"
     }
    ],
    "verified_metrics": {
-    "fcf_margin_pct": 40.8,
-    "fcf_yield_pct": 12.2,
-    "pe_ntm": 8.1,
-    "pe_basis_note": "현재가 223.14달러, 향후 12개월 추정 non-GAAP EPS 27.41달러 기준 8.1배 (FY26 가이던스 중간값 24.475달러 기준 9.1배)"
+    "fcf_margin_pct": 38.5,
+    "fcf_yield_pct": 12.7,
+    "pe_ntm": 7.4,
+    "pe_basis_note": "현재가 208.10달러, FY27(≈향후 12개월) non-GAAP EPS 가이던스 중간값 28.10달러 기준 7.4배 (53주차·주식 수 8.5% 감소 효과 포함)"
    },
    "evidence": {
     "data_verified": "검증 완료",
     "bear_case_status": "미해소",
-    "estimate_dispersion": "FY27 EPS 추정치는 최저 22.67달러, 평균 27.41달러, 최고 29.19달러로 분산 23.8%입니다. 최저치는 Citi 목표가가 암시하는 약 22.85달러와 거의 같습니다. 방향은 하향 우세입니다. 최근 30일 상향 0건 대 하향 3건, 30일 −0.36%이고, Piper의 FY27 매출 7.7%(컨센서스 9.1%)처럼 하단 쪽 전망이 늘고 있어 12월 리셋이 나오면 평균이 하단으로 이동할 가능성이 큽니다.",
-    "reward_risk": "현재가 223.14달러 기준으로 기준 +18.8%(265달러), 강세 +59.5%(356달러), 약세 −27.8%(161달러)입니다. 기준 대 약세 손익비는 0.68, 강세 대 약세는 2.14입니다. 25/50/25 가중 기대 가격 261.75달러 기준 기대수익은 약 +17.3%이고, 기대수익 10%가 되는 가격은 약 238달러입니다. 약세 시 계좌 손실은 비중 10% × 27.8% = 약 2.8%로 한도 6% 이내입니다.",
-    "conviction_basis": "핵심 수치는 공식 자료와 일치해 검증 완료입니다. 다만 가장 강한 반대 근거(유기 ARR 둔화·하드 리셋)는 반박할 회사 수치가 없어 '미해소'이고, CFO 공석이 CEO 취임일을 넘겨 리더십 불확실성이 오히려 확정됐습니다. 그래서 확신도를 4로 올릴 근거가 없습니다. 반면 회사 공시로 확인된 숫자 악화는 없고, 현금흐름·자사주 소각이 하방을 받쳐 2로 내릴 근거도 없으므로 3을 유지합니다."
+    "estimate_dispersion": "실적 전 FY27 EPS 추정치는 최저 26.0달러, 평균 27.60달러, 최고 29.19달러로 분산 11.6%였습니다. 가이던스 중간값 28.10달러는 평균보다 높아 EPS 추정치는 오를 수 있습니다. 반면 매출 가이던스(약 280억달러)는 컨센서스 약 290.5억달러보다 3.6% 낮고 ARR(3%)은 컨센서스(약 8%)의 절반에도 못 미쳐, 성장 추정치는 크게 하향될 것입니다. EPS는 자본 환원으로 지켜지고 성장 지표는 무너진 구조여서 EPS 분산이 낮다고 확신의 근거가 되지는 않습니다.",
+    "reward_risk": "기준가 208.10달러 기준으로 기준 +0.9%(210달러), 강세 +32.6%(276달러), 약세 −24.1%(158달러)입니다. 기준 대 약세 손익비는 0.04, 강세 대 약세는 1.35입니다. 25/50/25 가중 기대 가격은 213.5달러로 기대수익 약 +2.6%여서 최소 기준 10%에 못 미칩니다. 약세 시 계좌 손실은 비중 10% × 24.1% = 약 2.4%로 한도 6% 이내이며, 5%로 줄이면 약 1.2%입니다.",
+    "conviction_basis": "데이터는 공식 8-K로 검증을 마쳤습니다. 그러나 가장 강한 반대 근거(유기 성장 둔화·하드 리셋)가 회사 가이던스로 확정돼 '미해소'를 넘어 현실이 됐습니다. 사전에 정한 붕괴 조건이 충족돼 확신도를 3에서 2로 내립니다. 1로 내리지 않는 이유는 EPS·마진·현금흐름 가이던스가 기준을 넘었고 재무 건전성이 하방을 일부 받치기 때문입니다."
    },
    "decision_table": {
-    "action": "추가 매수 보류",
-    "buy_below": 225,
-    "price_logic": "11/18~11/21 분석과 같습니다. 기준 FY27 EPS 26.5달러(컨센서스 27.41달러에서 신임 CEO의 보수적 가이던스 위험 약 3% 차감) × 적정 PER 10배 = 265달러에 15% 안전마진을 적용하면 225달러(향후 12개월 EPS 기준 8.2배)입니다. 새 회사 수치·가이던스가 없어 바꾸지 않았습니다. 현재가 223.14달러는 buy_below보다 0.8% 낮고 가중 기대수익은 +17.3%(10%가 되는 가격 약 238달러)라 가격 조건은 충족합니다. 그러나 추가 매수는 '전망 확인 AND 가격 조건'이어서 가격만으로는 사지 않습니다(보류 사유 = 비가격). 12/9 가이던스가 나오면 시나리오 EPS를 가이던스 기준으로 다시 계산하고 buy_below도 갱신합니다.",
+    "action": "축소 검토",
+    "buy_below": 178,
+    "price_logic": "가이던스를 반영해 새로 계산했습니다. 기준 EPS 28.0달러(가이던스 중간값 28.10달러에서 투자 확대 위험을 소폭 반영) × 성장 3% 기업의 적정 PER 7.5배 = 210달러이고, 여기에 15% 안전마진을 적용하면 178달러(FY27 EPS 기준 약 6.3배)입니다. 기존 225달러는 'ARR 8% 이상·PER 10배'라는 깨진 전제 위의 숫자여서 폐기합니다. 178달러는 매수 신호가 아니라, 정리 후 '저성장 현금 환원주'라는 새 논리로 재편입을 심사할 때 쓰는 가격 조건입니다. 재편입은 '새 전망 확인(1분기 ARR 목표 유지·상향 + 크리에이티브 구독매출 감소 없음) AND 178달러 이하'를 모두 충족할 때만 검토합니다. 지금의 축소는 가격과 무관한 비가격(논리 붕괴) 결정이라, 시간외 192.69달러처럼 주가가 더 내려가도 축소 판단은 바뀌지 않습니다.",
     "scenarios": [
      {
       "name": "약세",
-      "eps": 21.5,
-      "pe": 7.5,
-      "price": 161,
+      "eps": 22.5,
+      "pe": 7,
+      "price": 158,
       "horizon": "12개월",
-      "assumption": "신임 CEO가 임시 CFO 체제에서 FY27을 리셋하는 경우입니다. Citi 전망처럼 ARR 성장이 5%대로 내려가고, 단기 계약 확대와 AI 추론 원가로 non-GAAP 영업이익률이 40% 안팎으로 떨어져 EPS가 컨센서스보다 약 22% 낮아지며, 소프트웨어 디레이팅 속에서 멀티플이 2026년 저점 7.5배에 머뭅니다."
+      "assumption": "크리에이티브 구독매출이 정체에서 감소로 바뀌고, AI 추론 원가와 재투자로 영업이익률이 40% 안팎까지 내려가 EPS가 가이던스보다 약 20% 낮아지며, 성장이 0~2%에 머물러 배수가 7배에 고정됩니다."
      },
      {
       "name": "기준",
-      "eps": 26.5,
-      "pe": 10,
-      "price": 265,
+      "eps": 28.0,
+      "pe": 7.5,
+      "price": 210,
       "horizon": "12개월",
-      "assumption": "FY27 유기 ARR 7~8%대, non-GAAP 영업이익률 43~44%로 컨센서스보다 약간 낮은 가이던스가 나오는 경우입니다. 자사주 소각으로 EPS는 약 8% 늘고, 리셋 불확실성이 걷히면서 멀티플이 8.1배에서 10배로 소폭 회복됩니다."
+      "assumption": "FY27 가이던스(ARR +3%, 영업이익률 약 45%, 주식 수 −8.5%)를 대체로 달성하지만, 성장 재가속 증거가 없어 배수가 현재 수준인 7~8배에 머뭅니다."
      },
      {
       "name": "강세",
-      "eps": 28.5,
-      "pe": 12.5,
-      "price": 356,
+      "eps": 29.0,
+      "pe": 9.5,
+      "price": 276,
       "horizon": "12개월",
-      "assumption": "프리미엄 MAU 유료 전환, Disney·Google 연계, 에이전트 제품 수익화로 ARR 성장이 9~10%로 유지·재가속하는 경우입니다. AI-first ARR이 10억달러를 넘기고 정규 CFO 선임으로 경영 공백이 해소되면서 'AI 피해주' 할인이 일부 풀립니다."
+      "assumption": "리셋이 보수적인 출발점으로 확인되는 경우입니다. 하반기 순신규 ARR이 회복되고 1~2분기에 ARR 목표가 5% 이상으로 오르며, 정규 CFO 선임과 AI 수익화 지표 개선으로 배수가 9.5배로 일부 회복됩니다."
      }
     ],
     "next_checks": [
      {
-      "metric": "FY27 총 ending ARR 목표(유기 기준)·non-GAAP EPS·영업이익률 가이던스",
-      "threshold": "ARR 8% 이상 AND EPS 중간값 26.5달러 이상 AND 영업이익률 43% 이상이면 전망 확인 충족. ARR 8% 미만 OR EPS 25달러 미만 OR 영업이익률 40% 미만이면 논리 붕괴",
-      "date": "2026-12-09"
+      "metric": "FY26 10-K: ARR 산정 방식, Creativity·Productivity·CXO 공시, 순신규 ARR·AI-first ARR 공시 유지 여부, 'Foundry' 소송 항목(항소·새 명칭)",
+      "threshold": "순신규 ARR이나 AI-first ARR 공시가 빠지거나 ARR 정의가 바뀌면 잔여 보유분도 정리. 명칭 변경만이면 영향 없음",
+      "date": "2027-01-15"
      },
      {
-      "metric": "FY26 ending ARR +10.2% 달성, 4분기 순신규 ARR·RPO 성장률, 월 단위 계약 비중과 ARR 정의 변경 여부",
-      "threshold": "목표 달성 + RPO +8% 이상 + ARR 정의 유지면 긍정. 순신규 ARR 전년 대비 감소 또는 정의 변경이면 경고 상향 검토",
-      "date": "2026-12-09"
+      "metric": "FY27 1분기 실적: 크리에이티브 구독매출 증감, ending ARR 목표 유지·상향, 연간 EPS·영업이익률 가이던스",
+      "threshold": "ARR 목표 5% 이상으로 상향 AND 크리에이티브 감소 없음이면 잔여 5% 유지 검토. ARR 목표 3% 미만으로 하향 OR EPS 가이던스 27달러 미만 OR 영업이익률 43% 미만이면 전량 정리",
+      "date": "2027-03-11"
      },
      {
-      "metric": "정규 CFO·디지털미디어 부문장 선임 8-K(Item 5.02) 또는 실적 콜에서의 선임 일정 언급",
-      "threshold": "선임 발표 시 가이던스 신뢰도 상향. 공백이 지속돼도 단독으로 행동을 바꾸지 않되, 가이던스 해석 시 보수성 요인으로 반영",
-      "date": "2026-12-09"
-     },
-     {
-      "metric": "'Firefly Foundry' 가처분 이행 내용(새 명칭·시점, Disney 계약 영향)과 Adobe의 항소 여부 — 실적 콜·10-K 소송 항목",
-      "threshold": "명칭 변경만이면 영향 없음. 제품 공급·판매 중단이나 고객 계약 차질이 공시되면 위험 재평가",
-      "date": "2026-12-09"
+      "metric": "정규 CFO·크리에이티브 부문장 선임 8-K(Item 5.02)",
+      "threshold": "선임 시 가이던스 실행 신뢰도를 올리되, 단독으로는 행동을 바꾸지 않음",
+      "date": "2027-03-11"
      }
     ],
     "change_triggers": [
      {
-      "condition": "12/9 실적에서 FY27 유기 ARR 목표 8% 미만 OR non-GAAP EPS 가이던스 중간값 25달러 미만 OR 영업이익률 가이던스 40% 미만 OR ARR·MAU 공시 축소·ARR 정의 변경 (하나라도 해당되면 alert를 '논리 붕괴'로 상향, 제외 검토)",
+      "condition": "즉시(12/10 이후 1~2주): FY27 ARR 목표 약 3%로 붕괴 조건(ARR 8% 미만, OR 규칙) 충족 → 비중 10%를 5%로 줄임. 주가 수준과 무관한 비가격 결정이며, 시간외 급락 구간에 한꺼번에 던지지 않도록 분할로 실행",
       "new_action": "축소 검토"
      },
      {
-      "condition": "FY27 유기 ARR 목표는 8% 이상이지만 EPS 중간값 25~26.5달러 OR 영업이익률 40~43% OR 4분기 순신규 ARR 전년 대비 감소 OR 가처분이 제품 공급·판매 중단으로 확대 (붕괴는 아니나 기준 시나리오 미달이므로 alert '비중 재검토' 검토, 10% 유지·확대 금지)",
+      "condition": "10-K 또는 1분기 실적에서 ARR 목표가 3% 미만으로 하향 OR 크리에이티브 구독매출 감소 OR EPS 가이던스 27달러 미만 OR 영업이익률 가이던스 43% 미만 OR 순신규 ARR·AI-first ARR 공시 중단 → 잔여 5%도 정리(제외)",
+      "new_action": "축소 검토"
+     },
+     {
+      "condition": "1분기 실적에서 ARR 목표 5% 이상으로 상향 AND 크리에이티브 구독매출 감소 없음 AND 영업이익률 약 45% 유지 → 잔여 5%는 유지하고, 새 논리(저성장 현금 환원주)로 재심사. 신규 확대는 이 조건 AND 주가 178달러 이하일 때만",
+      "new_action": "보유"
+     },
+     {
+      "condition": "가이던스 확인 없이 주가만 178달러 이하로 하락 → 가격 조건만 충족된 것이므로 매수하지 않음(재편입은 전망 확인 AND 가격 조건)",
       "new_action": "추가 매수 보류"
-     },
-     {
-      "condition": "전망 확인 AND 가격 조건: FY27 유기 ARR 8% 이상 AND EPS 중간값 26.5달러 이상 AND 영업이익률 43% 이상이 모두 확인되고, 동시에 (가이던스 반영 후 재산정한 buy_below 이하 OR 가중 기대수익 10% 이상)일 때 alert를 '정상'으로 낮추고 10%에서 15~20%로 분할 확대 (12/2 현재 가격 조건만 충족, 전망 확인 미충족)",
-      "new_action": "추가 매수"
-     },
-     {
-      "condition": "가이던스 확인 전 주가가 262달러 이상(가중 기대 가격 261.75달러 초과, 기대수익 0 이하)으로 반등",
-      "new_action": "축소 검토"
      }
     ]
    }
   },
   "price_review": {
    "version": 1,
-   "buy_below": 225,
+   "buy_below": 178,
    "last_price": 208.1,
    "observed_date": "2026-12-10",
    "pending": false
