@@ -1,7 +1,7 @@
 {
- "built_at_kst": "2026-12-12 06:14",
- "week": "2026-12-12",
- "universe_size": 519,
+ "built_at_kst": "2026-12-13 06:14",
+ "week": "2026-12-13",
+ "universe_size": 517,
  "m1": {
   "investors": [
    {
@@ -715,17 +715,33 @@
    {
     "sector": "Technology",
     "sector_kr": "IT·기술",
-    "stocks": 93,
+    "stocks": 92,
     "eps_revision_pct_30d": 0.16,
     "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.68,
+    "upgrade_ratio": 0.69,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
-     0.1,
-     1.32,
-     3.16,
-     3.3
+     0.13,
+     1.34,
+     3.19,
+     3.31
+    ]
+   },
+   {
+    "sector": "Healthcare",
+    "sector_kr": "헬스케어",
+    "stocks": 59,
+    "eps_revision_pct_30d": 0.06,
+    "eps_revision_pct_7d": 0.0,
+    "upgrade_ratio": 0.61,
+    "momentum": "→횡보",
+    "sparkline": [
+     0.0,
+     0.0,
+     0.24,
+     0.42,
+     0.45
     ]
    },
    {
@@ -761,38 +777,6 @@
     ]
    },
    {
-    "sector": "Healthcare",
-    "sector_kr": "헬스케어",
-    "stocks": 60,
-    "eps_revision_pct_30d": 0.04,
-    "eps_revision_pct_7d": 0.0,
-    "upgrade_ratio": 0.6,
-    "momentum": "→횡보",
-    "sparkline": [
-     0.0,
-     0.0,
-     0.15,
-     0.38,
-     0.45
-    ]
-   },
-   {
-    "sector": "Consumer Defensive",
-    "sector_kr": "필수소비재",
-    "stocks": 32,
-    "eps_revision_pct_30d": -0.01,
-    "eps_revision_pct_7d": -0.02,
-    "upgrade_ratio": 0.57,
-    "momentum": "→횡보",
-    "sparkline": [
-     0.0,
-     -0.02,
-     -0.07,
-     -0.14,
-     -0.15
-    ]
-   },
-   {
     "sector": "Financial Services",
     "sector_kr": "금융",
     "stocks": 70,
@@ -809,11 +793,27 @@
     ]
    },
    {
+    "sector": "Consumer Defensive",
+    "sector_kr": "필수소비재",
+    "stocks": 32,
+    "eps_revision_pct_30d": -0.08,
+    "eps_revision_pct_7d": -0.01,
+    "upgrade_ratio": 0.57,
+    "momentum": "→횡보",
+    "sparkline": [
+     0.0,
+     -0.02,
+     -0.07,
+     -0.14,
+     -0.15
+    ]
+   },
+   {
     "sector": "Communication Services",
     "sector_kr": "커뮤니케이션",
     "stocks": 22,
     "eps_revision_pct_30d": -0.09,
-    "eps_revision_pct_7d": -0.05,
+    "eps_revision_pct_7d": -0.09,
     "upgrade_ratio": 0.5,
     "momentum": "→횡보",
     "sparkline": [
@@ -844,14 +844,14 @@
     "sector": "Real Estate",
     "sector_kr": "부동산",
     "stocks": 30,
-    "eps_revision_pct_30d": -0.18,
+    "eps_revision_pct_30d": -0.13,
     "eps_revision_pct_7d": -0.07,
     "upgrade_ratio": 0.41,
     "momentum": "→횡보",
     "sparkline": [
      0.0,
      0.0,
-     -0.1,
+     -0.02,
      -0.08,
      -0.19
     ]
@@ -860,10 +860,10 @@
     "sector": "Basic Materials",
     "sector_kr": "소재",
     "stocks": 19,
-    "eps_revision_pct_30d": -0.46,
-    "eps_revision_pct_7d": 0.0,
+    "eps_revision_pct_30d": -0.51,
+    "eps_revision_pct_7d": -0.0,
     "upgrade_ratio": 0.44,
-    "momentum": "→횡보",
+    "momentum": "↓하락중",
     "sparkline": [
      0.0,
      -0.32,
@@ -918,7 +918,7 @@
     "ticker": "DELL",
     "name": "Dell Technologies Inc.",
     "sector": "IT·기술",
-    "market_cap_b": 187,
+    "market_cap_b": 188,
     "revenue_growth_pct": 103.4,
     "earnings_growth_pct": 286.8,
     "eps_revision_30d": 8.11,
@@ -957,27 +957,6 @@
    },
    {
     "rank": 4,
-    "ticker": "APA",
-    "name": "APA Corporation",
-    "sector": "에너지",
-    "market_cap_b": 13,
-    "revenue_growth_pct": 31.5,
-    "earnings_growth_pct": 250.9,
-    "eps_revision_30d": 3.21,
-    "eps_revision_90d": 29.92,
-    "up_30d": 22.0,
-    "down_30d": 3.0,
-    "op_margin_q": [],
-    "eps_surprises": [
-     41.7,
-     20.9,
-     1.0,
-     21.9
-    ],
-    "next_earnings": "2027-02-24"
-   },
-   {
-    "rank": 5,
     "ticker": "HPE",
     "name": "Hewlett Packard Enterprise Comp",
     "sector": "IT·기술",
@@ -998,6 +977,27 @@
     "next_earnings": "2027-03-02"
    },
    {
+    "rank": 5,
+    "ticker": "APA",
+    "name": "APA Corporation",
+    "sector": "에너지",
+    "market_cap_b": 13,
+    "revenue_growth_pct": 31.5,
+    "earnings_growth_pct": 250.9,
+    "eps_revision_30d": 2.7,
+    "eps_revision_90d": 29.28,
+    "up_30d": 22.0,
+    "down_30d": 3.0,
+    "op_margin_q": [],
+    "eps_surprises": [
+     41.7,
+     20.9,
+     1.0,
+     21.9
+    ],
+    "next_earnings": "2027-02-24"
+   },
+   {
     "rank": 6,
     "ticker": "TKO",
     "name": "TKO Group Holdings, Inc.",
@@ -1005,8 +1005,8 @@
     "market_cap_b": 40,
     "revenue_growth_pct": 21.5,
     "earnings_growth_pct": 185.9,
-    "eps_revision_30d": 9.23,
-    "eps_revision_90d": 29.28,
+    "eps_revision_30d": 9.1,
+    "eps_revision_90d": 29.12,
     "up_30d": 6.0,
     "down_30d": 0.0,
     "op_margin_q": [],
@@ -1083,24 +1083,24 @@
    },
    {
     "rank": 10,
-    "ticker": "CVX",
-    "name": "Chevron Corporation",
-    "sector": "에너지",
-    "market_cap_b": 387,
-    "revenue_growth_pct": 34.8,
-    "earnings_growth_pct": 178.0,
-    "eps_revision_30d": 0.61,
-    "eps_revision_90d": 22.9,
-    "up_30d": 13.0,
-    "down_30d": 7.0,
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "sector": "IT·기술",
+    "market_cap_b": 433,
+    "revenue_growth_pct": 95.9,
+    "earnings_growth_pct": 144.4,
+    "eps_revision_30d": 0.89,
+    "eps_revision_90d": 10.33,
+    "up_30d": 26.0,
+    "down_30d": 1.0,
     "op_margin_q": [],
     "eps_surprises": [
-     5.2,
-     45.6,
-     8.8,
-     8.5
+     8.6,
+     18.1,
+     18.5,
+     8.4
     ],
-    "next_earnings": "2027-01-29"
+    "next_earnings": "2027-02-01"
    }
   ]
  },
@@ -1132,8 +1132,8 @@
     "trailing_eps": -0.15,
     "consensus_eps": 0.4,
     "analyst_count": 21,
-    "current_price": 66.2,
-    "projected_pe": 164.5,
+    "current_price": 66.17,
+    "projected_pe": 164.4,
     "sig_proj_pe": "red",
     "recent_eps": [
      1.0428,
@@ -1217,7 +1217,7 @@
     "trailing_eps": -3.54,
     "consensus_eps": 1.22,
     "analyst_count": 18,
-    "current_price": 20.68,
+    "current_price": 20.67,
     "projected_pe": 16.9,
     "sig_proj_pe": "yellow",
     "recent_eps": [
@@ -1228,8 +1228,19 @@
   ]
  },
  "m5": {
-  "period": "2026-11-27 ~ 2026-12-11",
+  "period": "2026-11-28 ~ 2026-12-12",
   "buy": [
+   {
+    "ticker": "SKYD",
+    "insider_name": "Cardinale Gerald J.",
+    "title": "이사",
+    "transaction": "매수",
+    "date": "2026-12-09",
+    "amount_usd": 21339060,
+    "shares": 3290587,
+    "signal": "장내 매수 (자기 돈으로 매수)",
+    "signal_type": "bullish"
+   },
    {
     "ticker": "HOOD",
     "insider_name": "Malka Meyer",
@@ -1238,17 +1249,6 @@
     "date": "2026-11-25",
     "amount_usd": 14996970,
     "shares": 240500,
-    "signal": "장내 매수 (자기 돈으로 매수)",
-    "signal_type": "bullish"
-   },
-   {
-    "ticker": "SKYD",
-    "insider_name": "Cardinale Gerald J.",
-    "title": "이사",
-    "transaction": "매수",
-    "date": "2026-12-08",
-    "amount_usd": 10488887,
-    "shares": 1611338,
     "signal": "장내 매수 (자기 돈으로 매수)",
     "signal_type": "bullish"
    },
@@ -1360,8 +1360,8 @@
     "title": "CEO and Chairperson",
     "transaction": "매도",
     "date": "2026-12-03",
-    "amount_usd": 327678433,
-    "shares_sold_pct": 58.2,
+    "amount_usd": 325495806,
+    "shares_sold_pct": 9.0,
     "plan_10b5_1": true,
     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
     "signal_type": "neutral"
@@ -1487,8 +1487,8 @@
    {
     "ticker": "AVGO",
     "eps_growth_last_q": 84.6,
-    "eps_growth_this_fy": 68.5,
-    "eps_growth_next_fy": 55.4,
+    "eps_growth_this_fy": 68.6,
+    "eps_growth_next_fy": 55.3,
     "trend": "지속 성장"
    },
    {
