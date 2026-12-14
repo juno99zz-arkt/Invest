@@ -1562,8 +1562,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 112,
-   "last_price": 144.76,
-   "observed_date": "2026-12-14",
+   "last_price": 146.95,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -2370,8 +2370,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 54.0,
-   "last_price": 60.16,
-   "observed_date": "2026-12-14",
+   "last_price": 59.05,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -2631,8 +2631,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 37,
-   "last_price": 44.08,
-   "observed_date": "2026-12-14",
+   "last_price": 43.35,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -3427,8 +3427,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 900,
-   "last_price": 1098.47,
-   "observed_date": "2026-12-14",
+   "last_price": 1090.67,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -5592,8 +5592,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 165,
-   "last_price": 172.29,
-   "observed_date": "2026-12-14",
+   "last_price": 170.56,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -5860,8 +5860,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 38,
-   "last_price": 39.98,
-   "observed_date": "2026-12-14",
+   "last_price": 39.61,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -6920,8 +6920,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 318,
-   "last_price": 448.53,
-   "observed_date": "2026-12-14",
+   "last_price": 431.93,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -7405,8 +7405,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 146.0,
-   "last_price": 164.13,
-   "observed_date": "2026-12-14",
+   "last_price": 164.91,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  },
@@ -7908,8 +7908,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 335.0,
-   "last_price": 350.8,
-   "observed_date": "2026-12-14",
+   "last_price": 348.12,
+   "observed_date": "2026-12-15",
    "pending": false
   }
  }
