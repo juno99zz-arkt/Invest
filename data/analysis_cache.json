@@ -2366,8 +2366,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 46.0,
-   "last_price": 61.51,
-   "observed_date": "2026-12-23",
+   "last_price": 61.41,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -2627,269 +2627,9 @@
   "price_review": {
    "version": 1,
    "buy_below": 37,
-   "last_price": 46.59,
-   "observed_date": "2026-12-23",
+   "last_price": 46.82,
+   "observed_date": "2026-12-24",
    "pending": false
-  }
- },
- "GOOG": {
-  "analyzed_date": "2026-10-28",
-  "price": 316.83,
-  "eps_next_fy": 15.35864,
-  "next_earnings": "2026-10-28",
-  "analysis": {
-   "one_line_thesis": "매출 +24%, Cloud +82%(백로그 5,140억달러), 영업이익률 34%로 사업의 질은 메가캡 최상위지만, 2026년 설비투자 1,950~2,050억달러로 2분기 FCF가 −59억달러로 돌아섰고 자사주 매입 중단·847.5억달러 주식 발행이 겹쳐 '현금을 돌려주는 회사'에서 '외부 자금으로 AI 인프라를 짓는 회사'로 바뀌었다. 현재가 336.91달러는 향후 12개월 추정 EPS 14.85달러 기준 22.7배로 컨센서스를 이미 반영해, 투자 회수가 숫자로 확인되기 전까지는 가격 매력이 부족한 '좋은 회사, 보통 가격' 구간이다.",
-   "quality": {
-    "score": 5,
-    "moat": "검색(2분기 Search & other 632.7억달러, +17%)·YouTube(광고 110.6억달러, +13%)·Android·Chrome의 유통 지배력에, 자체 TPU부터 Gemini 모델·Cloud까지 수직 통합한 풀스택이 해자의 실체입니다. Q1에 Gemini 3 전환 후 AI 응답 원가를 30% 이상 낮췄다고 밝혔고, 유료 구독 3.5억 건, Gemini Enterprise는 포춘 100의 약 90%가 사용합니다. 다만 Gemini 3.5 Pro 출시 지연(7/16 블룸버그 보도로 하루 −4.4%, 증권 집단소송 제기)처럼 프런티어 모델 경쟁에서 항상 앞서는 것은 아니며, 기업용 AI에서는 여전히 3위권이라는 평가가 있습니다.",
-    "growth_durability": "2026년 2분기 매출 1,198억달러(+24%, 고정환율 +23%)로 12분기 연속 두 자릿수 성장이며, Cloud 247.7억달러(+82%)·영업이익률 35.6%(전년 20.7%)로 성장과 수익성이 동시에 개선됐습니다. Cloud 백로그는 1분기 4,600억달러대에서 5,140억달러로 늘었고 절반 남짓이 24개월 안에 인식될 예정이며, 월가는 TPU 관련 매출 1,000억달러 이상이 2027년부터 인식될 것으로 봅니다. 반면 Google Network는 −1%로 정체, 비용 측면에서 Alphabet 레벨 AI 연구비 손실이 57.9억달러(전년 33.7억달러, +72%)로 빠르게 커지고 있습니다.",
-    "summary": "검색이 AI에 잠식된다는 우려와 달리 검색 매출은 오히려 +17~19%로 가속했고 Cloud는 초고성장 국면이라, 사업의 질은 숫자로 증명되고 있습니다. 남은 질문은 '성장하느냐'가 아니라 '연 2,000억달러 이상의 설비투자가 주주 몫 이익으로 얼마나 돌아오느냐'입니다."
-   },
-   "financial_health": {
-    "score": 3,
-    "cash_flow": "공식 자료 기준 TTM 영업현금흐름 1,856.8억달러 − 설비투자 1,324.0억달러 = FCF 532.7억달러(매출 대비 11.9%)이지만, 분기 FCF는 244.6 → 245.5 → 101.2 → −58.6억달러로 급락했습니다. 2026년 설비투자 가이던스 중간값 2,000억달러에서 상반기 806억달러를 빼면 하반기에 분기 약 600억달러를 써야 해 하반기 FCF도 적자 가능성이 크고, 경영진은 2027년 설비투자를 '크게' 늘리겠다고 했습니다. TTM 주식보상비용 281.5억달러를 차감하면 FCF는 약 251억달러로 시가총액 대비 0.6%에 불과합니다.",
-    "debt": "6월 말 현금·유가증권 2,425억달러(시장성 지분증권 871억달러 포함) 대비 장기부채 982억달러로 여전히 순현금이지만, 지분증권을 빼면 순현금은 약 570억달러로 줄어듭니다. 1분기 선순위채 311억달러, 2분기 선순위채 203억달러를 발행하고 엔화채·지방채까지 동원하는 등 차입이 1년 사이 급증했고, CFO가 밝힌 자금 조달 순서는 영업현금흐름 → 부채 → 주식입니다.",
-    "dilution": "1분기부터 자사주 매입을 10년 만에 0으로 멈췄고, 6월에 보통주 207억달러·버크셔 해서웨이 사모 100억달러·6.25% 의무전환우선주 193억달러를 발행했으며 400억달러 ATM(시장가 분할 매각)을 3분기부터 가동합니다. 희석 주식수는 2분기 123.09억주로 전년 121.98억주 대비 +0.9%이며, ATM 전액과 2029년 우선주 전환까지 합치면 잠재 희석은 약 2% 수준(캡드콜 상한 약 528~533달러가 일부 상쇄)입니다. 우선주 배당 연 약 12억달러는 보통주 몫 이익을 줄입니다.",
-    "summary": "파산·유동성 위험은 없지만, 재무의 성격이 '순소각 + 대규모 FCF'에서 'FCF 적자 + 외부 조달 + 순희석'으로 바뀐 것이 핵심 변화입니다. 투자 회수가 지연되면 주당 가치 성장이 이익 성장보다 낮아지는 구조라 3점으로 낮게 평가합니다."
-   },
-   "valuation": {
-    "score": 2,
-    "current_view": "대시보드의 트레일링 PER 16.9배는 상반기 지분증권 평가이익 1,357억달러(1분기 377억·2분기 980억달러, 주로 SpaceX IPO 등 비상장·상장 지분 평가)로 부풀려진 GAAP EPS 기준이라 쓰면 안 됩니다. 영업 기준으로는 향후 12개월 추정 EPS 14.85달러 기준 22.7배, 다음 회계연도(FY2027) 컨센서스 EPS 15.29달러 기준 22.0배이며, 평가이익을 뺀 FY2026 EPS(1분기 2.76·2분기 2.85달러 실적 + 하반기 추정 약 6.3달러 ≈ 11.9달러) 기준으로는 약 28배입니다. TTM FCF 수익률 1.29%(주식보상 차감 후 0.6%)로 현금흐름 기준으로는 비쌉니다.",
-    "upside_scenario": "Cloud가 백로그 5,140억달러를 바탕으로 2027년에도 50% 이상 성장하고 TPU 외부 판매가 본격 인식돼 FY2027 EPS가 17.5달러(컨센서스 +14%)에 이르고, 설비투자 회수가 확인돼 26배를 받으면 455달러(+35%)입니다. 애널리스트 평균 목표가는 약 421달러(+25%)이며, 보유 지분(시장성 지분증권만 871억달러, 시가총액의 약 2%)도 숨은 가치입니다. 정당화 조건은 2027년 설비투자 증가에도 통합 영업이익률 33% 이상과 FCF 흑자 복귀 경로가 제시되는 것입니다.",
-    "summary": "현재 가격은 컨센서스 이익 성장(FY2027 +16%)을 대체로 반영해 기준 시나리오 기대수익이 한 자릿수 초반입니다. 사업의 질에 비해 비싸진 않지만, FCF 적자·순희석을 감안하면 안전마진이 없어 2점입니다."
-   },
-   "catalysts": [
-    {
-     "event": "2026년 3분기 실적 발표 및 2027년 설비투자 첫 언급",
-     "timing": "2026년 10월 28일(미 동부 16:30, 같은 날 FOMC·마이크로소프트 실적)",
-     "impact": "불확실",
-     "detail": "컨센서스는 매출 약 1,270억달러, 평가이익 제외 EPS 약 3.04달러입니다. Cloud 성장률(2분기 +82%)과 백로그(5,140억달러) 증가 여부, 3분기 설비투자와 FCF 적자 폭, 2027년 설비투자 규모가 주가 방향을 결정합니다. 2분기에는 매출 서프라이즈에도 설비투자 상향으로 시간외 급락했습니다."
-    },
-    {
-     "event": "Gemini 4 Argon 단계적 출시",
-     "timing": "2026년 10월 1일 공개, 4분기 중 유료 API·AI Ultra·기업 고객으로 확대",
-     "impact": "긍정",
-     "detail": "소프트웨어 개발·보안·전문 업무용 프런티어 모델로, Gemini 3.5 Pro 지연으로 훼손된 모델 경쟁력 신뢰를 회복할 기회입니다. API 토큰 처리량(1분기 분당 160억 토큰, 전분기 +60%)과 Gemini Enterprise 유료 사용자 증가로 수익화가 확인돼야 합니다."
-    },
-    {
-     "event": "TPU 외부 판매 확대(고객 데이터센터 납품, Blackstone 등)",
-     "timing": "2026년 2분기 첫 인식, 본격 매출은 2027년부터",
-     "impact": "긍정",
-     "detail": "2분기에 고객 데이터센터에 납품한 TPU 시스템 매출을 처음 인식했고, 월가는 백로그 내 TPU 관련 매출을 1,000억달러 이상으로 추정합니다. 다만 하드웨어 판매는 Cloud 서비스보다 마진이 낮을 수 있어, TPU 마진 공개 여부가 관건입니다(2분기 콜에서 답변 회피)."
-    },
-    {
-     "event": "검색 반독점 항소심(DOJ·주정부 교차 항소, 기본 검색 계약 대가 지급 금지 요구)",
-     "timing": "2026년 7월 28일 항소 제기, 판결은 2027년 이후",
-     "impact": "부정",
-     "detail": "1심(메타 판사)은 크롬 매각 없이 배타 계약만 금지했지만 DOJ는 애플 등에 대한 기본 검색 대가 지급 자체를 막으려 합니다. 광고기술 사건은 9월 2일 AdX 매각 요구가 기각되고 6년 행위 규제·감시인으로 끝나 한 축의 불확실성은 줄었으며, EU DMA 벌금(7월 8.9억유로)은 이어지고 있습니다."
-    },
-    {
-     "event": "400억달러 ATM 주식 매각 진행 공시",
-     "timing": "3분기부터, 2026년 10월 말 10-Q에서 첫 실적 확인",
-     "impact": "부정",
-     "detail": "회사는 ATM 대금을 직원 주식보상 세금 납부 방식 변경에 주로 쓴다고 밝혔지만, 결과적으로 자사주 매입 없이 주식 공급이 늘어 주식보상 희석이 상쇄되지 않습니다. 매각 속도가 빠르면 주당 이익 성장률이 순이익 성장률보다 낮아집니다."
-    },
-    {
-     "event": "2026년 4분기 실적 및 2027년 설비투자 공식 가이던스",
-     "timing": "2027년 2월 초(예상)",
-     "impact": "불확실",
-     "detail": "2027년 설비투자가 영업현금흐름을 크게 넘으면 추가 차입·주식 발행이 불가피해집니다. 반대로 Cloud 영업이익률 30%대 중반 유지와 감가상각 증가에도 통합 영업이익률 33% 이상이 제시되면 투자 회수 논리가 강화됩니다."
-    }
-   ],
-   "bear_case": {
-    "summary": "가장 강한 약세 논리는 'AI 설비투자의 수익률이 자본비용을 넘는지 아직 아무도 모른다'는 것입니다. Alphabet은 2026년 1,950~2,050억달러(전년 대비 약 +60%), 2027년 그 이상을 쓰면서 FCF가 적자로 돌아섰고, 이를 메우려 자사주 매입을 끊고 847.5억달러 주식과 500억달러 이상 채권을 발행했습니다. 이 투자가 만드는 감가상각은 2027~2028년 이익률을 누르고, AI 수요가 둔화되거나 TPU·Cloud 가격 경쟁이 붙으면 현재 22.7배(향후 12개월 기준) 멀티플은 18배 이하로 내려갈 수 있습니다. 여기에 검색 기본 계약 지급 금지 항소, Gemini 모델 일정 지연에 대한 집단소송이 겹칩니다.",
-    "key_risks": [
-     "설비투자 회수 리스크: 2분기 설비투자 449억달러로 영업현금흐름 391억달러를 초과(FCF −59억달러). 2027년 '상당한' 추가 증가를 예고해 FCF 적자가 장기화될 수 있음.",
-     "감가상각 급증에 따른 이익률 압박: Alphabet 레벨 AI 연구 손실이 2분기 57.9억달러(+72%)로 증가. 서버 비중이 높은 투자라 감가상각 기간이 짧아 2027년 이익률 하락 가능성.",
-     "주주환원 역전과 희석: 자사주 매입 0, 보통주·우선주·ATM 발행으로 잠재 희석 약 2%, 우선주 배당 연 약 12억달러. 순이익이 늘어도 주당이익 증가가 덜함.",
-     "규제·소송: 검색 항소심에서 기본 검색 대가 지급 금지가 확정되면 트래픽·TAC 구조가 흔들림. EU DMA 데이터 공유·Gemini 개방 명령, Gemini 3.5 Pro 관련 증권 집단소송(대표 원고 마감 12월 1일).",
-     "이익 품질 왜곡: 상반기 순이익의 큰 부분이 지분 평가이익(1,357억달러)이라 GAAP EPS와 PER이 착시를 만들고, SpaceX 등 보유 지분 가격이 떨어지면 반대로 대규모 평가손실이 날 수 있음."
-    ],
-    "thesis_breakers": [
-     "Google Cloud 매출 성장률이 40% 미만으로 급감하거나 Cloud 백로그가 전분기 대비 감소하는 경우(AI 인프라 수요 둔화 확정).",
-     "Search & other 매출 성장률이 2개 분기 연속 8% 미만으로 떨어지는 경우(AI 챗봇의 검색 잠식이 숫자로 확인).",
-     "통합 영업이익률이 30% 미만으로 하락하거나 Cloud 영업이익률이 25% 미만으로 내려가는 경우(감가상각·TPU 저마진 구조 확정).",
-     "2027년 설비투자 가이던스가 영업현금흐름을 크게 초과해 연간 FCF 적자가 확정되고, 추가 대규모 보통주 발행이 발표되는 경우.",
-     "검색 항소심에서 기본 검색 계약 대가 지급 금지가 확정되는 경우."
-    ]
-   },
-   "thesis_status": "해당없음",
-   "thesis_status_reason": "신규 편입 후보로 기존 보유 논리가 없습니다. 편입 시 기준점은 'Cloud 성장률 50% 이상·백로그 증가 + 검색 두 자릿수 성장 + 통합 영업이익률 33% 이상 + FCF 흑자 복귀 경로'이며, 10월 28일 3분기 실적이 첫 점검 지점입니다.",
-   "verdict": "관찰",
-   "verdict_reason": "사업 성과(매출 +24%, Cloud +82%, 영업이익률 34%)는 흠잡을 곳이 거의 없지만, 현재가는 향후 12개월 EPS 기준 22.7배로 컨센서스 성장을 이미 반영했고, 확률가중 기대수익이 +1% 남짓으로 신규 편입 기준(10%)에 크게 못 미칩니다. 게다가 FCF가 적자로 돌아섰고 자사주 매입 중단·대규모 주식 발행으로 주당가치 성장이 이익 성장보다 느려지는 구조로 바뀌었으며, 2027년 설비투자 규모라는 핵심 변수가 11일 뒤(10/28) 실적에서 처음 윤곽을 드러냅니다. 좋은 회사지만 가격이 낙관을 반영한 상태라 '관찰'로 두고, 300달러 이하이거나 실적에서 투자 회수 근거가 확인될 때 재검토합니다.",
-   "conviction": 3,
-   "sources": [
-    {
-     "title": "Alphabet Inc. Form 8-K Exhibit 99.1 - Q2 2026 Results (SEC, 2026-07-22)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm"
-    },
-    {
-     "title": "Alphabet Announces Second Quarter 2026 Results (IR PDF)",
-     "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q2/2026q2-alphabet-earnings-release.pdf"
-    },
-    {
-     "title": "Alphabet Announces First Quarter 2026 Results (IR PDF)",
-     "url": "https://s206.q4cdn.com/479360582/files/doc_financials/2026/q1/2026q1-alphabet-earnings-release.pdf"
-    },
-    {
-     "title": "Alphabet FWP - Upsize and Pricing of $84.75 Billion Equity Capital Raise (SEC, 2026-06-02)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526254490/d110089dfwp.htm"
-    },
-    {
-     "title": "Alphabet FWP - Proposed $80 Billion Equity Capital Raise incl. Berkshire $10B (SEC, 2026-06-01)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526251733/d160205dfwp.htm"
-    },
-    {
-     "title": "Alphabet Announces Date of Third Quarter 2026 Financial Results Conference Call (IR, 2026-10-06)",
-     "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Date-of-Third-Quarter-2026-Financial-Results-Conference-Call-2026-8tpGZsLS6v/default.aspx"
-    },
-    {
-     "title": "Alphabet Q2 2026 earnings: Q2 revenue beats, stock sinks on 2026 capex hike (CNBC)",
-     "url": "https://www.cnbc.com/2026/07/22/google-earnings-q2-goog-live-updates.html"
-    },
-    {
-     "title": "Earnings call transcript: Alphabet beats Q2 2026 estimates, shares fall on capex surge (Investing.com)",
-     "url": "http://ng.investing.com/news/transcripts/earnings-call-transcript-alphabet-beats-q2-2026-estimates-shares-fall-on-capex-surge-93CH-2612502"
-    },
-    {
-     "title": "Alphabet Stock Before Q3 2026 Earnings: Levels and Risks (Admiral Markets)",
-     "url": "https://admiralmarkets.com/education/articles/shares/alphabet-stock-q3-2026-earnings-preview"
-    },
-    {
-     "title": "Alphabet Just Cut Share Buybacks To $0 (Yahoo Finance / 24/7 Wall St.)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-just-cut-share-buybacks-105440977.html"
-    },
-    {
-     "title": "Prediction: Alphabet Stock Is Going to Soar After Oct. 28 (Motley Fool)",
-     "url": "https://www.fool.com/investing/2026/10/14/prediction-alphabet-stock-going-soar-after-oct-28/"
-    },
-    {
-     "title": "BFA Law - Alphabet securities class action (Gemini 3.5 Pro)",
-     "url": "https://www.globenewswire.com/news-release/2026/10/07/3376292/0/en/goog-googl-investor-reminder-bfa-law-reminds-alphabet-investors-that-lost-money-when-stock-dropped-4-of-the-pending-securities-class-action-and-upcoming-deadline.html"
-    }
-   ],
-   "alert_level": "해당없음",
-   "data_checks": [
-    {
-     "metric": "FCF 마진(TTM)",
-     "dashboard_value": "11.9% (현금흐름표 4분기 합) / 5.1% (Yahoo levered FCF)",
-     "verified_value": "11.9% (TTM 영업현금흐름 1,856.8억달러 − 설비투자 1,324.0억달러 = FCF 532.7억달러 ÷ TTM 매출 4,459억달러). Yahoo 5.1%는 이자·운전자본 조정 levered FCF로 정의가 달라 채택하지 않음",
-     "source": "Alphabet Q2 2026 8-K Exhibit 99.1 FCF 조정표",
-     "status": "일치"
-    },
-    {
-     "metric": "PER 기준",
-     "dashboard_value": "트레일링 GAAP 16.9배",
-     "verified_value": "향후 12개월 추정 EPS 14.85달러 기준 22.7배(채택), FY2027 EPS 15.29달러 기준 22.0배, 평가이익 제외 FY2026 EPS 약 11.9달러 기준 약 28배. 트레일링 GAAP EPS는 상반기 지분 평가이익 1,357억달러(1Q 377억·2Q 980억달러)로 부풀려져 판단에 쓰지 않음",
-     "source": "Q1·Q2 2026 실적 발표(기타수익 내역), 컨센서스(Yahoo)",
-     "status": "불일치(수정)"
-    },
-    {
-     "metric": "최근 분기 매출 성장률",
-     "dashboard_value": "24.2%",
-     "verified_value": "+24% (고정환율 +23%), 매출 1,197.96억달러 vs 964.28억달러",
-     "source": "Q2 2026 실적 발표",
-     "status": "일치"
-    },
-    {
-     "metric": "2026년 설비투자 가이던스·분기 FCF",
-     "dashboard_value": "미표시",
-     "verified_value": "2026년 1,950~2,050억달러(4월 1,800~1,900억달러에서 상향), 2027년 '상당한 증가' 예고. 2분기 설비투자 449.2억달러, 분기 FCF −58.6억달러",
-     "source": "Q2 2026 실적 발표·컨퍼런스콜",
-     "status": "일치"
-    },
-    {
-     "metric": "주식수 변화·자사주 매입",
-     "dashboard_value": "주식수 +1.04%(2025-06→2026-06), 자사주 매입 TTM 174억달러",
-     "verified_value": "희석 주식수 123.09억주 vs 121.98억주(+0.9%). 2026년 1분기부터 자사주 매입 0, 6월 보통주 207억·버크셔 사모 100억·의무전환우선주 193억달러 발행, ATM 400억달러 3분기 개시",
-     "source": "Q2 실적 발표, 2026-06-01/02 FWP, Cleary Gottlieb 거래 공지",
-     "status": "일치"
-    }
-   ],
-   "verified_metrics": {
-    "fcf_margin_pct": 11.9,
-    "fcf_yield_pct": 1.29,
-    "pe_ntm": 22.7,
-    "pe_basis_note": "향후 12개월 추정 EPS $14.85 기준 22.7배 (지분 평가이익이 섞인 트레일링 GAAP PER 16.9배는 사용하지 않음)"
-   },
-   "evidence": {
-    "data_verified": "검증 완료",
-    "bear_case_status": "미해소",
-    "estimate_dispersion": "FY2027 EPS 추정치 저 14.00달러·평균 15.29달러·고 19.11달러, 분산 33.4%로 메가캡치고 큽니다. 상단은 지분 평가이익을 포함한 추정이 섞인 것으로 보여 영업 이익 기준 분산은 이보다 작지만, 그만큼 GAAP 이익이 보유 지분 가격에 크게 흔들린다는 뜻입니다.",
-    "reward_risk": "기준 +4.5% / 강세 +35% / 약세 −38.6% → 확률가중(25/50/25) 기대가치 341.5달러, 기대수익 +1.4%. 기준 상승 대비 약세 하락 손익비 0.12로 불리함.",
-    "conviction_basis": "핵심 수치는 공식 자료로 검증 완료이고 사업 성과도 강하지만, 가장 강한 반대 근거(설비투자 회수·FCF 적자·순희석)가 미해소이고 가격이 컨센서스를 반영해 기대수익이 1% 수준 → 4가 아닌 3."
-   },
-   "decision_table": {
-    "action": "매수 보류",
-    "buy_below": 300,
-    "price_logic": "기준 시나리오 FY2027 EPS 15.3달러 × 적정 PER 23배 = 352달러 × (1 − 15% 안전마진) ≈ 299달러. 300달러에서 확률가중 기대가치 341.5달러 대비 기대수익 +13.8%로 신규 편입 기준(10%)을 넘김.",
-    "scenarios": [
-     {
-      "name": "약세",
-      "eps": 11.5,
-      "pe": 18,
-      "price": 207,
-      "horizon": "12개월",
-      "assumption": "2027년 설비투자가 영업현금흐름을 크게 넘고 감가상각 급증으로 영업이익률이 30% 아래로 내려가 EPS가 평가이익 제외 FY2026 수준(약 11.5~12달러)에 머물고, 추가 주식 발행·검색 지급 금지 리스크로 멀티플이 18배로 하락."
-     },
-     {
-      "name": "기준",
-      "eps": 15.3,
-      "pe": 23,
-      "price": 352,
-      "horizon": "12개월",
-      "assumption": "Cloud 성장이 50%대로 완만히 둔화되고 검색 두 자릿수 성장·영업이익률 33~34%가 유지돼 FY2027 컨센서스 EPS 15.3달러를 달성, 멀티플은 현 수준(22~23배) 유지."
-     },
-     {
-      "name": "강세",
-      "eps": 17.5,
-      "pe": 26,
-      "price": 455,
-      "horizon": "12개월",
-      "assumption": "백로그 5,140억달러와 TPU 외부 판매가 2027년 매출로 빠르게 전환되고 Gemini 4가 기업 수요를 끌어 EPS가 컨센서스를 14% 상회, FCF 흑자 복귀 경로가 확인돼 26배로 재평가."
-     }
-    ],
-    "next_checks": [
-     {
-      "metric": "Google Cloud 매출 성장률·백로그",
-      "threshold": "성장률 60% 이상, 백로그 5,140억달러 이상(전분기 대비 증가)",
-      "date": "2026-10-28"
-     },
-     {
-      "metric": "Search & other 성장률·통합 영업이익률",
-      "threshold": "검색 +12% 이상, 영업이익률 33% 이상",
-      "date": "2026-10-28"
-     },
-     {
-      "metric": "3분기 설비투자·FCF 및 2027년 설비투자 언급",
-      "threshold": "분기 FCF 적자 −150억달러 이내, 2027년 설비투자 증가율 50% 이하",
-      "date": "2026-10-28"
-     },
-     {
-      "metric": "10-Q 상 ATM 주식 매각액·희석 주식수",
-      "threshold": "분기 ATM 매각 100억달러 이하, 희석 주식수 전년 대비 +1.5% 이하",
-      "date": "2026-10-30"
-     }
-    ],
-    "change_triggers": [
-     {
-      "condition": "주가 300달러 이하 + 3분기 Cloud 성장률 60% 이상·통합 영업이익률 33% 이상 확인",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "3분기 실적에서 Cloud 백로그 증가 + 2027년 설비투자 가이던스가 영업현금흐름 범위 내로 제시돼 FCF 흑자 복귀 경로 확인",
-      "new_action": "신규 매수"
-     },
-     {
-      "condition": "2027년 설비투자가 영업현금흐름을 크게 초과(연간 FCF 적자 확정)하고 추가 대규모 보통주 발행 발표",
-      "new_action": "관망"
-     },
-     {
-      "condition": "Search & other 성장률 8% 미만 또는 Cloud 성장률 40% 미만",
-      "new_action": "관망"
-     }
-    ]
-   }
   }
  },
  "FIX": {
@@ -3162,8 +2902,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 900,
-   "last_price": 1172.05,
-   "observed_date": "2026-12-23",
+   "last_price": 1207.86,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -5327,8 +5067,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 165,
-   "last_price": 181.71,
-   "observed_date": "2026-12-23",
+   "last_price": 186.97,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -5595,8 +5335,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 38,
-   "last_price": 41.36,
-   "observed_date": "2026-12-23",
+   "last_price": 41.57,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -6655,8 +6395,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 318,
-   "last_price": 497.6,
-   "observed_date": "2026-12-23",
+   "last_price": 496.49,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -7140,8 +6880,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 150.0,
-   "last_price": 200.26,
-   "observed_date": "2026-12-23",
+   "last_price": 202.83,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -7643,8 +7383,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 335.0,
-   "last_price": 388.94,
-   "observed_date": "2026-12-23",
+   "last_price": 399.65,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  },
@@ -8159,8 +7899,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 303.0,
-   "last_price": 298.595,
-   "observed_date": "2026-12-23",
+   "last_price": 302.73,
+   "observed_date": "2026-12-24",
    "pending": false
   }
  }
