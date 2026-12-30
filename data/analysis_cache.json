@@ -1849,8 +1849,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 46.0,
-   "last_price": 62.61,
-   "observed_date": "2026-12-30",
+   "last_price": 62.42,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -2110,8 +2110,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 37,
-   "last_price": 45.03,
-   "observed_date": "2026-12-30",
+   "last_price": 43.38,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -2385,8 +2385,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 900,
-   "last_price": 1183.71,
-   "observed_date": "2026-12-30",
+   "last_price": 1174.63,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -4290,8 +4290,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 165,
-   "last_price": 183.45,
-   "observed_date": "2026-12-30",
+   "last_price": 180.58,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -4558,8 +4558,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 38,
-   "last_price": 43.11,
-   "observed_date": "2026-12-30",
+   "last_price": 42.95,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -5618,8 +5618,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 318,
-   "last_price": 493.94,
-   "observed_date": "2026-12-30",
+   "last_price": 495.14,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -6103,8 +6103,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 150.0,
-   "last_price": 201.59,
-   "observed_date": "2026-12-30",
+   "last_price": 206.05,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -7122,8 +7122,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 303.0,
-   "last_price": 295.95,
-   "observed_date": "2026-12-30",
+   "last_price": 293.865,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  },
@@ -7371,8 +7371,8 @@
   "price_review": {
    "version": 1,
    "buy_below": 217.0,
-   "last_price": 263.13,
-   "observed_date": "2026-12-30",
+   "last_price": 272.1,
+   "observed_date": "2026-12-31",
    "pending": false
   }
  }
