@@ -1,15 +1,15 @@
 {
- "week": "2027-01-01",
- "date": "2027-01-01",
- "created_at_kst": "2027-01-01 06:14",
+ "week": "2027-01-02",
+ "date": "2027-01-02",
+ "created_at_kst": "2027-01-02 06:14",
  "spy_price": 723.41,
  "held": [
   "JBL"
  ],
  "new_candidates": [
   "NVDA",
-  "MU",
   "NTAP",
+  "MU",
   "FIX",
   "APP",
   "VRT",
@@ -25,59 +25,523 @@
  "fresh_reason": {
   "JBL": null,
   "NVDA": null,
-  "MU": "첫 분석",
   "NTAP": null,
+  "MU": null,
   "FIX": null,
   "APP": null,
-  "VRT": null,
+  "VRT": "지난 분석 28일 경과",
   "CRWD": null,
-  "NUE": "첫 분석",
+  "NUE": null,
   "MSTR": null,
-  "CRCL": "지난 분석 28일 경과"
+  "CRCL": null
  },
  "reused": {
   "JBL": "2026-12-23",
   "NVDA": "2026-12-06",
   "NTAP": "2026-12-19",
+  "MU": "2027-01-01",
   "FIX": "2026-12-08",
   "APP": "2026-12-19",
-  "VRT": "2026-12-05",
   "CRWD": "2026-12-24",
-  "MSTR": "2026-12-21"
+  "NUE": "2027-01-01",
+  "MSTR": "2026-12-21",
+  "CRCL": "2027-01-01"
  },
  "to_analyze": [
+  {
+   "ticker": "VRT",
+   "name": "Vertiv Holdings, LLC",
+   "sector": "산업재",
+   "industry": "Electrical Equipment & Parts",
+   "as_of": "2027-01-02",
+   "price": 176.13,
+   "market_cap_b": 67.82,
+   "valuation": {
+    "trailing_pe": 32.921497,
+    "forward_pe": 17.837992,
+    "peg": null,
+    "pe_trailing_gaap": 32.9,
+    "pe_current_fy": 24.5,
+    "pe_next_fy": 17.7,
+    "pe_ntm_est": 17.7,
+    "eps_current_fy": 7.19072,
+    "eps_next_fy": 9.92854,
+    "eps_ntm_est": 9.93,
+    "forward_pe_yahoo": 17.8,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 4.59,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 306.886,
+    "analyst_rating_mean_1buy_5sell": 1.4375,
+    "analysts": 30.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 8.729,
+    "mean": 9.92854,
+    "high": 11.89,
+    "spread_pct": 31.8
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 38.1,
+    "op_margin_pct": 21.1,
+    "roe_pct": 46.6,
+    "revenue_growth_last_q_yoy_pct": 61.2,
+    "eps_growth_last_q_yoy_pct": 91.2,
+    "eps_growth_est_this_fy_pct": 71.2,
+    "eps_growth_est_next_fy_pct": 38.1
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 3.11,
+    "sbc_ttm_b": 0.06,
+    "buyback_ttm_b": null,
+    "fcf_margin_pct": 22.6,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -0.11,
+    "share_count_change_pct": 0.72,
+    "share_count_span": "2025-09→2026-09"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 9.92854,
+    "chg_7d_pct": 0.0,
+    "chg_30d_pct": 0.23,
+    "chg_90d_pct": 8.22,
+    "up_revisions_30d": 27.0,
+    "down_revisions_30d": 1.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2025-12",
+     "actual": 1.36,
+     "estimate": 1.29646,
+     "surprise_pct": 4.9
+    },
+    {
+     "quarter": "2026-03",
+     "actual": 1.17,
+     "estimate": 1.0115,
+     "surprise_pct": 15.7
+    },
+    {
+     "quarter": "2026-06",
+     "actual": 1.52,
+     "estimate": 1.42824,
+     "surprise_pct": 6.4
+    },
+    {
+     "quarter": "2026-09",
+     "actual": 2.21,
+     "estimate": 1.82366,
+     "surprise_pct": 21.2
+    }
+   ],
+   "next_earnings": "2027-02-10",
+   "return_1y_pct": 0.4,
+   "from_52w_high_pct": -53.1,
+   "quant_score": {
+    "score": 72.9,
+    "quality": 74,
+    "health": 71,
+    "value": 63,
+    "revisions": 82,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [],
+   "holding": null
+  }
+ ],
+ "dossiers": [
+  {
+   "ticker": "JBL",
+   "name": "Jabil Inc.",
+   "sector": "IT·기술",
+   "industry": "Electronic Components",
+   "as_of": "2027-01-02",
+   "price": 286.92,
+   "market_cap_b": 29.45,
+   "valuation": {
+    "trailing_pe": 23.34581,
+    "forward_pe": 10.342836,
+    "peg": null,
+    "pe_trailing_gaap": 23.3,
+    "pe_current_fy": 13.0,
+    "pe_next_fy": 10.3,
+    "pe_ntm_est": 12.0,
+    "eps_current_fy": 22.06734,
+    "eps_next_fy": 27.74094,
+    "eps_ntm_est": 24.0,
+    "forward_pe_yahoo": 10.3,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 4.67,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 401.22223,
+    "analyst_rating_mean_1buy_5sell": 1.6,
+    "analysts": 9.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 24.86133,
+    "mean": 27.74094,
+    "high": 29.937,
+    "spread_pct": 18.3
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 9.1,
+    "op_margin_pct": 5.2,
+    "roe_pct": 98.4,
+    "revenue_growth_last_q_yoy_pct": 51.1,
+    "eps_growth_last_q_yoy_pct": 187.4,
+    "eps_growth_est_this_fy_pct": 68.6,
+    "eps_growth_est_next_fy_pct": 25.7
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 1.37,
+    "sbc_ttm_b": null,
+    "buyback_ttm_b": 1.06,
+    "fcf_margin_pct": 3.7,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": 0.94,
+    "share_count_change_pct": -2.8,
+    "share_count_span": "2025-08→2026-08"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 27.74094,
+    "chg_7d_pct": 25.14,
+    "chg_30d_pct": 25.14,
+    "chg_90d_pct": 36.98,
+    "up_revisions_30d": 5.0,
+    "down_revisions_30d": 0.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2026-02",
+     "actual": 2.69,
+     "estimate": 2.50896,
+     "surprise_pct": 7.2
+    },
+    {
+     "quarter": "2026-05",
+     "actual": 3.16,
+     "estimate": 3.11795,
+     "surprise_pct": 1.4
+    },
+    {
+     "quarter": "2026-08",
+     "actual": 4.4,
+     "estimate": 4.07545,
+     "surprise_pct": 8.0
+    },
+    {
+     "quarter": "2026-11",
+     "actual": 4.96,
+     "estimate": 4.05397,
+     "surprise_pct": 22.4
+    }
+   ],
+   "next_earnings": "2027-03-17",
+   "return_1y_pct": 19.5,
+   "from_52w_high_pct": -25.6,
+   "quant_score": {
+    "score": 70.8,
+    "quality": 51,
+    "health": 60,
+    "value": 67,
+    "revisions": 97,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [
+    "M3 실적 개선 기업 (+3점)"
+   ],
+   "holding": {
+    "added_date": "2026-12-23",
+    "added_price": 298.595,
+    "return_since_add_pct": -3.9,
+    "original_thesis": "Jabil은 AI 데이터센터 인프라(랙·전력·냉각·네트워킹) 제조를 맡는 EMS 1위권 기업으로, FY27 매출 가이던스를 504억달러(+40%), core EPS를 22.25달러로 27% 올렸다. 주가는 3거래일 +32% 급등 뒤 차익실현으로 298.60달러까지 밀렸지만, 회사 고유의 악재나 가이던스 변화는 확인되지 않는다. 지금 향후 12개월 EPS 기준 12.5배로 매수 기준가(303달러) 아래에 들어왔으나, AI 사이클 약세 시 하락폭(−38%)이 커서 소규모로 나눠 사기 시작할 가격이라고 본다.",
+    "thesis_breakers": [
+     "FY27 연간 매출 가이던스를 504억달러 아래로 내리거나 AI 관련 매출 전망(276억달러)을 하향하는 경우",
+     "core 영업이익률이 2개 분기 연속 6.0%를 밑돌거나 FY27 core 영업이익률 가이던스(6.5%)를 낮추는 경우",
+     "10억달러 이상 대형 고객 중 1곳 이상이 이탈하거나 물량을 크게 줄였다고 공시·보도되는 경우",
+     "주요 하이퍼스케일러 2곳 이상이 2027년 설비투자를 전년보다 줄이겠다고 가이던스하는 경우",
+     "조정 FCF가 연간 가이던스(18억달러 이상)를 30% 넘게 밑돌거나 고객 선수금이 분기 10억달러 이상 감소하는 경우",
+     "신용등급이 투자등급(Baa3) 아래로 떨어지거나 대규모 차입 인수 등으로 순차입/EBITDA가 2배를 넘는 경우"
+    ],
+    "last_thesis_status": "유효",
+    "last_conviction": 3
+   }
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corporation",
+   "sector": "IT·기술",
+   "industry": "Semiconductors",
+   "as_of": "2027-01-02",
+   "price": 134.85,
+   "market_cap_b": 3236.4,
+   "valuation": {
+    "trailing_pe": 14.484426,
+    "forward_pe": 8.10366,
+    "peg": null,
+    "pe_trailing_gaap": 14.5,
+    "pe_current_fy": 14.0,
+    "pe_next_fy": 8.1,
+    "pe_ntm_est": 8.3,
+    "eps_current_fy": 9.65313,
+    "eps_next_fy": 16.64063,
+    "eps_ntm_est": 16.2,
+    "forward_pe_yahoo": 8.1,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 3.92,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 231.90237,
+    "analyst_rating_mean_1buy_5sell": 1.66154,
+    "analysts": 59.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 12.27,
+    "mean": 16.64063,
+    "high": 18.785,
+    "spread_pct": 39.2
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 74.9,
+    "op_margin_pct": 66.1,
+    "roe_pct": 117.4,
+    "revenue_growth_last_q_yoy_pct": 103.2,
+    "eps_growth_last_q_yoy_pct": 107.7,
+    "eps_growth_est_this_fy_pct": 102.4,
+    "eps_growth_est_next_fy_pct": 72.4
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 127.01,
+    "sbc_ttm_b": 7.24,
+    "buyback_ttm_b": 55.31,
+    "fcf_margin_pct": 21.4,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -0.16,
+    "share_count_change_pct": -0.82,
+    "share_count_span": "2025-07→2026-07"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 16.64063,
+    "chg_7d_pct": 0.11,
+    "chg_30d_pct": -0.26,
+    "chg_90d_pct": 6.11,
+    "up_revisions_30d": 41.0,
+    "down_revisions_30d": 4.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2026-01",
+     "actual": 1.62,
+     "estimate": 1.53812,
+     "surprise_pct": 5.3
+    },
+    {
+     "quarter": "2026-04",
+     "actual": 1.87,
+     "estimate": 1.77191,
+     "surprise_pct": 5.5
+    },
+    {
+     "quarter": "2026-07",
+     "actual": 2.22,
+     "estimate": 2.09113,
+     "surprise_pct": 6.2
+    },
+    {
+     "quarter": "2026-10",
+     "actual": 2.68,
+     "estimate": 2.47508,
+     "surprise_pct": 8.3
+    }
+   ],
+   "next_earnings": "2027-02-24",
+   "return_1y_pct": -28.3,
+   "from_52w_high_pct": -43.5,
+   "quant_score": {
+    "score": 73.0,
+    "quality": 93,
+    "health": 71,
+    "value": 64,
+    "revisions": 65,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [
+    "M1 대가 상위보유: Cathie Wood, Chase Coleman (+3점)",
+    "M1 대가 최근분기 매수: Cathie Wood (+5점)"
+   ],
+   "holding": null
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp, Inc.",
+   "sector": "IT·기술",
+   "industry": "Software - Infrastructure",
+   "as_of": "2027-01-02",
+   "price": 202.35,
+   "market_cap_b": 39.55,
+   "valuation": {
+    "trailing_pe": 25.80995,
+    "forward_pe": 16.030529,
+    "peg": null,
+    "pe_trailing_gaap": 25.8,
+    "pe_current_fy": 17.9,
+    "pe_next_fy": 16.0,
+    "pe_ntm_est": 16.6,
+    "eps_current_fy": 11.29138,
+    "eps_next_fy": 12.62279,
+    "eps_ntm_est": 12.21,
+    "forward_pe_yahoo": 16.0,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 4.17,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 205.8,
+    "analyst_rating_mean_1buy_5sell": 2.42105,
+    "analysts": 15.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 11.65239,
+    "mean": 12.62279,
+    "high": 13.81,
+    "spread_pct": 17.1
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 69.0,
+    "op_margin_pct": 26.1,
+    "roe_pct": 118.6,
+    "revenue_growth_last_q_yoy_pct": 34.9,
+    "eps_growth_last_q_yoy_pct": 50.3,
+    "eps_growth_est_this_fy_pct": 38.9,
+    "eps_growth_est_next_fy_pct": 11.8
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 1.65,
+    "sbc_ttm_b": 0.4,
+    "buyback_ttm_b": 0.85,
+    "fcf_margin_pct": 16.3,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -0.39,
+    "share_count_change_pct": -2.0,
+    "share_count_span": "2025-07→2026-07"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 12.62279,
+    "chg_7d_pct": 13.01,
+    "chg_30d_pct": 12.99,
+    "chg_90d_pct": 14.69,
+    "up_revisions_30d": 17.0,
+    "down_revisions_30d": 0.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2026-01",
+     "actual": 2.12,
+     "estimate": 2.06258,
+     "surprise_pct": 2.8
+    },
+    {
+     "quarter": "2026-04",
+     "actual": 2.43,
+     "estimate": 2.26646,
+     "surprise_pct": 7.2
+    },
+    {
+     "quarter": "2026-07",
+     "actual": 2.58,
+     "estimate": 2.12278,
+     "surprise_pct": 21.5
+    },
+    {
+     "quarter": "2026-10",
+     "actual": 2.84,
+     "estimate": 2.60869,
+     "surprise_pct": 8.9
+    }
+   ],
+   "next_earnings": "2027-03-04",
+   "return_1y_pct": 92.0,
+   "from_52w_high_pct": -15.4,
+   "quant_score": {
+    "score": 75.4,
+    "quality": 77,
+    "health": 73,
+    "value": 53,
+    "revisions": 95,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [],
+   "holding": null
+  },
   {
    "ticker": "MU",
    "name": "Micron Technology, Inc.",
    "sector": "IT·기술",
    "industry": "Semiconductors",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "price": 680.03,
    "market_cap_b": 768.88,
    "valuation": {
     "trailing_pe": 6.1341333,
-    "forward_pe": 3.2760472,
+    "forward_pe": 3.2688854,
     "peg": null,
     "pe_trailing_gaap": 6.1,
     "pe_current_fy": 3.8,
     "pe_next_fy": 3.3,
     "pe_ntm_est": 3.6,
     "eps_current_fy": 180.21565,
-    "eps_next_fy": 207.57639,
-    "eps_ntm_est": 189.23,
+    "eps_next_fy": 208.03116,
+    "eps_ntm_est": 189.45,
     "forward_pe_yahoo": 3.3,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
     "fcf_yield_pct": 7.67,
     "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
-    "analyst_target_mean": 1287.3696,
-    "analyst_rating_mean_1buy_5sell": 1.42857,
-    "analysts": 46.0
+    "analyst_target_mean": 1249.3112,
+    "analyst_rating_mean_1buy_5sell": 1.4375,
+    "analysts": 45.0
    },
    "eps_estimate_range_next_fy": {
     "low": 128.49,
-    "mean": 207.57639,
+    "mean": 208.03116,
     "high": 318.18,
-    "spread_pct": 91.4
+    "spread_pct": 91.2
    },
    "growth_profitability": {
     "gross_margin_pct": 84.6,
@@ -86,7 +550,7 @@
     "revenue_growth_last_q_yoy_pct": 366.3,
     "eps_growth_last_q_yoy_pct": 795.4,
     "eps_growth_est_this_fy_pct": 138.6,
-    "eps_growth_est_next_fy_pct": 15.2
+    "eps_growth_est_next_fy_pct": 15.4
    },
    "cash_debt_dilution": {
     "fcf_ttm_b": 58.96,
@@ -100,10 +564,10 @@
     "share_count_span": "2025-08→2026-08"
    },
    "estimate_revisions_next_fy_eps": {
-    "current": 207.57639,
-    "chg_7d_pct": 0.89,
-    "chg_30d_pct": 1.26,
-    "chg_90d_pct": 14.06,
+    "current": 208.03116,
+    "chg_7d_pct": 1.11,
+    "chg_30d_pct": 1.98,
+    "chg_90d_pct": 1.21,
     "up_revisions_30d": 1.0,
     "down_revisions_30d": 4.0
    },
@@ -144,11 +608,11 @@
    "return_1y_pct": 115.8,
    "from_52w_high_pct": -43.9,
    "quant_score": {
-    "score": 77.3,
+    "score": 74.4,
     "quality": 91,
     "health": 73,
     "value": 76,
-    "revisions": 69,
+    "revisions": 60,
     "score_before": null
    },
    "data_conflicts": [],
@@ -157,11 +621,455 @@
    "holding": null
   },
   {
+   "ticker": "FIX",
+   "name": "Comfort Systems USA, Inc.",
+   "sector": "산업재",
+   "industry": "Engineering & Construction",
+   "as_of": "2027-01-02",
+   "price": 1153.66,
+   "market_cap_b": 40.36,
+   "valuation": {
+    "trailing_pe": 24.917065,
+    "forward_pe": 17.138786,
+    "peg": null,
+    "pe_trailing_gaap": 24.9,
+    "pe_current_fy": 22.7,
+    "pe_next_fy": 17.1,
+    "pe_ntm_est": 17.1,
+    "eps_current_fy": 50.90677,
+    "eps_next_fy": 67.31282,
+    "eps_ntm_est": 67.31,
+    "forward_pe_yahoo": 17.1,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 6.05,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 1654.6154,
+    "analyst_rating_mean_1buy_5sell": null,
+    "analysts": 13.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 62.75,
+    "mean": 67.31282,
+    "high": 71.32,
+    "spread_pct": 12.7
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 25.7,
+    "op_margin_pct": 16.8,
+    "roe_pct": 58.6,
+    "revenue_growth_last_q_yoy_pct": 53.7,
+    "eps_growth_last_q_yoy_pct": 68.6,
+    "eps_growth_est_this_fy_pct": 76.3,
+    "eps_growth_est_next_fy_pct": 32.2
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 2.44,
+    "sbc_ttm_b": 0.04,
+    "buyback_ttm_b": 0.44,
+    "fcf_margin_pct": 17.0,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -0.81,
+    "share_count_change_pct": -0.2,
+    "share_count_span": "2025-09→2026-09"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 67.31282,
+    "chg_7d_pct": 0.19,
+    "chg_30d_pct": 0.24,
+    "chg_90d_pct": 11.86,
+    "up_revisions_30d": 9.0,
+    "down_revisions_30d": 0.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2025-12",
+     "actual": 9.37,
+     "estimate": 6.75492,
+     "surprise_pct": 38.7
+    },
+    {
+     "quarter": "2026-03",
+     "actual": 10.51,
+     "estimate": 6.80521,
+     "surprise_pct": 54.4
+    },
+    {
+     "quarter": "2026-06",
+     "actual": 12.53,
+     "estimate": 10.45514,
+     "surprise_pct": 19.9
+    },
+    {
+     "quarter": "2026-09",
+     "actual": 13.91,
+     "estimate": 12.85102,
+     "surprise_pct": 8.2
+    }
+   ],
+   "next_earnings": "2027-02-18",
+   "return_1y_pct": 15.2,
+   "from_52w_high_pct": -44.1,
+   "quant_score": {
+    "score": 74.4,
+    "quality": 67,
+    "health": 74,
+    "value": 68,
+    "revisions": 86,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [],
+   "holding": null
+  },
+  {
+   "ticker": "APP",
+   "name": "Applovin Corporation",
+   "sector": "커뮤니케이션",
+   "industry": "Advertising Agencies",
+   "as_of": "2027-01-02",
+   "price": 493.24,
+   "market_cap_b": 163.42,
+   "valuation": {
+    "trailing_pe": 33.214813,
+    "forward_pe": 22.80013,
+    "peg": null,
+    "pe_trailing_gaap": 33.2,
+    "pe_current_fy": 30.3,
+    "pe_next_fy": 23.7,
+    "pe_ntm_est": 23.7,
+    "eps_current_fy": 16.30225,
+    "eps_next_fy": 20.83553,
+    "eps_ntm_est": 20.84,
+    "forward_pe_yahoo": 22.8,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 2.98,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 491.27676,
+    "analyst_rating_mean_1buy_5sell": 1.5,
+    "analysts": 34.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 17.53,
+    "mean": 20.83553,
+    "high": 23.11,
+    "spread_pct": 26.8
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 88.8,
+    "op_margin_pct": 77.8,
+    "roe_pct": 210.1,
+    "revenue_growth_last_q_yoy_pct": 55.5,
+    "eps_growth_last_q_yoy_pct": 75.5,
+    "eps_growth_est_this_fy_pct": 63.2,
+    "eps_growth_est_next_fy_pct": 24.5
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 4.87,
+    "sbc_ttm_b": null,
+    "buyback_ttm_b": 3.23,
+    "fcf_margin_pct": 48.9,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": 0.06,
+    "share_count_change_pct": -2.13,
+    "share_count_span": "2025-09→2026-09"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 20.83553,
+    "chg_7d_pct": 0.0,
+    "chg_30d_pct": 0.53,
+    "chg_90d_pct": 4.06,
+    "up_revisions_30d": 18.0,
+    "down_revisions_30d": 5.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2025-12",
+     "actual": 3.24,
+     "estimate": 2.94408,
+     "surprise_pct": 10.1
+    },
+    {
+     "quarter": "2026-03",
+     "actual": 3.56,
+     "estimate": 3.44326,
+     "surprise_pct": 3.4
+    },
+    {
+     "quarter": "2026-06",
+     "actual": 3.76,
+     "estimate": 3.74407,
+     "surprise_pct": 0.4
+    },
+    {
+     "quarter": "2026-09",
+     "actual": 4.3,
+     "estimate": 4.03057,
+     "surprise_pct": 6.7
+    }
+   ],
+   "next_earnings": "2027-02-10",
+   "return_1y_pct": -20.2,
+   "from_52w_high_pct": -26.2,
+   "quant_score": {
+    "score": 69.3,
+    "quality": 95,
+    "health": 69,
+    "value": 34,
+    "revisions": 77,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [
+    "M1 대가 최근분기 매수: Stan Druckenmiller (+5점)"
+   ],
+   "holding": null
+  },
+  {
+   "ticker": "VRT",
+   "name": "Vertiv Holdings, LLC",
+   "sector": "산업재",
+   "industry": "Electrical Equipment & Parts",
+   "as_of": "2027-01-02",
+   "price": 176.13,
+   "market_cap_b": 67.82,
+   "valuation": {
+    "trailing_pe": 32.921497,
+    "forward_pe": 17.837992,
+    "peg": null,
+    "pe_trailing_gaap": 32.9,
+    "pe_current_fy": 24.5,
+    "pe_next_fy": 17.7,
+    "pe_ntm_est": 17.7,
+    "eps_current_fy": 7.19072,
+    "eps_next_fy": 9.92854,
+    "eps_ntm_est": 9.93,
+    "forward_pe_yahoo": 17.8,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 4.59,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 306.886,
+    "analyst_rating_mean_1buy_5sell": 1.4375,
+    "analysts": 30.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 8.729,
+    "mean": 9.92854,
+    "high": 11.89,
+    "spread_pct": 31.8
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 38.1,
+    "op_margin_pct": 21.1,
+    "roe_pct": 46.6,
+    "revenue_growth_last_q_yoy_pct": 61.2,
+    "eps_growth_last_q_yoy_pct": 91.2,
+    "eps_growth_est_this_fy_pct": 71.2,
+    "eps_growth_est_next_fy_pct": 38.1
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 3.11,
+    "sbc_ttm_b": 0.06,
+    "buyback_ttm_b": null,
+    "fcf_margin_pct": 22.6,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -0.11,
+    "share_count_change_pct": 0.72,
+    "share_count_span": "2025-09→2026-09"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 9.92854,
+    "chg_7d_pct": 0.0,
+    "chg_30d_pct": 0.23,
+    "chg_90d_pct": 8.22,
+    "up_revisions_30d": 27.0,
+    "down_revisions_30d": 1.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2025-12",
+     "actual": 1.36,
+     "estimate": 1.29646,
+     "surprise_pct": 4.9
+    },
+    {
+     "quarter": "2026-03",
+     "actual": 1.17,
+     "estimate": 1.0115,
+     "surprise_pct": 15.7
+    },
+    {
+     "quarter": "2026-06",
+     "actual": 1.52,
+     "estimate": 1.42824,
+     "surprise_pct": 6.4
+    },
+    {
+     "quarter": "2026-09",
+     "actual": 2.21,
+     "estimate": 1.82366,
+     "surprise_pct": 21.2
+    }
+   ],
+   "next_earnings": "2027-02-10",
+   "return_1y_pct": 0.4,
+   "from_52w_high_pct": -53.1,
+   "quant_score": {
+    "score": 72.9,
+    "quality": 74,
+    "health": 71,
+    "value": 63,
+    "revisions": 82,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [],
+   "holding": null
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "sector": "IT·기술",
+   "industry": "Software - Infrastructure",
+   "as_of": "2027-01-02",
+   "price": 269.57,
+   "market_cap_b": 277.82,
+   "valuation": {
+    "trailing_pe": 2246.4167,
+    "forward_pe": 162.38474,
+    "peg": null,
+    "pe_trailing_gaap": 2246.4,
+    "pe_current_fy": 210.1,
+    "pe_next_fy": 162.4,
+    "pe_ntm_est": 165.4,
+    "eps_current_fy": 1.28336,
+    "eps_next_fy": 1.66007,
+    "eps_ntm_est": 1.63,
+    "forward_pe_yahoo": 162.4,
+    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+    "fcf_yield_pct": 0.55,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 254.80412,
+    "analyst_rating_mean_1buy_5sell": 1.63462,
+    "analysts": 51.0
+   },
+   "eps_estimate_range_next_fy": {
+    "low": 1.52,
+    "mean": 1.66007,
+    "high": 2.02,
+    "spread_pct": 30.1
+   },
+   "growth_profitability": {
+    "gross_margin_pct": 75.4,
+    "op_margin_pct": -1.3,
+    "roe_pct": 2.3,
+    "revenue_growth_last_q_yoy_pct": 28.3,
+    "eps_growth_last_q_yoy_pct": null,
+    "eps_growth_est_this_fy_pct": 37.6,
+    "eps_growth_est_next_fy_pct": 29.3
+   },
+   "cash_debt_dilution": {
+    "fcf_ttm_b": 1.52,
+    "sbc_ttm_b": 1.24,
+    "buyback_ttm_b": null,
+    "fcf_margin_pct": 36.2,
+    "fcf_margin_basis": "Yahoo 요약",
+    "revenue_ttm_b": null,
+    "net_debt_to_ebitda": -23.68,
+    "share_count_change_pct": 2.05,
+    "share_count_span": "2025-07→2026-07"
+   },
+   "estimate_revisions_next_fy_eps": {
+    "current": 1.66007,
+    "chg_7d_pct": 0.05,
+    "chg_30d_pct": 3.02,
+    "chg_90d_pct": 3.36,
+    "up_revisions_30d": 46.0,
+    "down_revisions_30d": 3.0
+   },
+   "quarterly": {
+    "periods": [],
+    "revenue_b": [],
+    "op_margin_pct": [],
+    "diluted_eps": []
+   },
+   "annual_revenue_b": [],
+   "eps_surprises": [
+    {
+     "quarter": "2026-01",
+     "actual": 0.28,
+     "estimate": 0.2757,
+     "surprise_pct": 1.6
+    },
+    {
+     "quarter": "2026-04",
+     "actual": 0.275,
+     "estimate": 0.26686,
+     "surprise_pct": 3.0
+    },
+    {
+     "quarter": "2026-07",
+     "actual": 0.31,
+     "estimate": 0.29141,
+     "surprise_pct": 6.4
+    },
+    {
+     "quarter": "2026-10",
+     "actual": 0.34,
+     "estimate": 0.31141,
+     "surprise_pct": 9.2
+    }
+   ],
+   "next_earnings": "2027-03-02",
+   "return_1y_pct": 137.7,
+   "from_52w_high_pct": -3.3,
+   "quant_score": {
+    "score": 61.8,
+    "quality": 60,
+    "health": 78,
+    "value": 22,
+    "revisions": 86,
+    "score_before": null
+   },
+   "data_conflicts": [],
+   "cycle_check": null,
+   "dashboard_signals": [
+    "흑자전환 임박(다음 분기 EPS 컨센서스 흑자) (+10점)"
+   ],
+   "holding": null
+  },
+  {
    "ticker": "NUE",
    "name": "Nucor Corporation",
    "sector": "소재",
    "industry": "Steel",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "price": 273.97,
    "market_cap_b": 61.63,
    "valuation": {
@@ -251,8 +1159,8 @@
     }
    ],
    "next_earnings": "2027-01-27",
-   "return_1y_pct": 63.1,
-   "from_52w_high_pct": -3.5,
+   "return_1y_pct": 63.4,
+   "from_52w_high_pct": -3.3,
    "quant_score": {
     "score": 68.3,
     "quality": 47,
@@ -269,1142 +1177,11 @@
    "holding": null
   },
   {
-   "ticker": "CRCL",
-   "name": "Circle Internet Group, Inc.",
-   "sector": "금융",
-   "industry": "Capital Markets",
-   "as_of": "2027-01-01",
-   "price": 43.89,
-   "market_cap_b": 11.26,
-   "valuation": {
-    "trailing_pe": 26.439758,
-    "forward_pe": 35.582542,
-    "peg": null,
-    "pe_trailing_gaap": 26.4,
-    "pe_current_fy": 34.2,
-    "pe_next_fy": 35.6,
-    "pe_ntm_est": 35.6,
-    "eps_current_fy": 1.28175,
-    "eps_next_fy": 1.23173,
-    "eps_ntm_est": 1.23,
-    "forward_pe_yahoo": 35.6,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 6.21,
-    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
-    "analyst_target_mean": 86.79923,
-    "analyst_rating_mean_1buy_5sell": 2.375,
-    "analysts": 26.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 0.65,
-    "mean": 1.23173,
-    "high": 1.65,
-    "spread_pct": 81.2
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 26.6,
-    "op_margin_pct": 11.3,
-    "roe_pct": 13.4,
-    "revenue_growth_last_q_yoy_pct": 16.9,
-    "eps_growth_last_q_yoy_pct": 32.1,
-    "eps_growth_est_this_fy_pct": -42.0,
-    "eps_growth_est_next_fy_pct": -9.4
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 0.7,
-    "sbc_ttm_b": 0.21,
-    "buyback_ttm_b": null,
-    "fcf_margin_pct": 8.6,
-    "fcf_margin_basis": "Yahoo 요약",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -4.68,
-    "share_count_change_pct": 7.47,
-    "share_count_span": "2025-09→2026-09"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 1.23173,
-    "chg_7d_pct": -1.28,
-    "chg_30d_pct": -5.18,
-    "chg_90d_pct": -11.29,
-    "up_revisions_30d": 4.0,
-    "down_revisions_30d": 7.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2025-12",
-     "actual": 0.43,
-     "estimate": 0.16199,
-     "surprise_pct": 165.5
-    },
-    {
-     "quarter": "2026-03",
-     "actual": 0.21,
-     "estimate": 0.1771,
-     "surprise_pct": 18.6
-    },
-    {
-     "quarter": "2026-06",
-     "actual": 0.18,
-     "estimate": 0.15958,
-     "surprise_pct": 12.8
-    },
-    {
-     "quarter": "2026-09",
-     "actual": 0.84,
-     "estimate": 0.39063,
-     "surprise_pct": 115.0
-    }
-   ],
-   "next_earnings": "2027-02-24",
-   "return_1y_pct": -47.4,
-   "from_52w_high_pct": -67.0,
-   "quant_score": {
-    "score": 33.8,
-    "quality": 33,
-    "health": 78,
-    "value": 22,
-    "revisions": 15,
-    "score_before": null
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "M1 대가 상위보유: Cathie Wood (+3점)",
-    "M1 대가 최근분기 매수: Cathie Wood (+5점)"
-   ],
-   "holding": null
-  }
- ],
- "dossiers": [
-  {
-   "ticker": "JBL",
-   "name": "Jabil Inc.",
-   "sector": "IT·기술",
-   "industry": "Electronic Components",
-   "as_of": "2027-01-01",
-   "price": 286.92,
-   "market_cap_b": 29.45,
-   "valuation": {
-    "trailing_pe": 23.34581,
-    "forward_pe": 10.342836,
-    "peg": null,
-    "pe_trailing_gaap": 23.3,
-    "pe_current_fy": 13.0,
-    "pe_next_fy": 10.3,
-    "pe_ntm_est": 12.0,
-    "eps_current_fy": 22.06734,
-    "eps_next_fy": 27.74094,
-    "eps_ntm_est": 23.98,
-    "forward_pe_yahoo": 10.3,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 5.1,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 401.22223,
-    "analyst_rating_mean_1buy_5sell": 1.6,
-    "analysts": 9.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 24.86133,
-    "mean": 27.74094,
-    "high": 29.937,
-    "spread_pct": 18.3
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 9.1,
-    "op_margin_pct": 5.2,
-    "roe_pct": 98.4,
-    "revenue_growth_last_q_yoy_pct": 51.1,
-    "eps_growth_last_q_yoy_pct": 187.4,
-    "eps_growth_est_this_fy_pct": 68.6,
-    "eps_growth_est_next_fy_pct": 25.7
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 1.37,
-    "sbc_ttm_b": null,
-    "buyback_ttm_b": 1.06,
-    "fcf_margin_pct": 3.9,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": 0.94,
-    "share_count_change_pct": -2.8,
-    "share_count_span": "2025-08→2026-08"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 27.74094,
-    "chg_7d_pct": 25.14,
-    "chg_30d_pct": 25.14,
-    "chg_90d_pct": 36.98,
-    "up_revisions_30d": 5.0,
-    "down_revisions_30d": 0.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2026-02",
-     "actual": 2.69,
-     "estimate": 2.50896,
-     "surprise_pct": 7.2
-    },
-    {
-     "quarter": "2026-05",
-     "actual": 3.16,
-     "estimate": 3.11795,
-     "surprise_pct": 1.4
-    },
-    {
-     "quarter": "2026-08",
-     "actual": 4.4,
-     "estimate": 4.07545,
-     "surprise_pct": 8.0
-    },
-    {
-     "quarter": "2026-11",
-     "actual": 4.96,
-     "estimate": 4.05397,
-     "surprise_pct": 22.4
-    }
-   ],
-   "next_earnings": "2027-03-17",
-   "return_1y_pct": 19.5,
-   "from_52w_high_pct": -25.6,
-   "quant_score": {
-    "score": 70.8,
-    "quality": 51,
-    "health": 61,
-    "value": 67,
-    "revisions": 97,
-    "score_before": 70.8
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "M3 실적 개선 기업 (+3점)"
-   ],
-   "holding": {
-    "added_date": "2026-12-23",
-    "added_price": 298.595,
-    "return_since_add_pct": -3.9,
-    "original_thesis": "Jabil은 AI 데이터센터 인프라(랙·전력·냉각·네트워킹) 제조를 맡는 EMS 1위권 기업으로, FY27 매출 가이던스를 504억달러(+40%), core EPS를 22.25달러로 27% 올렸다. 주가는 3거래일 +32% 급등 뒤 차익실현으로 298.60달러까지 밀렸지만, 회사 고유의 악재나 가이던스 변화는 확인되지 않는다. 지금 향후 12개월 EPS 기준 12.5배로 매수 기준가(303달러) 아래에 들어왔으나, AI 사이클 약세 시 하락폭(−38%)이 커서 소규모로 나눠 사기 시작할 가격이라고 본다.",
-    "thesis_breakers": [
-     "FY27 연간 매출 가이던스를 504억달러 아래로 내리거나 AI 관련 매출 전망(276억달러)을 하향하는 경우",
-     "core 영업이익률이 2개 분기 연속 6.0%를 밑돌거나 FY27 core 영업이익률 가이던스(6.5%)를 낮추는 경우",
-     "10억달러 이상 대형 고객 중 1곳 이상이 이탈하거나 물량을 크게 줄였다고 공시·보도되는 경우",
-     "주요 하이퍼스케일러 2곳 이상이 2027년 설비투자를 전년보다 줄이겠다고 가이던스하는 경우",
-     "조정 FCF가 연간 가이던스(18억달러 이상)를 30% 넘게 밑돌거나 고객 선수금이 분기 10억달러 이상 감소하는 경우",
-     "신용등급이 투자등급(Baa3) 아래로 떨어지거나 대규모 차입 인수 등으로 순차입/EBITDA가 2배를 넘는 경우"
-    ],
-    "last_thesis_status": "유효",
-    "last_conviction": 3
-   }
-  },
-  {
-   "ticker": "NVDA",
-   "name": "NVIDIA Corporation",
-   "sector": "IT·기술",
-   "industry": "Semiconductors",
-   "as_of": "2027-01-01",
-   "price": 134.85,
-   "market_cap_b": 3236.4,
-   "valuation": {
-    "trailing_pe": 14.484426,
-    "forward_pe": 8.10366,
-    "peg": null,
-    "pe_trailing_gaap": 14.5,
-    "pe_current_fy": 14.0,
-    "pe_next_fy": 8.1,
-    "pe_ntm_est": 8.3,
-    "eps_current_fy": 9.65313,
-    "eps_next_fy": 16.64063,
-    "eps_ntm_est": 16.18,
-    "forward_pe_yahoo": 8.1,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 4.4,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 231.90237,
-    "analyst_rating_mean_1buy_5sell": 1.66154,
-    "analysts": 59.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 12.27,
-    "mean": 16.64063,
-    "high": 18.785,
-    "spread_pct": 39.2
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 74.9,
-    "op_margin_pct": 66.1,
-    "roe_pct": 117.4,
-    "revenue_growth_last_q_yoy_pct": 103.2,
-    "eps_growth_last_q_yoy_pct": 107.7,
-    "eps_growth_est_this_fy_pct": 102.4,
-    "eps_growth_est_next_fy_pct": 72.4
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 127.01,
-    "sbc_ttm_b": 7.24,
-    "buyback_ttm_b": 55.31,
-    "fcf_margin_pct": 41.1,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -0.16,
-    "share_count_change_pct": -0.82,
-    "share_count_span": "2025-07→2026-07"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 16.64063,
-    "chg_7d_pct": 0.11,
-    "chg_30d_pct": -0.26,
-    "chg_90d_pct": 6.11,
-    "up_revisions_30d": 41.0,
-    "down_revisions_30d": 4.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2026-01",
-     "actual": 1.62,
-     "estimate": 1.53812,
-     "surprise_pct": 5.3
-    },
-    {
-     "quarter": "2026-04",
-     "actual": 1.87,
-     "estimate": 1.77191,
-     "surprise_pct": 5.5
-    },
-    {
-     "quarter": "2026-07",
-     "actual": 2.22,
-     "estimate": 2.09113,
-     "surprise_pct": 6.2
-    },
-    {
-     "quarter": "2026-10",
-     "actual": 2.68,
-     "estimate": 2.47508,
-     "surprise_pct": 8.3
-    }
-   ],
-   "next_earnings": "2027-02-24",
-   "return_1y_pct": -28.3,
-   "from_52w_high_pct": -43.5,
-   "quant_score": {
-    "score": 75.0,
-    "quality": 96,
-    "health": 71,
-    "value": 69,
-    "revisions": 65,
-    "score_before": 72.9
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "M1 대가 상위보유: Cathie Wood, Chase Coleman (+3점)",
-    "M1 대가 최근분기 매수: Cathie Wood (+5점)"
-   ],
-   "holding": null
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron Technology, Inc.",
-   "sector": "IT·기술",
-   "industry": "Semiconductors",
-   "as_of": "2027-01-01",
-   "price": 680.03,
-   "market_cap_b": 768.88,
-   "valuation": {
-    "trailing_pe": 6.1341333,
-    "forward_pe": 3.2760472,
-    "peg": null,
-    "pe_trailing_gaap": 6.1,
-    "pe_current_fy": 3.8,
-    "pe_next_fy": 3.3,
-    "pe_ntm_est": 3.6,
-    "eps_current_fy": 180.21565,
-    "eps_next_fy": 207.57639,
-    "eps_ntm_est": 189.23,
-    "forward_pe_yahoo": 3.3,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 12.3,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 1287.3696,
-    "analyst_rating_mean_1buy_5sell": 1.42857,
-    "analysts": 46.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 128.49,
-    "mean": 207.57639,
-    "high": 318.18,
-    "spread_pct": 91.4
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 84.6,
-    "op_margin_pct": 79.7,
-    "roe_pct": 104.5,
-    "revenue_growth_last_q_yoy_pct": 366.3,
-    "eps_growth_last_q_yoy_pct": 795.4,
-    "eps_growth_est_this_fy_pct": 138.6,
-    "eps_growth_est_next_fy_pct": 15.2
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 58.96,
-    "sbc_ttm_b": 1.33,
-    "buyback_ttm_b": 0.65,
-    "fcf_margin_pct": 51.8,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -0.45,
-    "share_count_change_pct": 0.8,
-    "share_count_span": "2025-08→2026-08"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 207.57639,
-    "chg_7d_pct": 0.89,
-    "chg_30d_pct": 1.26,
-    "chg_90d_pct": 14.06,
-    "up_revisions_30d": 1.0,
-    "down_revisions_30d": 4.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2026-02",
-     "actual": 12.2,
-     "estimate": 9.15866,
-     "surprise_pct": 33.2
-    },
-    {
-     "quarter": "2026-05",
-     "actual": 25.11,
-     "estimate": 20.68603,
-     "surprise_pct": 21.4
-    },
-    {
-     "quarter": "2026-08",
-     "actual": 33.42,
-     "estimate": 31.81801,
-     "surprise_pct": 5.0
-    },
-    {
-     "quarter": "2026-11",
-     "actual": 39.93,
-     "estimate": 38.44403,
-     "surprise_pct": 3.9
-    }
-   ],
-   "next_earnings": "2027-03-24",
-   "return_1y_pct": 115.8,
-   "from_52w_high_pct": -43.9,
-   "quant_score": {
-    "score": 79.3,
-    "quality": 93,
-    "health": 73,
-    "value": 82,
-    "revisions": 69,
-    "score_before": 77.3
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [],
-   "holding": null
-  },
-  {
-   "ticker": "NTAP",
-   "name": "NetApp, Inc.",
-   "sector": "IT·기술",
-   "industry": "Software - Infrastructure",
-   "as_of": "2027-01-01",
-   "price": 202.35,
-   "market_cap_b": 39.55,
-   "valuation": {
-    "trailing_pe": 25.80995,
-    "forward_pe": 16.030529,
-    "peg": null,
-    "pe_trailing_gaap": 25.8,
-    "pe_current_fy": 17.9,
-    "pe_next_fy": 16.0,
-    "pe_ntm_est": 16.6,
-    "eps_current_fy": 11.29138,
-    "eps_next_fy": 12.62279,
-    "eps_ntm_est": 12.21,
-    "forward_pe_yahoo": 16.0,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 5.0,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 205.8,
-    "analyst_rating_mean_1buy_5sell": 2.42105,
-    "analysts": 15.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 11.65239,
-    "mean": 12.62279,
-    "high": 13.81,
-    "spread_pct": 17.1
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 69.0,
-    "op_margin_pct": 26.1,
-    "roe_pct": 118.6,
-    "revenue_growth_last_q_yoy_pct": 34.9,
-    "eps_growth_last_q_yoy_pct": 50.3,
-    "eps_growth_est_this_fy_pct": 38.9,
-    "eps_growth_est_next_fy_pct": 11.8
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 1.65,
-    "sbc_ttm_b": 0.4,
-    "buyback_ttm_b": 0.85,
-    "fcf_margin_pct": 24.0,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -0.39,
-    "share_count_change_pct": -2.0,
-    "share_count_span": "2025-07→2026-07"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 12.62279,
-    "chg_7d_pct": 13.01,
-    "chg_30d_pct": 12.99,
-    "chg_90d_pct": 14.69,
-    "up_revisions_30d": 17.0,
-    "down_revisions_30d": 0.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2026-01",
-     "actual": 2.12,
-     "estimate": 2.06258,
-     "surprise_pct": 2.8
-    },
-    {
-     "quarter": "2026-04",
-     "actual": 2.43,
-     "estimate": 2.26646,
-     "surprise_pct": 7.2
-    },
-    {
-     "quarter": "2026-07",
-     "actual": 2.58,
-     "estimate": 2.12278,
-     "surprise_pct": 21.5
-    },
-    {
-     "quarter": "2026-10",
-     "actual": 2.84,
-     "estimate": 2.60869,
-     "surprise_pct": 8.9
-    }
-   ],
-   "next_earnings": "2027-03-04",
-   "return_1y_pct": 92.0,
-   "from_52w_high_pct": -15.4,
-   "quant_score": {
-    "score": 77.2,
-    "quality": 79,
-    "health": 73,
-    "value": 57,
-    "revisions": 95,
-    "score_before": 75.4
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [],
-   "holding": null
-  },
-  {
-   "ticker": "FIX",
-   "name": "Comfort Systems USA, Inc.",
-   "sector": "산업재",
-   "industry": "Engineering & Construction",
-   "as_of": "2027-01-01",
-   "price": 1153.66,
-   "market_cap_b": 40.36,
-   "valuation": {
-    "trailing_pe": 24.917065,
-    "forward_pe": 17.138786,
-    "peg": null,
-    "pe_trailing_gaap": 24.9,
-    "pe_current_fy": 22.7,
-    "pe_next_fy": 17.1,
-    "pe_ntm_est": 17.1,
-    "eps_current_fy": 50.90677,
-    "eps_next_fy": 67.31282,
-    "eps_ntm_est": 67.31,
-    "forward_pe_yahoo": 17.1,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 6.1,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 1654.6154,
-    "analyst_rating_mean_1buy_5sell": null,
-    "analysts": 13.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 62.75,
-    "mean": 67.31282,
-    "high": 71.32,
-    "spread_pct": 12.7
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 25.7,
-    "op_margin_pct": 16.8,
-    "roe_pct": 58.6,
-    "revenue_growth_last_q_yoy_pct": 53.7,
-    "eps_growth_last_q_yoy_pct": 68.6,
-    "eps_growth_est_this_fy_pct": 76.3,
-    "eps_growth_est_next_fy_pct": 32.2
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 2.44,
-    "sbc_ttm_b": 0.04,
-    "buyback_ttm_b": 0.44,
-    "fcf_margin_pct": 19.5,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -0.81,
-    "share_count_change_pct": -0.2,
-    "share_count_span": "2025-09→2026-09"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 67.31282,
-    "chg_7d_pct": 0.19,
-    "chg_30d_pct": 0.24,
-    "chg_90d_pct": 11.86,
-    "up_revisions_30d": 9.0,
-    "down_revisions_30d": 0.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2025-12",
-     "actual": 9.37,
-     "estimate": 6.75492,
-     "surprise_pct": 38.7
-    },
-    {
-     "quarter": "2026-03",
-     "actual": 10.51,
-     "estimate": 6.80521,
-     "surprise_pct": 54.4
-    },
-    {
-     "quarter": "2026-06",
-     "actual": 12.53,
-     "estimate": 10.45514,
-     "surprise_pct": 19.9
-    },
-    {
-     "quarter": "2026-09",
-     "actual": 13.91,
-     "estimate": 12.85102,
-     "surprise_pct": 8.2
-    }
-   ],
-   "next_earnings": "2027-02-18",
-   "return_1y_pct": 15.2,
-   "from_52w_high_pct": -44.1,
-   "quant_score": {
-    "score": 75.2,
-    "quality": 68,
-    "health": 74,
-    "value": 70,
-    "revisions": 86,
-    "score_before": 74.4
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [],
-   "holding": null
-  },
-  {
-   "ticker": "APP",
-   "name": "Applovin Corporation",
-   "sector": "커뮤니케이션",
-   "industry": "Advertising Agencies",
-   "as_of": "2027-01-01",
-   "price": 493.24,
-   "market_cap_b": 163.42,
-   "valuation": {
-    "trailing_pe": 33.214813,
-    "forward_pe": 22.80013,
-    "peg": null,
-    "pe_trailing_gaap": 33.2,
-    "pe_current_fy": 30.3,
-    "pe_next_fy": 23.7,
-    "pe_ntm_est": 23.7,
-    "eps_current_fy": 16.30225,
-    "eps_next_fy": 20.83553,
-    "eps_ntm_est": 20.84,
-    "forward_pe_yahoo": 22.8,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 3.0,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 491.27676,
-    "analyst_rating_mean_1buy_5sell": 1.5,
-    "analysts": 34.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 17.53,
-    "mean": 20.83553,
-    "high": 23.11,
-    "spread_pct": 26.8
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 88.8,
-    "op_margin_pct": 77.8,
-    "roe_pct": 210.1,
-    "revenue_growth_last_q_yoy_pct": 55.5,
-    "eps_growth_last_q_yoy_pct": 75.5,
-    "eps_growth_est_this_fy_pct": 63.2,
-    "eps_growth_est_next_fy_pct": 24.5
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 4.87,
-    "sbc_ttm_b": null,
-    "buyback_ttm_b": 3.23,
-    "fcf_margin_pct": 64.1,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": 0.06,
-    "share_count_change_pct": -2.13,
-    "share_count_span": "2025-09→2026-09"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 20.83553,
-    "chg_7d_pct": 0.0,
-    "chg_30d_pct": 0.53,
-    "chg_90d_pct": 4.06,
-    "up_revisions_30d": 18.0,
-    "down_revisions_30d": 5.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2025-12",
-     "actual": 3.24,
-     "estimate": 2.94408,
-     "surprise_pct": 10.1
-    },
-    {
-     "quarter": "2026-03",
-     "actual": 3.56,
-     "estimate": 3.44326,
-     "surprise_pct": 3.4
-    },
-    {
-     "quarter": "2026-06",
-     "actual": 3.76,
-     "estimate": 3.74407,
-     "surprise_pct": 0.4
-    },
-    {
-     "quarter": "2026-09",
-     "actual": 4.3,
-     "estimate": 4.03057,
-     "surprise_pct": 6.7
-    }
-   ],
-   "next_earnings": "2027-02-10",
-   "return_1y_pct": -20.2,
-   "from_52w_high_pct": -26.2,
-   "quant_score": {
-    "score": 70.1,
-    "quality": 95,
-    "health": 69,
-    "value": 37,
-    "revisions": 77,
-    "score_before": 69.3
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "M1 대가 최근분기 매수: Stan Druckenmiller (+5점)"
-   ],
-   "holding": null
-  },
-  {
-   "ticker": "VRT",
-   "name": "Vertiv Holdings, LLC",
-   "sector": "산업재",
-   "industry": "Electrical Equipment & Parts",
-   "as_of": "2027-01-01",
-   "price": 176.13,
-   "market_cap_b": 67.82,
-   "valuation": {
-    "trailing_pe": 32.921497,
-    "forward_pe": 17.837992,
-    "peg": null,
-    "pe_trailing_gaap": 32.9,
-    "pe_current_fy": 24.5,
-    "pe_next_fy": 17.7,
-    "pe_ntm_est": 17.7,
-    "eps_current_fy": 7.19072,
-    "eps_next_fy": 9.92854,
-    "eps_ntm_est": 9.93,
-    "forward_pe_yahoo": 17.8,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 4.3,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 306.886,
-    "analyst_rating_mean_1buy_5sell": 1.4375,
-    "analysts": 30.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 8.729,
-    "mean": 9.92854,
-    "high": 11.89,
-    "spread_pct": 31.8
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 38.1,
-    "op_margin_pct": 21.1,
-    "roe_pct": 46.6,
-    "revenue_growth_last_q_yoy_pct": 61.2,
-    "eps_growth_last_q_yoy_pct": 91.2,
-    "eps_growth_est_this_fy_pct": 71.2,
-    "eps_growth_est_next_fy_pct": 38.1
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 3.11,
-    "sbc_ttm_b": 0.06,
-    "buyback_ttm_b": null,
-    "fcf_margin_pct": 23.9,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -0.11,
-    "share_count_change_pct": 0.72,
-    "share_count_span": "2025-09→2026-09"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 9.92854,
-    "chg_7d_pct": 0.15,
-    "chg_30d_pct": 0.23,
-    "chg_90d_pct": 8.84,
-    "up_revisions_30d": 27.0,
-    "down_revisions_30d": 1.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2025-12",
-     "actual": 1.36,
-     "estimate": 1.29646,
-     "surprise_pct": 4.9
-    },
-    {
-     "quarter": "2026-03",
-     "actual": 1.17,
-     "estimate": 1.0115,
-     "surprise_pct": 15.7
-    },
-    {
-     "quarter": "2026-06",
-     "actual": 1.52,
-     "estimate": 1.42824,
-     "surprise_pct": 6.4
-    },
-    {
-     "quarter": "2026-09",
-     "actual": 2.21,
-     "estimate": 1.82366,
-     "surprise_pct": 21.2
-    }
-   ],
-   "next_earnings": "2027-02-10",
-   "return_1y_pct": 0.4,
-   "from_52w_high_pct": -53.1,
-   "quant_score": {
-    "score": 73.0,
-    "quality": 74,
-    "health": 71,
-    "value": 63,
-    "revisions": 82,
-    "score_before": 73.0
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [],
-   "holding": null
-  },
-  {
-   "ticker": "CRWD",
-   "name": "CrowdStrike Holdings, Inc.",
-   "sector": "IT·기술",
-   "industry": "Software - Infrastructure",
-   "as_of": "2027-01-01",
-   "price": 269.57,
-   "market_cap_b": 277.82,
-   "valuation": {
-    "trailing_pe": 2246.4167,
-    "forward_pe": 162.42091,
-    "peg": null,
-    "pe_trailing_gaap": 2246.4,
-    "pe_current_fy": 210.1,
-    "pe_next_fy": 162.4,
-    "pe_ntm_est": 165.5,
-    "eps_current_fy": 1.28336,
-    "eps_next_fy": 1.6597,
-    "eps_ntm_est": 1.63,
-    "forward_pe_yahoo": 162.4,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 0.64,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 257.894,
-    "analyst_rating_mean_1buy_5sell": 1.56863,
-    "analysts": 50.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 1.52,
-    "mean": 1.6597,
-    "high": 2.02,
-    "spread_pct": 30.1
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 75.4,
-    "op_margin_pct": -1.3,
-    "roe_pct": 2.3,
-    "revenue_growth_last_q_yoy_pct": 28.3,
-    "eps_growth_last_q_yoy_pct": null,
-    "eps_growth_est_this_fy_pct": 37.6,
-    "eps_growth_est_next_fy_pct": 29.3
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 1.52,
-    "sbc_ttm_b": 1.24,
-    "buyback_ttm_b": null,
-    "fcf_margin_pct": 29.5,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": -23.68,
-    "share_count_change_pct": 2.05,
-    "share_count_span": "2025-07→2026-07"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 1.6597,
-    "chg_7d_pct": 0.02,
-    "chg_30d_pct": 2.99,
-    "chg_90d_pct": 3.34,
-    "up_revisions_30d": 46.0,
-    "down_revisions_30d": 3.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2026-01",
-     "actual": 0.28,
-     "estimate": 0.2757,
-     "surprise_pct": 1.6
-    },
-    {
-     "quarter": "2026-04",
-     "actual": 0.275,
-     "estimate": 0.26686,
-     "surprise_pct": 3.0
-    },
-    {
-     "quarter": "2026-07",
-     "actual": 0.31,
-     "estimate": 0.29141,
-     "surprise_pct": 6.4
-    },
-    {
-     "quarter": "2026-10",
-     "actual": 0.34,
-     "estimate": 0.31141,
-     "surprise_pct": 9.2
-    }
-   ],
-   "next_earnings": "2027-03-02",
-   "return_1y_pct": 137.7,
-   "from_52w_high_pct": -3.3,
-   "quant_score": {
-    "score": 61.5,
-    "quality": 59,
-    "health": 78,
-    "value": 22,
-    "revisions": 85,
-    "score_before": 61.8
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "흑자전환 임박(다음 분기 EPS 컨센서스 흑자) (+10점)"
-   ],
-   "holding": null
-  },
-  {
-   "ticker": "NUE",
-   "name": "Nucor Corporation",
-   "sector": "소재",
-   "industry": "Steel",
-   "as_of": "2027-01-01",
-   "price": 273.97,
-   "market_cap_b": 61.63,
-   "valuation": {
-    "trailing_pe": 17.45032,
-    "forward_pe": 10.885069,
-    "peg": null,
-    "pe_trailing_gaap": 17.5,
-    "pe_current_fy": 13.5,
-    "pe_next_fy": 10.9,
-    "pe_ntm_est": 10.9,
-    "eps_current_fy": 20.32291,
-    "eps_next_fy": 25.16934,
-    "eps_ntm_est": 25.17,
-    "forward_pe_yahoo": 10.9,
-    "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 4.3,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 306.1875,
-    "analyst_rating_mean_1buy_5sell": 1.47059,
-    "analysts": 16.0
-   },
-   "eps_estimate_range_next_fy": {
-    "low": 17.36,
-    "mean": 25.16934,
-    "high": 30.36,
-    "spread_pct": 51.7
-   },
-   "growth_profitability": {
-    "gross_margin_pct": 17.4,
-    "op_margin_pct": 13.3,
-    "roe_pct": 17.6,
-    "revenue_growth_last_q_yoy_pct": 32.0,
-    "eps_growth_last_q_yoy_pct": 120.5,
-    "eps_growth_est_this_fy_pct": 163.6,
-    "eps_growth_est_next_fy_pct": 23.8
-   },
-   "cash_debt_dilution": {
-    "fcf_ttm_b": 2.66,
-    "sbc_ttm_b": 0.16,
-    "buyback_ttm_b": 1.08,
-    "fcf_margin_pct": 6.8,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
-    "revenue_ttm_b": null,
-    "net_debt_to_ebitda": 0.52,
-    "share_count_change_pct": -1.71,
-    "share_count_span": "2025-09→2026-09"
-   },
-   "estimate_revisions_next_fy_eps": {
-    "current": 25.16934,
-    "chg_7d_pct": 4.04,
-    "chg_30d_pct": 9.68,
-    "chg_90d_pct": 27.57,
-    "up_revisions_30d": 6.0,
-    "down_revisions_30d": 0.0
-   },
-   "quarterly": {
-    "periods": [],
-    "revenue_b": [],
-    "op_margin_pct": [],
-    "diluted_eps": []
-   },
-   "annual_revenue_b": [],
-   "eps_surprises": [
-    {
-     "quarter": "2025-12",
-     "actual": 1.73,
-     "estimate": 1.80898,
-     "surprise_pct": -4.4
-    },
-    {
-     "quarter": "2026-03",
-     "actual": 3.23,
-     "estimate": 2.81668,
-     "surprise_pct": 14.7
-    },
-    {
-     "quarter": "2026-06",
-     "actual": 4.84,
-     "estimate": 4.52584,
-     "surprise_pct": 6.9
-    },
-    {
-     "quarter": "2026-09",
-     "actual": 5.8,
-     "estimate": 5.82795,
-     "surprise_pct": -0.5
-    }
-   ],
-   "next_earnings": "2027-01-27",
-   "return_1y_pct": 63.1,
-   "from_52w_high_pct": -3.5,
-   "quant_score": {
-    "score": 70.0,
-    "quality": 48,
-    "health": 65,
-    "value": 64,
-    "revisions": 96,
-    "score_before": 68.3
-   },
-   "data_conflicts": [],
-   "cycle_check": null,
-   "dashboard_signals": [
-    "M3 실적 개선 기업 (+3점)"
-   ],
-   "holding": null
-  },
-  {
    "ticker": "MSTR",
    "name": "Strategy Inc",
    "sector": "IT·기술",
    "industry": "Software - Application",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "price": 64.1,
    "market_cap_b": 28.24,
    "valuation": {
@@ -1420,8 +1197,8 @@
     "eps_ntm_est": 25.09,
     "forward_pe_yahoo": 3.7,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": -0.1,
-    "fcf_yield_basis": "AI 검증 확정값",
+    "fcf_yield_pct": -61.5,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
     "analyst_target_mean": 204.66667,
     "analyst_rating_mean_1buy_5sell": 1.25,
     "analysts": 15.0
@@ -1445,8 +1222,8 @@
     "fcf_ttm_b": -17.37,
     "sbc_ttm_b": 0.05,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": -5.7,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+    "fcf_margin_pct": -654.5,
+    "fcf_margin_basis": "Yahoo 요약",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": null,
     "share_count_change_pct": 46.97,
@@ -1497,12 +1274,12 @@
    "return_1y_pct": -59.2,
    "from_52w_high_pct": -67.3,
    "quant_score": {
-    "score": 51.3,
-    "quality": 33,
+    "score": 50.9,
+    "quality": 31,
     "health": 28,
-    "value": 51,
+    "value": 50,
     "revisions": 83,
-    "score_before": 50.9
+    "score_before": null
    },
    "data_conflicts": [
     {
@@ -1525,7 +1302,7 @@
    "name": "Circle Internet Group, Inc.",
    "sector": "금융",
    "industry": "Capital Markets",
-   "as_of": "2027-01-01",
+   "as_of": "2027-01-02",
    "price": 43.89,
    "market_cap_b": 11.26,
    "valuation": {
@@ -1533,25 +1310,25 @@
     "forward_pe": 35.582542,
     "peg": null,
     "pe_trailing_gaap": 26.4,
-    "pe_current_fy": 34.2,
-    "pe_next_fy": 35.6,
-    "pe_ntm_est": 35.6,
-    "eps_current_fy": 1.28175,
-    "eps_next_fy": 1.23173,
-    "eps_ntm_est": 1.23,
+    "pe_current_fy": 34.1,
+    "pe_next_fy": 35.4,
+    "pe_ntm_est": 35.4,
+    "eps_current_fy": 1.28829,
+    "eps_next_fy": 1.24013,
+    "eps_ntm_est": 1.24,
     "forward_pe_yahoo": 35.6,
     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
-    "fcf_yield_pct": 5.9,
-    "fcf_yield_basis": "AI 검증 확정값",
-    "analyst_target_mean": 86.79923,
+    "fcf_yield_pct": 6.21,
+    "fcf_yield_basis": "현금흐름표 TTM FCF ÷ 시가총액",
+    "analyst_target_mean": 85.83769,
     "analyst_rating_mean_1buy_5sell": 2.375,
     "analysts": 26.0
    },
    "eps_estimate_range_next_fy": {
     "low": 0.65,
-    "mean": 1.23173,
+    "mean": 1.24013,
     "high": 1.65,
-    "spread_pct": 81.2
+    "spread_pct": 80.6
    },
    "growth_profitability": {
     "gross_margin_pct": 26.6,
@@ -1566,18 +1343,18 @@
     "fcf_ttm_b": 0.7,
     "sbc_ttm_b": 0.21,
     "buyback_ttm_b": null,
-    "fcf_margin_pct": 22.1,
-    "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+    "fcf_margin_pct": 8.6,
+    "fcf_margin_basis": "Yahoo 요약",
     "revenue_ttm_b": null,
     "net_debt_to_ebitda": -4.68,
     "share_count_change_pct": 7.47,
     "share_count_span": "2025-09→2026-09"
    },
    "estimate_revisions_next_fy_eps": {
-    "current": 1.23173,
-    "chg_7d_pct": -1.28,
-    "chg_30d_pct": -5.18,
-    "chg_90d_pct": -11.29,
+    "current": 1.24013,
+    "chg_7d_pct": -0.61,
+    "chg_30d_pct": -4.53,
+    "chg_90d_pct": -10.69,
     "up_revisions_30d": 4.0,
     "down_revisions_30d": 7.0
    },
@@ -1618,12 +1395,12 @@
    "return_1y_pct": -47.4,
    "from_52w_high_pct": -67.0,
    "quant_score": {
-    "score": 38.5,
-    "quality": 40,
+    "score": 33.9,
+    "quality": 33,
     "health": 78,
-    "value": 34,
+    "value": 22,
     "revisions": 15,
-    "score_before": 33.8
+    "score_before": null
    },
    "data_conflicts": [],
    "cycle_check": null,
@@ -1635,7 +1412,7 @@
   }
  ],
  "market_context": {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sector_eps_revisions_30d": [
    {
     "sector": "IT·기술",
@@ -1644,16 +1421,16 @@
    },
    {
     "sector": "산업재",
-    "chg_pct": 0.04,
-    "momentum": "→횡보"
-   },
-   {
-    "sector": "유틸리티",
     "chg_pct": 0.03,
     "momentum": "→횡보"
    },
    {
     "sector": "헬스케어",
+    "chg_pct": 0.01,
+    "momentum": "→횡보"
+   },
+   {
+    "sector": "유틸리티",
     "chg_pct": 0.0,
     "momentum": "→횡보"
    },
@@ -1777,294 +1554,291 @@
    "id": 5
   },
   {
-   "title": "MU 8-K: 실적 발표",
-   "source": "SEC EDGAR (기업 공시)",
-   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
-   "published": "2026-12-17",
-   "snippet": "MU 공식 공시 항목: 2.02, 9.01",
-   "kind": "공시",
-   "tickers": [
-    "MU"
-   ],
+   "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
    "id": 6
   },
   {
-   "title": "S&P 500 logs weekly decline as broad-based sector weakness weighs",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687872-s-and-p-500-logs-weekly-decline-as-broad-based-sector-weakness-weighs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "",
+   "published": "2027-01-01",
+   "snippet": "“After we married, we both started saving for retirement.”",
    "id": 7
   },
   {
-   "title": "SpaceX rises as it gives update on its Grok 5 AI model",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687871-spacex-rises-as-it-gives-update-on-its-grok-5-ai-model?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "Dow Jones, S&P500 and Nasdaq 100: 2027 Forecast Favors Gains Despite Fed Hikes",
+   "source": "FXEmpire",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGpNSy1PVHZXWFZnbHJsN1Q4SkYtSlpnMUwtOExSSlFwZFJta3VqM1BrTGVvMmlEM09tcW1DbS10R0hITmRVYjh1ZjhQSFRxeWRGS1VSUkhNSGt6Sm43QUk1dHpvQWtLWlB0eUU0THFGOFZHQWR5cFctOHRHVEZNNFA5ZVl0dk94c3ExaFZjbVF6blk0c0ZtM2MwTGFFYW9kYzNUMDVzVnlhQy1TbXZXa2htMjVMNGJ5QUVYY2dGbFFYU083?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "",
    "id": 8
   },
   {
-   "title": "U.S. equities finish in the red on the last 2026 trading day",
+   "title": "‘Get ready for Monday’ as data point to New Year’s swings - Jim Bianco",
    "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687869-us-equities-finish-in-the-red-on-the-last-2026-trading-day?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "url": "https://seekingalpha.com/news/4687873-get-ready-for-monday-as-data-point-to-new-year-s-swings-jim-bianco?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "",
    "id": 9
   },
   {
-   "title": "SA analyst: Higher-for-longer rates set the stage for 2027",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687870-sa-analyst-higher-for-longer-rates-set-the-stage-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "",
+   "published": "2027-01-01",
+   "snippet": "January can be a good time for investors to get healthy discounts on quality stocks",
    "id": 10
   },
   {
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+   "published": "2027-01-01",
+   "snippet": "“She had unmonitored access to their entire estate but denied taking anything.”",
    "id": 11
   },
   {
-   "title": "Nvidia’s stock is having its worst year since 2022 — why analysts are betting on a big 2027 comeback",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "The chip maker has been weighed down by concerns over competition and a national security scandal, but Nvidia’s recent moves have given investors reason to be optimistic.",
+   "published": "2027-01-01",
+   "snippet": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "id": 12
   },
   {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
+   "source": "CryptoSlate",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNi1EdGJXSHNrOTMzb2lvWU5UU3F6RDltcC10Q2VKYkZxX2gzQjg3ZjFjU19nNG91OVlsTnNITFQwNk04aFNJbE9PM0tRVGhKWXZ6UlM0NGN2azdWNjd4S194bVlPYUF3cy1fblZIZlVXVTlIcnVicjUwdW83ZUI2eDNaQV9FTmtzT3MyX1BzSlkwVGZpYkw2ZGJkVkJRVW5rU2pDczRmaw?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 13
   },
   {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "published": "2027-01-01",
+   "snippet": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
    "id": 14
   },
   {
-   "title": "FDA drug approvals hit a record in 2026 despite internal turmoil",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "",
+   "published": "2027-01-01",
+   "snippet": "“This is a luxury problem, I know.”",
    "id": 15
   },
   {
-   "title": "Micron stock on track for first 9-day losing streak since 2015",
-   "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687867-micron-stock-on-track-for-first-9-day-losing-streak-since-2015?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "",
+   "published": "2027-01-01",
+   "snippet": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
    "id": 16
   },
   {
-   "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers",
+   "title": "Catalyst Watch: Jobs report, CES, and SCOTUS eyes prediction markets",
    "source": "Seeking Alpha",
-   "url": "https://seekingalpha.com/news/4687866-starcloud-backed-by-nvidia-gets-fcc-approval-for-orbital-data-centers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "url": "https://seekingalpha.com/news/4687624-catalyst-watch-jobs-report-ces-and-scotus-eyes-prediction-markets?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "",
    "id": 17
-  },
-  {
-   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "id": 18
-  },
-  {
-   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "id": 19
-  },
-  {
-   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-   "id": 20
-  },
-  {
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
-   "id": 21
-  },
-  {
-   "title": "How the stock market has been transformed heading into 2027",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Also in Weekend Reads: Areas with vibrant job markets and less expensive housing, and the Moneyist’s advice on how to worry less when you are retired.",
-   "id": 22
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "id": 23
-  },
-  {
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-   "id": 24
-  },
-  {
-   "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
-   "id": 25
   },
   {
    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "id": 18
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "“We’re both married, and over the decades we’ve raised children.”",
+   "id": 19
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "id": 20
+  },
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "id": 21
+  },
+  {
+   "title": "Aberdeen International appoints new CFO",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687954-aberdeen-international-appoints-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "",
+   "id": 22
+  },
+  {
+   "title": "Future Mineral appoints new CFO",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687950-future-mineral-apponts-new-cfo?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "",
+   "id": 23
+  },
+  {
+   "title": "Stocks are a cushion, not a spending spree, Fed economist finds",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687834-stocks-are-a-cushion-not-a-spending-spree-fed-economist-finds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "",
+   "id": 24
+  },
+  {
+   "title": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "",
+   "id": 25
+  },
+  {
+   "title": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
+   "kind": "뉴스",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 26
   },
   {
-   "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+   "title": "Geely Auto sets full-year sales target of 3.5M vehicles for FY 2027",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687949-geely-auto-sets-full-year-sales-target-of-35m-vehicles-for-fy-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Author of “The Shift Playbook” and others who have made the switch share their advice on this big move.",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 27
   },
   {
-   "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnlNTmxEMVFSTE9CYy1Gc1g4NXhOTDZZS2RHUTF4MWhqNTFtV0pLckxxaVlod0pkRzFNckpNRjZ6c1N3ZDlzSFA3NklGdlVhUHlyeWdaakxMNjlGNWlmWTF5M1U4WGlCM3hseDBpT3lXejNDREF0TFRNUWRPb0JIUHhLalhYWnM1MDhvSkpSNGt3MFlkNFRtS2xqRDFWTUIxam0tSmRMWlB1OWM4QXpIRUc4bUtPNFM0REE?oc=5",
+   "title": "AI safety law takes effect in New York",
+   "source": "Seeking Alpha",
+   "url": "https://seekingalpha.com/news/4687947-ai-safety-law-takes-effect-in-new-york?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "",
    "id": 28
   },
   {
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "title": "AI Race Drove $700B Capex, 17% Data-Center Power Jump",
+   "source": "shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjFiME1QdVlCeVJZdW5sc2FZeXBRYmd2TmRJWmhSYlVWRmRmWVdiRDlGOGc4a25qN3M3R3hha25pVkpfaDVVa0hXNTBaNHV6NEEwZmF1QjREMDFsRnlFZ1JUUURHYzRVT3V2VEV1LVpCZUVLRVVXTkJPVmpGOWlFVm9QVm96ZXVSaFIteXgxaTF3R01jVUlEMk5fb3VsUQ?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 29
   },
   {
-   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
+   "title": "S&P 500, Dow, Nasdaq Futures Power Ahead On Nvidia Outlook Beat — NVDA, TSLA, ANT In Focus",
+   "source": "Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeVBrOXh3MmltN0tMNzZ3TzhDOFJYVl9wSVl6QzJkcml4dWYzbmlhcG5FRjc3aHhmTTBieVRwNlR2dHZEZ3pBOXd0OW1qa1Qtd2RWamNxTk9tTnZBdFhpS0UtYUFUV2lIYzg5eXUydWVUTE1NU1ZIanNIM1M3QkdXV3ZvOGdPYUN6T2xjVENvdXIwcmljWVJaeTBPbVZaNklwdm80bkh4LW5QMVB2b2JZTE5qSlFXa3hMajFhVG9pX25IMUJOZEdDSGdXLXlxRkhRNU14Qm45Qk1BTERWVE5VV095N3hidDQ?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
+   "published": "2027-01-01",
    "snippet": "",
    "id": 30
   },
   {
-   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "published": "2027-01-01",
+   "snippet": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
    "id": 31
   },
   {
-   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "published": "2027-01-01",
+   "snippet": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
    "id": 32
   },
   {
-   "title": "What to know before giving personal AI agents access to your data or money",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+   "title": "Ohio minimum wage to increase on Jan. 1",
+   "source": "KTUL",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS2dfVVRaZlE5bkJKblN4NmZxdy1XZ3hXclVlUk1OX0xFWl9sTmc3Q3BvOEJBeC05VFNTVnBnc2xIOEN4NVZlb2F4cDBRNGVaR2lVelRXTDVpTHFNYVRkeXZRU1dfUW40VTB0UkswSHJZYnJSczZacTRTX2U2azI3Yll2bzBHVFAtMWZvMzdRcTF5c3ZhaHlIdm5DVml4LVU2d19ZWWJJN1VtalJSV2tOSDh4ckoyclExRVhPWUpTV2JnSjA0WlFFdjdyeV9qRmpoVnlXVHI5THE3LTZPZEl3WDJIaU45Ql9rSXM4eWtIYlBTVWdnSWx2Z09VMmg?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 33
   },
   {
-   "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+   "title": "Will Chinese tech giants keep going with their massive AI spending in 2027?",
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYkw2UnhzalRJWUcwNTF1MWM0TzJtWk1mT21jMXZLZGpxLTlhRjN1V1JpSV9iSWl5dzh0QXNvYXVVSlE4UVREejBpb3V1c1VobU1vZldzZFpBRWt1VnR3ZW5RQjdVMlZQMzhXMENSZFVXZm5kOHROSXRyT3RIeVJQSWxUMTNTcXdMbFE2SkM2SVoxajBPa1BlZUU0YkxiOS1mSHgtT0F0ZDZxaWZJZktTeXRBME9QTTlJRE9wVUluQ0RDSHFVRDh2V9IByAFBVV95cUxPMGp6X0RZdzhSTERveUtFTXVXQVo4dGh3UWE3S3pPRHp5WjhlYThEanJWMFBIcVZnRDE1Y29ZSWV3VlZnTGF5YUFmcVdfYkZTdDd6bFRKTlNTOHBhZGZrMk9YUUxsSnp4S0UtXzJJRFFiSjV1TWREUFBlX09IN3Jwem9YXzVQa3JvMHJaMi1NbUxGbmdpclRqSGVjNVlPSjJZNlItM0JTdzRkcndUV3RuTW5vbENDd09tbXVXX1dNZ0ota3AxOFVWQg?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "New Medicaid work requirements begin Jan. 1, and states are facing administrative challenges that could put eligible Americans' health coverage at risk.",
+   "published": "2027-01-01",
+   "snippet": "",
    "id": 34
   },
   {
-   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-   "id": 35
-  },
-  {
-   "title": "AI Trends to Watch in 2027: Agentic AI, Generative AI and a USD 700 Billion Infrastructure Buildout Drive a Market Heading to USD 4.2 Trillion by 2035",
-   "source": "Business Insider",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVHc3Yk41by1IV2tsWWl6TFVXUXZIVDNOTmNmdlRXNElVNXE3WmNaNXhHdVpBR1J2ZHEtOFQzZUVId0tFOXZ3cExaNFgtT1lfTzdBSkpqaFBpMGVETEF4SnBEQTkwVVdOTTVBcEYyTW51ZjlYemQ0bVV5czhLdEdnQno0ajhjaUtuLVVCVkhWcTF1WmQwUWhuRlo2M0ZOQlVDV2ppYkhhRm9OQ3ZDWjc1WXg2ckZvVVZFaFNqbjJUTWc3NUlSaTJyTUxlZ2U0TmFvZ3dQRWpWOWw2b0F6UFhkUk5oUDk2WUdFNVlmT00teTdOMmpsVDB1SzZTekFVZWtBZHJQQVBUb2NiN212MU5NWHRFVFJHQ2ZZWXlmSHVnWG5EU0xBZUhJMUtWbkREUGdEZlhrb0tnMldZMmVCYVNUbXFsb0w5SXB2RE1XWg?oc=5",
+   "title": "JBL Feb 2027 260.000 call (JBL270219C00260000) Stock Price, News, Quote & History",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03VTBSX3V1QmM4czVsMGpDUDJSdWFiYUdKd0FIY1NqdWUzdEk2MWEzRVpTaXBYRFZTWXBYQlVRbFB2UTZPMy1rdGV0Y0ZLUzR3eVB6a2ZjNmJPZ2VmcExpdXBnVzg?oc=5",
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "",
+   "id": 35
+  },
+  {
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
    "id": 36
   },
   {
-   "title": "Nike: Just buy it — for less, says Mike Khouw",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+   "title": "Stock Market Today: Stock Market News And Analysis",
+   "source": "Investor's Business Daily",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
    "kind": "뉴스",
    "published": "2026-12-31",
-   "snippet": "Mike Khouw thinks the worst might be over for Nike. Here's how he's playing it.",
+   "snippet": "",
    "id": 37
   },
   {
@@ -2077,13 +1851,175 @@
    "id": 38
   },
   {
+   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "id": 39
+  },
+  {
+   "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "id": 40
+  },
+  {
+   "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+   "id": 41
+  },
+  {
+   "title": "JBL Dec 2026 312.500 put (JBL261231P00312500) Stock Price, News, Quote & History",
+   "source": "Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ycDNhdWI3YmdOenU5d1lUbXgxWFM1ajRxc01nY3Z6ZWxLNnhGZW1ocElyc1ZPX1FuY1piRkpqNWhxUlVjMHdZZmxUeEhFUEdpdkxldzZPQ01sVVFPNHlKZV9aWjM?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 42
+  },
+  {
+   "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnlNTmxEMVFSTE9CYy1Gc1g4NXhOTDZZS2RHUTF4MWhqNTFtV0pLckxxaVlod0pkRzFNckpNRjZ6c1N3ZDlzSFA3NklGdlVhUHlyeWdaakxMNjlGNWlmWTF5M1U4WGlCM3hseDBpT3lXejNDREF0TFRNUWRPb0JIUHhLalhYWnM1MDhvSkpSNGt3MFlkNFRtS2xqRDFWTUIxam0tSmRMWlB1OWM4QXpIRUc4bUtPNFM0REE?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 43
+  },
+  {
+   "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+   "id": 44
+  },
+  {
+   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "id": 45
+  },
+  {
+   "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEhjN01XUmdPbnlxQUdjNzFhR2huYWJNUC1sajk4WEltZ1lpRGJibDdmU0cwdm1jcHVPRDFKVjY5a0Vib19JZVNuc1Ftb2ZxWkVhU0tyb2lDc21PZ2RhMC15WkNKZThsN1JaTUNHcERXcmlSU3g2dzkyS1Q2RzBmR0tVbUpUSXFHWjIxa050X0VXaV9YbGtnWDdVd1Z6SkRBLWQ2eS1JYk0yWFZqNWRIRTA0UkhPUUpjNnRLaU91c2VxMjFGeVp0b0M2eHIza0p6LWhVeA?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 46
+  },
+  {
+   "title": "What to Look Out for in Economic Data This Week (January 4-8)",
+   "source": "Kiplinger",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MeVNwMVVnVmhvRWo4b0N4WkhCRXQxTVRtb2ZmTWhCSmd4eERsN3Nfdllwejg0eG5ueFFCRUdPTzVUaXh4dEFZaWJqN3FFZnlFWTBlZ2ZvVkFFRzVScTR3TXRhZGl6MHp2RUF1clppVDRvR1lveC1FaXNCeXQ?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 47
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+   "id": 48
+  },
+  {
+   "title": "Energy investing outlook for 2027: Four themes to watch",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+   "id": 49
+  },
+  {
+   "title": "What to know before giving personal AI agents access to your data or money",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/personal-ai-agents-privacy-financial-risks.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Personal AI agents are making consumers' and workers' lives easier — even as AI experts raise red flags over privacy, errors and accountability.",
+   "id": 50
+  },
+  {
+   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
+   "id": 51
+  },
+  {
+   "title": "Oil-Gear Maker NOV Cuts Earnings Guidance as Iran War Hikes Costs and Snarls Deliveries",
+   "source": "EnergyNow.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkc4VE5VcFJuNzNERXo0bDRSdWJkMnQzcGJNUjdRdzM3bDdZYy1lRFppVWhNT0tsSnhmbnZGM2FXaEJtbzV5MlpwYUlqRFNVWnl0RE1lM1FGcEZCYlJ0WFJteS1ZZVM4SWkzY21tX09XOXBSWTNwMlhUWkhIZGdaM3lNZHVtNUhsbWxMcUdwdW5xblFoYXRWX0pSblZxbkVhVE4zVzBGRzhBUTRFaHVfNG1Wbk9UbG1zVUE?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 52
+  },
+  {
+   "title": "AI Trends to Watch in 2027: Agentic AI, Generative AI and a USD 700 Billion Infrastructure Buildout Drive a Market Heading to USD 4.2 Trillion by 2035",
+   "source": "Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOVHc3Yk41by1IV2tsWWl6TFVXUXZIVDNOTmNmdlRXNElVNXE3WmNaNXhHdVpBR1J2ZHEtOFQzZUVId0tFOXZ3cExaNFgtT1lfTzdBSkpqaFBpMGVETEF4SnBEQTkwVVdOTTVBcEYyTW51ZjlYemQ0bVV5czhLdEdnQno0ajhjaUtuLVVCVkhWcTF1WmQwUWhuRlo2M0ZOQlVDV2ppYkhhRm9OQ3ZDWjc1WXg2ckZvVVZFaFNqbjJUTWc3NUlSaTJyTUxlZ2U0TmFvZ3dQRWpWOWw2b0F6UFhkUk5oUDk2WUdFNVlmT00teTdOMmpsVDB1SzZTekFVZWtBZHJQQVBUb2NiN212MU5NWHRFVFJHQ2ZZWXlmSHVnWG5EU0xBZUhJMUtWbkREUGdEZlhrb0tnMldZMmVCYVNUbXFsb0w5SXB2RE1XWg?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 53
+  },
+  {
+   "title": "The stock market's easy-money era is over, and investors need a new game plan for 2027",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa2JwVnl3SWFKYUowUnFRUUEyYmc2VXJBNE9YWFNTaG5VSVNTb1g4UlhxOEFDTnRfa0Y1NG4zbXpGZ19rS2ZZWE1IbTNtQXh3NnZTVW93TlZqNlJaZEliV1o2YnJFLVpuT3V1c1J4aTVaMHdnYVBEQ29NOGw0b0JIVmNqUGZlYkhOS0I4VHpzQm9XM3hPYUdNR1N5Z1ZUeUZYN2hWNDE3eXRpVGR3Q09fQ0pNUGpKQWVpZDZ6RWpQUDU0bXdndmUxWnpZd05BRUw1VkFBVWZ2T0Q?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 54
+  },
+  {
+   "title": "Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGU0THZiVlZjRFlHdU91R19ncnRUcnRobWY1ZVJwRFIzanVvU0taa0hhTUJjemxCcEg0VW9mMzlnWFh0eXk5cU41eS1MeVpMeDFvbnRBNVhfclRTcWlkN3pGd2dULVdoV1pIbHpRYjdQQklZWm9vLXRmdVZPU0JrSF9aRmYxcHhjQjkwalNLdXBzZmM2X3VWTkcwTmRjQUkzTmdj?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 55
+  },
+  {
    "title": "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
    "source": "Nasdaq",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN3J3MzJSSy1nNUVhT2Z1TDJUUEUxOEZDMWdKMEd6QTRiZ3h6OTc3b2dqX18zcXVfaUFtcWJkYnhIV1NVRHFxMWpNcGlvdGVUb1F4akpzdDd6YjhjZFg4eWM3MWwzX2dSWHZkY1ctWENYbDlxbmtDTUpYa0RkdFdyeDBicHpuVjVHcUpscVFqQkZMNVNKdWJBdDZydnR2aGV1Q3FoWmlRNWJzSWM?oc=5",
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "",
-   "id": 39
+   "id": 56
+  },
+  {
+   "title": "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOemRqUWpIMHhHVjNBVVJ0QVViRm5qWEJKWnBCWDZGNWdNRGhHVnQ2Snp2T2hpS3ZTLWoyVS03eUNjZGM2YnV6V05lcm1icm5RZ1ZnT2hBUXVkU0tDZ1VYTVYxekFzV1N1LXZ3MU5GZnBwbU5pdnVqcVhUVXUxS1ZucjlxVFpkLXpJSzktei1Ha1pZUF9PN0prc19IOWJGVmt4QnJuU1NlY0NyOXNtQWZCSlVnNTjSAboBQVVfeXFMTmlqX2NPWnU3TlNWOUU0MlkzR2FmUzZ4eGo2VDFJSXljSnRvTFhlSnJQUUl4aVdEdjM1NEtyclVFa1dCZS1YTXFGcTNpWDZnYmFjRl9wc3Y5bU1fejNPcGpIZGhudDhTY3RGRlBEdU1ZcWRYeWh3Q2toUUNCQ0ZrM2FLRjJWcFl0a0FOUUJyN1hWM2pTcGFNUEQ5b0hXLXNFcHNUdF9LZHFuTnNqYk5NOGJoTWpmY050Tlln?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-31",
+   "snippet": "",
+   "id": 57
   },
   {
    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
@@ -2092,16 +2028,7 @@
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
-   "id": 40
-  },
-  {
-   "title": "Is the Stock Market Open Today? Here Are the Trading Hours for New Year’s Eve and New Year’s Day.",
-   "source": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2tJa2NFT095ZVR1VHJJM3RpRmtrWlBKMnYyWUp1amtYMUcxdVNDV3R6aHJiaWhfaWYwSjhiMmczX3gycUpnSWZqSldLN3NHVlJGOVB3WXp6dnEtNFlzLTZsdTdXT1JITmNIamJwMGRXT1dTVWJneGw1V2Zxb2JSalZtUUtXQU01NUhFd0tkRlA4N1pzOTlwTXhKM0lCVTZyUVVxZjRka1J2RF9TUWhSSl9EYjR2RWhjTVpxSHJSdHFCWENveVQw?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-31",
-   "snippet": "",
-   "id": 41
+   "id": 58
   },
   {
    "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
@@ -2110,7 +2037,7 @@
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-   "id": 42
+   "id": 59
   },
   {
    "title": "China's factory activity contracts for a third straight month",
@@ -2119,7 +2046,7 @@
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
-   "id": 43
+   "id": 60
   },
   {
    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
@@ -2128,7 +2055,7 @@
    "kind": "뉴스",
    "published": "2026-12-31",
    "snippet": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
-   "id": 44
+   "id": 61
   },
   {
    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -2137,7 +2064,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
-   "id": 45
+   "id": 62
   },
   {
    "title": "JBL Dec 2026 317.500 call (JBL261231C00317500) Stock Price, News, Quote & History",
@@ -2146,7 +2073,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "",
-   "id": 46
+   "id": 63
   },
   {
    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
@@ -2155,7 +2082,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-   "id": 47
+   "id": 64
   },
   {
    "title": "The Stock Market Is Flashing a Warning Sign. Here's What History Says Investors Should Do Now.",
@@ -2164,7 +2091,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "",
-   "id": 48
+   "id": 65
   },
   {
    "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
@@ -2173,7 +2100,16 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "",
-   "id": 49
+   "id": 66
+  },
+  {
+   "title": "Learn Why The Bull Case For Palantir Stock Could Change Following Guidance Raise",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMWc2YmlrUmpfa04zSzZ4UFpET2FYMW9OSEFvcEZMZko4bXQwRENRU094QWxibmJCTmxSbjFZeTlmeTAza2hZM0tQeVpIYURBOHRYckdfQU9CdXRHR3p4MzhhX25QWnhHNTdCRjhRRzJzN0hfd0hWUm1VcktGWVF4RS1lajJvUkNIUjFhX21HckxXSEtCb1Y4ag?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-30",
+   "snippet": "",
+   "id": 67
   },
   {
    "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
@@ -2182,16 +2118,25 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "",
-   "id": 50
+   "id": 68
   },
   {
-   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "title": "Prediction market traders are split on rate outlook for 2027",
    "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3NvVFQxeTFNTGYtMzBnMUJIN3c1S2Y0Z1hvQkg3aGpRcHpITVVZTktaVjQ5OG5IREZCSnU1QlE3MHlKMEFXb3JtMGdiOWprMHNOUmZZSzNhRTNRVWlFM0M2NDhUYmdqN2RROGdmclU2NDhIdnM5TXhBRk0wUFZQN3AzRFRuWlJyVXNrRGdidkdqRnZUQlY5ZkJWeUtid9IBowFBVV95cUxNLXAtSzJUQy1DbEdVSVNuNnQzZ3FlVllvSDhzcUMwZjJYNUtPa094MldSZkdkeDZHQ0xUdjVBd3FNZUFvQ1NwbHFVbEM2M0t6VC1KLVhFaXFyaHNvN0N4NDd2RkRJdGdVU0FhX255NllNODVvcXdFS1FhbndsNi1QZUFGUm9pZjVMX3hVMzY1UWwtbE5GNkNMREoxZWk1UlhNcnhz?oc=5",
    "kind": "뉴스",
    "published": "2026-12-30",
-   "snippet": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "id": 51
+   "snippet": "",
+   "id": 69
+  },
+  {
+   "title": "US Inflation Holds at 3.4%: Will Bitcoin Dodge a September Fed Hike?",
+   "source": "BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16eWtoNnJPQzlPRkJWRXpLaW45NWFFaEM0UnVTVW9RMjc0cnp4b2NvcW9DdXNpTjd1MXNUQ2NPRFo1bVpqaUo2RW1odVF0bXJIdFZBNVNMRjU0ODNTOHptZGFfWGNhVmVUNFE?oc=5",
+   "kind": "뉴스",
+   "published": "2026-12-30",
+   "snippet": "",
+   "id": 70
   },
   {
    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
@@ -2200,7 +2145,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "id": 52
+   "id": 71
   },
   {
    "title": "JBL Jan 2027 360.000 call (JBL270122C00360000) Stock Price, News, Quote & History",
@@ -2209,16 +2154,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "",
-   "id": 53
-  },
-  {
-   "title": "JBL Jan 2027 150.000 put (JBL270122P00150000) Stock Price, News, Quote & History",
-   "source": "Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WR21LUVN1RjVpdTJKUF94Uk5MVEU1SE9uY0FlY0YydWIyQVBYdXZ4cWFJcGs3S2tyRkk2b0dSd0VzYjVsOVUtZk9fbTRmWGhLNDhlXzVRRG1nbFBEWkJ6Umo1RGw?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 54
+   "id": 72
   },
   {
    "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -2227,16 +2163,7 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
-   "id": 55
-  },
-  {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-   "id": 56
+   "id": 73
   },
   {
    "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
@@ -2245,178 +2172,16 @@
    "kind": "뉴스",
    "published": "2026-12-30",
    "snippet": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "id": 57
-  },
-  {
-   "title": "Intercontinental Exchange plans to offer futures on jobs, inflation data (ICE)",
-   "source": "Seeking Alpha",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbUFzNE5ONC1ZX09LVHZCaFAwd3BhQ0w3dzMyOFdmNDc2TUVHOV85aDBUTWp6WTdTY1dTQTYwU3U2eU5MaWx3a09vZ2VVR21QQWlmOUY3OXhSTE1xV0ZVVG56OVFlOUpHSm5QN1U4eEhrbGhuaWViOTVWZWJIVVJCUWphNVlMeEQxYWFmY0J0LW1sUF8xV24zZkZqZXlPeWZ2UllkYkpZdnpIM2t2eFE?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 58
-  },
-  {
-   "title": "Intercontinental Exchange plans futures on U.S. jobs and inflation data to rival Kalshi",
-   "source": "Quartz",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkN1pidk13M1VuVWdaYU5vbDI3SUdJV2U2bnJTTmlnOUQ0RXZDdUJaeE5henA4SmloUkZWOWZmLUVHeE1WVXVoRWVGSnpvVkh6YlRJR2VNN0dzZVBlalc1ZlZiTU1SdUJCWXVNRA?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 59
-  },
-  {
-   "title": "ICE Futures May Soon Be Used to Bet on Jobs, Inflation Data",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGl0WHltN2pZbHZRUFJENlFYX2FhM1BnQ2YzYjV0cHlEcE9HNzNsb0JVUF9NOG0wSEZPSXFoWW1YXzdwcEM3bEswbUtud1U0eDhGSjBPMEZkdlNzalJ0UVhsVnVCMElCS3lmMmxtNnl5a3RxVkI2UFNpakNqMjgyaXBUc3ZxRGl3OGxkNV9RTHEtc2pQZ1ZxNTM0WW5Ka0NrSVVpSmlUTlJPMGpVeWRyX1p2U2NFTks2MlNqbmJSVFBFQjRh?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 60
-  },
-  {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "id": 61
-  },
-  {
-   "title": "Which stock markets did best in 2026?",
-   "source": "The Economist",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlBqdmJtcDhrUVdRZHdCa1JYY1dHcm1vVldlY0MtdmI5cUxkQ1MzMzNoV2ZCUlF5NGk1MnFmY2NBbjRtM3VRbTZrNUhlbHdZTXcxUzRZZlRoclVuazg4dlZtREtfUEpaX3hDMDYyTS00a18zbDNmMExyN2NaSEYtTUFKQkVDaUg1aG1RWFNoSEVPaGZRYUd4SThKSQ?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 62
-  },
-  {
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "source": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "id": 63
-  },
-  {
-   "title": "US Stock Market Today: S&P 500 Futures Nudge Higher On AI Export And PCE Test",
-   "source": "Webull",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vLVQyRjAxX19fVUxvSE4wbzZkbldoWXo4NktyVExBbllzRE9uU2k3Q0o0WklXRVNUNG10cmpabS1GYllCUnZBaFVpU1pNc2VxSEFzOXV4dG4?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-30",
-   "snippet": "",
-   "id": 64
-  },
-  {
-   "title": "JBL Jan 2027 195.000 call (JBL270129C00195000) Stock Price, News, Quote & History",
-   "source": "Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VWjlHVmlqZ3RoM2R4cnN0Q2dubDFHZl9jRXFkNGVmOXlCbVJ1WE5MRktINndVc3dVbjE2N1BmTXlBd015bkVnT2FSVjJXMVFrRDN4Uk9iaURiN3V4eFZ1Y3pPeF8?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 65
-  },
-  {
-   "title": "Oil-Gear Maker NOV Cuts Earnings Guidance as Iran War Hikes Costs and Snarls Deliveries",
-   "source": "EnergyNow.com",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkc4VE5VcFJuNzNERXo0bDRSdWJkMnQzcGJNUjdRdzM3bDdZYy1lRFppVWhNT0tsSnhmbnZGM2FXaEJtbzV5MlpwYUlqRFNVWnl0RE1lM1FGcEZCYlJ0WFJteS1ZZVM4SWkzY21tX09XOXBSWTNwMlhUWkhIZGdaM3lNZHVtNUhsbWxMcUdwdW5xblFoYXRWX0pSblZxbkVhVE4zVzBGRzhBUTRFaHVfNG1Wbk9UbG1zVUE?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 66
-  },
-  {
-   "title": "AI data center construction offsets housing’s spending decline, ResiClub finds",
-   "source": "Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWnhZU2ZqbGtwaTZ5OFZ6aGgzRDJvVkNkQnpoQXVXZVZNTGRieFI1TlBJSS1MVXNDXzlEdk5KRS1JNDJUMkQ2a3NEUE1oX2VNNUZPS1p5Xy1iTHUtSFF3RHM2a1ZtYXphdjlxckhsRnAzUU5ndHRFWl9oMzFfcXp3U2ZaSGR2OGZtVkFqOXpNeXJlZWZwUW5ZLWtqN2wtOVBjVlQyODAzUUdKclc3ZzVOVA?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 67
-  },
-  {
-   "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 68
-  },
-  {
-   "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-   "source": "CBS News",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 69
-  },
-  {
-   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "source": "Federal Reserve",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
-   "id": 70
-  },
-  {
-   "title": "Will the stock market crash at last in 2027?",
-   "source": "The Economist",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 71
-  },
-  {
-   "title": "S&P 500 and Nasdaq-100: Tech Weakness Tests Stock Market Buyers",
-   "source": "FXEmpire",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDNlYXFIZDBXMEtSak1vNVkyV0dzbnF1Q3pMM0JpcjRsMGR4cFJDaE0welk1OFA4eUhuUGhOcWVzbHlBNmFjcDcwbi11VUgtbmFNcVlBamZ1elUyVHY5RVlpY25lckY1WEtVbkMyb3FkUURuLXJMYU1JbE5Oa1VTdkg1SWtjdTVWb0tWbjREYkJDOV9hVjRCd3B0XzRxekd4dlVVQ3Q4LVpGcDdKQmRnR0x3?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 72
-  },
-  {
-   "title": "Prediction: The Fed Will Raise Interest Rates Again in 2027. Here's What History Says Investors Should Do Right Now.",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjBUZzZHY1haQTBrWUN1Z04zZUo0aVItTkdVSGJRZXF2c3UzcW5xbGM4U3pObjZlZGlQMHI5VFVOWHRUVDVhX3F0a1BqR3dGckhEb1VYc1piRFFiSkFwLUg0UjJyNUxXSHFkSFdrdzh0b05ldk1lbFFtZVgybDd0eVNOS3p6dGF0cklEOWdFaVlkaWJNeVdMem5QWHJaUUVQeGIxcDE1WWNvRDBoNWVQajBnUDhSMl96?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 73
-  },
-  {
-   "title": "Beyond Fed Expectations: What Drives Treasury Yields?",
-   "source": "Federal Reserve Bank of St. Louis",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVEw0N2hINWc4OUlBbDN5TU9DdlpHZl9OdHdjekNDZjBNRzZNRHhDVUd0cHJlbk1nZEJhU01weUdTb3lKMldWRHp1Q1RuU2x6aTQzb3NyRjQ0cEFCX3pjbmtLYTV6SEQ1Y3h5MkZNSVVNb0Y3eDNZRlh4X2VNamppeTd2V24?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
    "id": 74
   },
   {
-   "title": "Equities end lower as AI worries, rising yields stir caution",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "title": "Intercontinental Exchange plans to offer futures on jobs, inflation data",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOamxHN2pYdWdiaTlrNmQtdGxpN0o5c3VBZnltd0dyc2M3bXZ6N29sUVdreWxhZDJxZXpVcXE3NS1WTElHMFlHRUdOT1FpNEwwT1ZYdzk2VmtONTBPSGdZb3ZHVEtCWTMzdzFrWjNxcnhqMkRua3ZhbVZzUnFseWotangtS0ZTVjl5bHVJaFBySzJyRGZsZGVKZ0dqZ21HdGdYcGJlUGxWRkdIWHNrbmxRcE1jZFJsOWhNMzRSTU8wU18zTnBWLWtaSEZmdHIwaGs?oc=5",
    "kind": "뉴스",
-   "published": "2026-12-29",
+   "published": "2026-12-30",
    "snippet": "",
    "id": 75
-  },
-  {
-   "title": "Stock Market News for Dec 29, 2026",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbHNnSXEyN1JYUjhHNjZtaGhmWHh4Rkk1Mkw3Nm0tYTR6UUpsNndCaEo4c0RsSmVuWUozYm41cGZwZ0dFRUtCWFh2QWxGRWJ1aWF3TmRMLVFNbUZIaWx2N2prRlA0U1pFdkRvMDViOV8yR09YbzN5UmduSzlZZjVMQ21pRW4tUTk5b3N3TXVLRzVtV3c?oc=5",
-   "kind": "뉴스",
-   "published": "2026-12-29",
-   "snippet": "",
-   "id": 76
   }
  ],
  "snaps": {
@@ -2432,17 +2197,17 @@
    "price": 134.85,
    "eps_next_fy": 16.64063
   },
-  "MU": {
-   "name": "Micron Technology, Inc.",
-   "sector": "Technology",
-   "price": 680.03,
-   "eps_next_fy": 207.57639
-  },
   "NTAP": {
    "name": "NetApp, Inc.",
    "sector": "Technology",
    "price": 202.35,
    "eps_next_fy": 12.62279
+  },
+  "MU": {
+   "name": "Micron Technology, Inc.",
+   "sector": "Technology",
+   "price": 680.03,
+   "eps_next_fy": 208.03116
   },
   "FIX": {
    "name": "Comfort Systems USA, Inc.",
@@ -2466,7 +2231,7 @@
    "name": "CrowdStrike Holdings, Inc.",
    "sector": "Technology",
    "price": 269.57,
-   "eps_next_fy": 1.6597
+   "eps_next_fy": 1.66007
   },
   "NUE": {
    "name": "Nucor Corporation",
@@ -2484,423 +2249,368 @@
    "name": "Circle Internet Group, Inc.",
    "sector": "Financial Services",
    "price": 43.89,
-   "eps_next_fy": 1.23173
+   "eps_next_fy": 1.24013
   }
  },
  "scores": {
   "JBL": {
    "score": 70.8,
    "quality": 51,
-   "health": 61,
+   "health": 60,
    "value": 67,
    "revisions": 97,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 3.9,
-   "fcf_yield_pct": 5.1,
+   "fcf_margin_pct": 3.7,
+   "fcf_yield_pct": 4.99,
    "net_debt_ebitda": 0.94,
    "parts": {
     "quality": {
      "gross": 0.0579,
      "op": 0.0811,
      "roe": 0.9566,
-     "fcf_margin": 0.2095435684647303,
+     "fcf_margin": 0.205,
      "rev_growth": 0.9266,
      "eps_growth": 0.8496
     },
     "health": {
      "net_debt": 0.6488,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.8043,
-     "fcf_yield": 0.7065217391304348,
+     "fcf_yield": 0.7065,
      "peg": 0.5
     },
     "revisions": 0.9715
-   },
-   "score_before": 70.8,
-   "rescored": {
-    "fcf_margin": 0.039,
-    "fcf_yield": 0.051
    }
   },
   "NVDA": {
-   "score": 75.0,
-   "quality": 96,
+   "score": 73.0,
+   "quality": 93,
    "health": 71,
-   "value": 69,
+   "value": 64,
    "revisions": 65,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 41.1,
-   "fcf_yield_pct": 4.4,
+   "fcf_margin_pct": 21.4,
+   "fcf_yield_pct": 2.39,
    "net_debt_ebitda": -0.16,
    "parts": {
     "quality": {
      "gross": 0.8745,
      "op": 0.9826,
      "roe": 0.9793,
-     "fcf_margin": 0.9522821576763485,
+     "fcf_margin": 0.7743,
      "rev_growth": 0.9788,
      "eps_growth": 0.9629
     },
     "health": {
      "net_debt": 0.8595,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.9239,
-     "fcf_yield": 0.6521739130434783,
+     "fcf_yield": 0.5,
      "peg": 0.5
     },
-    "revisions": 0.6522
-   },
-   "score_before": 72.9,
-   "rescored": {
-    "fcf_margin": 0.41100000000000003,
-    "fcf_yield": 0.044000000000000004
-   }
-  },
-  "MU": {
-   "score": 79.3,
-   "quality": 93,
-   "health": 73,
-   "value": 82,
-   "revisions": 69,
-   "eligible": true,
-   "turnaround": false,
-   "fcf_margin_pct": 51.8,
-   "fcf_yield_pct": 12.3,
-   "net_debt_ebitda": -0.45,
-   "parts": {
-    "quality": {
-     "gross": 0.944,
-     "op": 1.0,
-     "roe": 0.9793,
-     "fcf_margin": 0.979253112033195,
-     "rev_growth": 0.9961,
-     "eps_growth": 0.7051
-    },
-    "health": {
-     "net_debt": 0.9008,
-     "fcf_positive": 1.0
-    },
-    "value": {
-     "fwd_pe": 0.9891,
-     "fcf_yield": 0.9782608695652174,
-     "peg": 0.5
-    },
-    "revisions": 0.6928
-   },
-   "score_before": 77.3,
-   "rescored": {
-    "fcf_margin": 0.518,
-    "fcf_yield": 0.12300000000000001
+    "revisions": 0.6528
    }
   },
   "NTAP": {
-   "score": 77.2,
-   "quality": 79,
+   "score": 75.4,
+   "quality": 77,
    "health": 73,
-   "value": 57,
+   "value": 53,
    "revisions": 95,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 24.0,
-   "fcf_yield_pct": 5.0,
+   "fcf_margin_pct": 16.3,
+   "fcf_yield_pct": 3.29,
    "net_debt_ebitda": -0.39,
    "parts": {
     "quality": {
      "gross": 0.8108,
      "op": 0.6757,
      "roe": 0.9793,
-     "fcf_margin": 0.8143153526970954,
+     "fcf_margin": 0.6625,
      "rev_growth": 0.8813,
      "eps_growth": 0.5938
     },
     "health": {
      "net_debt": 0.8926,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.5109,
-     "fcf_yield": 0.7065217391304348,
+     "fcf_yield": 0.5652,
      "peg": 0.5
     },
     "revisions": 0.9521
-   },
-   "score_before": 75.4,
-   "rescored": {
-    "fcf_margin": 0.24,
-    "fcf_yield": 0.05
+   }
+  },
+  "MU": {
+   "score": 74.4,
+   "quality": 91,
+   "health": 73,
+   "value": 76,
+   "revisions": 60,
+   "eligible": true,
+   "turnaround": false,
+   "fcf_margin_pct": 25.8,
+   "fcf_yield_pct": 6.16,
+   "net_debt_ebitda": -0.45,
+   "parts": {
+    "quality": {
+     "gross": 0.944,
+     "op": 1.0,
+     "roe": 0.9793,
+     "fcf_margin": 0.8323,
+     "rev_growth": 0.9961,
+     "eps_growth": 0.709
+    },
+    "health": {
+     "net_debt": 0.9008,
+     "fcf_positive": 0.5611
+    },
+    "value": {
+     "fwd_pe": 0.9891,
+     "fcf_yield": 0.8043,
+     "peg": 0.5
+    },
+    "revisions": 0.5985
    }
   },
   "FIX": {
-   "score": 75.2,
-   "quality": 68,
+   "score": 74.4,
+   "quality": 67,
    "health": 74,
-   "value": 70,
+   "value": 68,
    "revisions": 86,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 19.5,
-   "fcf_yield_pct": 6.1,
+   "fcf_margin_pct": 17.0,
+   "fcf_yield_pct": 5.27,
    "net_debt_ebitda": -0.81,
    "parts": {
     "quality": {
      "gross": 0.1988,
      "op": 0.3996,
      "roe": 0.8967,
-     "fcf_margin": 0.7427385892116183,
+     "fcf_margin": 0.6791,
      "rev_growth": 0.9363,
      "eps_growth": 0.8926
     },
     "health": {
      "net_debt": 0.9236,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.7125,
-     "fcf_yield": 0.8831168831168831,
+     "fcf_yield": 0.8182,
      "peg": 0.5
     },
     "revisions": 0.8636
-   },
-   "score_before": 74.4,
-   "rescored": {
-    "fcf_margin": 0.195,
-    "fcf_yield": 0.061
    }
   },
   "APP": {
-   "score": 70.1,
+   "score": 69.3,
    "quality": 95,
    "health": 69,
-   "value": 37,
+   "value": 34,
    "revisions": 77,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 64.1,
-   "fcf_yield_pct": 3.0,
+   "fcf_margin_pct": 48.9,
+   "fcf_yield_pct": 2.28,
    "net_debt_ebitda": 0.06,
    "parts": {
     "quality": {
      "gross": 0.9614,
      "op": 0.9981,
      "roe": 0.9793,
-     "fcf_margin": 0.9937759336099585,
+     "fcf_margin": 0.9752,
      "rev_growth": 0.945,
      "eps_growth": 0.8398
     },
     "health": {
      "net_debt": 0.8285,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.1818,
-     "fcf_yield": 0.43478260869565216,
+     "fcf_yield": 0.3478,
      "peg": 0.5
     },
     "revisions": 0.7702
-   },
-   "score_before": 69.3,
-   "rescored": {
-    "fcf_margin": 0.6409999999999999,
-    "fcf_yield": 0.03
    }
   },
   "VRT": {
-   "score": 73.0,
+   "score": 72.9,
    "quality": 74,
    "health": 71,
    "value": 63,
    "revisions": 82,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 23.9,
-   "fcf_yield_pct": 4.3,
+   "fcf_margin_pct": 22.6,
+   "fcf_yield_pct": 4.37,
    "net_debt_ebitda": -0.11,
    "parts": {
     "quality": {
      "gross": 0.3649,
      "op": 0.5425,
      "roe": 0.8595,
-     "fcf_margin": 0.8132780082987552,
+     "fcf_margin": 0.793,
      "rev_growth": 0.9575,
      "eps_growth": 0.9102
     },
     "health": {
      "net_debt": 0.8533,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.6625,
-     "fcf_yield": 0.7142857142857143,
+     "fcf_yield": 0.7273,
      "peg": 0.5
     },
-    "revisions": 0.8215
-   },
-   "score_before": 73.0,
-   "rescored": {
-    "fcf_margin": 0.239,
-    "fcf_yield": 0.043
+    "revisions": 0.8202
    }
   },
   "CRWD": {
-   "score": 61.5,
-   "quality": 59,
+   "score": 61.8,
+   "quality": 60,
    "health": 78,
    "value": 22,
-   "revisions": 85,
+   "revisions": 86,
    "eligible": true,
    "turnaround": true,
-   "fcf_margin_pct": 29.5,
-   "fcf_yield_pct": 0.64,
+   "fcf_margin_pct": 36.2,
+   "fcf_yield_pct": 0.75,
    "net_debt_ebitda": -23.68,
    "parts": {
     "quality": {
      "gross": 0.8803,
      "op": 0.0116,
      "roe": 0.0744,
-     "fcf_margin": 0.8755186721991701,
+     "fcf_margin": 0.9296,
      "rev_growth": 0.8407,
      "eps_growth": 0.8711
     },
     "health": {
      "net_debt": 1.0,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.0109,
-     "fcf_yield": 0.14130434782608695,
+     "fcf_yield": 0.1522,
      "peg": 0.5
     },
-    "revisions": 0.8538
-   },
-   "score_before": 61.8,
-   "rescored": {
-    "fcf_margin": 0.295,
-    "fcf_yield": 0.0064
+    "revisions": 0.8551
    }
   },
   "NUE": {
-   "score": 70.0,
-   "quality": 48,
+   "score": 68.3,
+   "quality": 47,
    "health": 65,
-   "value": 64,
+   "value": 59,
    "revisions": 96,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 6.8,
-   "fcf_yield_pct": 4.3,
+   "fcf_margin_pct": 4.0,
+   "fcf_yield_pct": 2.52,
    "net_debt_ebitda": 0.52,
    "parts": {
     "quality": {
      "gross": 0.112,
      "op": 0.2761,
      "roe": 0.5103,
-     "fcf_margin": 0.3132780082987552,
+     "fcf_margin": 0.2174,
      "rev_growth": 0.862,
      "eps_growth": 0.834
     },
     "health": {
      "net_debt": 0.7459,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.7895,
-     "fcf_yield": 0.631578947368421,
+     "fcf_yield": 0.4737,
      "peg": 0.5
     },
     "revisions": 0.9618
-   },
-   "score_before": 68.3,
-   "rescored": {
-    "fcf_margin": 0.068,
-    "fcf_yield": 0.043
    }
   },
   "MSTR": {
-   "score": 51.3,
-   "quality": 33,
+   "score": 50.9,
+   "quality": 31,
    "health": 28,
-   "value": 51,
+   "value": 50,
    "revisions": 83,
    "eligible": true,
    "turnaround": true,
-   "fcf_margin_pct": -5.7,
-   "fcf_yield_pct": -0.1,
+   "fcf_margin_pct": -654.5,
+   "fcf_yield_pct": -11.48,
    "net_debt_ebitda": null,
    "parts": {
     "quality": {
      "gross": 0.7973,
      "op": 0.0019,
      "roe": 0.0124,
-     "fcf_margin": 0.08713692946058091,
+     "fcf_margin": 0.0041,
      "rev_growth": 0.084,
      "eps_growth": 0.9824
     },
     "health": {
      "net_debt": 0.5,
-     "fcf_positive": 0.0
+     "fcf_positive": 0.0611
     },
     "value": {
      "fwd_pe": 0.9674,
-     "fcf_yield": 0.05434782608695652,
+     "fcf_yield": 0.0435,
      "peg": 0.5
     },
     "revisions": 0.8285
-   },
-   "score_before": 50.9,
-   "rescored": {
-    "fcf_margin": -0.057,
-    "fcf_yield": -0.001
    }
   },
   "CRCL": {
-   "score": 38.5,
-   "quality": 40,
+   "score": 33.9,
+   "quality": 33,
    "health": 78,
-   "value": 34,
+   "value": 22,
    "revisions": 15,
    "eligible": true,
    "turnaround": false,
-   "fcf_margin_pct": 22.1,
-   "fcf_yield_pct": 5.9,
+   "fcf_margin_pct": 8.6,
+   "fcf_yield_pct": 2.32,
    "net_debt_ebitda": -4.68,
    "parts": {
     "quality": {
      "gross": 0.2104,
      "op": 0.2162,
      "roe": 0.3967,
-     "fcf_margin": 0.7883817427385892,
+     "fcf_margin": 0.4017,
      "rev_growth": 0.721,
      "eps_growth": 0.0625
     },
     "health": {
      "net_debt": 0.9897,
-     "fcf_positive": 1.0
+     "fcf_positive": 0.5611
     },
     "value": {
      "fwd_pe": 0.0411,
-     "fcf_yield": 0.4772727272727273,
+     "fcf_yield": 0.1136,
      "peg": 0.5
     },
-    "revisions": 0.1493
-   },
-   "score_before": 33.8,
-   "rescored": {
-    "fcf_margin": 0.221,
-    "fcf_yield": 0.059000000000000004
+    "revisions": 0.1526
    }
   }
  },
  "next_earnings": {
   "JBL": "2027-03-17",
   "NVDA": "2027-02-24",
-  "MU": "2027-03-24",
   "NTAP": "2027-03-04",
+  "MU": "2027-03-24",
   "FIX": "2027-02-18",
   "APP": "2027-02-10",
   "VRT": "2027-02-10",
@@ -2910,8 +2620,8 @@
   "CRCL": "2027-02-24"
  },
  "signals": {
-  "built_at_kst": "2027-01-01 06:14",
-  "week": "2027-01-01",
+  "built_at_kst": "2027-01-02 06:14",
+  "week": "2027-01-02",
   "universe_size": 519,
   "m1": {
    "investors": [
@@ -3635,47 +3345,31 @@
       0.0,
       0.34,
       1.51,
-      2.69,
-      3.23
+      2.56,
+      2.69
      ]
     },
     {
      "sector": "Industrials",
      "sector_kr": "산업재",
      "stocks": 80,
-     "eps_revision_pct_30d": 0.04,
+     "eps_revision_pct_30d": 0.03,
      "eps_revision_pct_7d": 0.0,
      "upgrade_ratio": 0.66,
      "momentum": "→횡보",
      "sparkline": [
       0.0,
-      0.09,
+      0.06,
       0.75,
-      0.8,
+      0.95,
       0.98
-     ]
-    },
-    {
-     "sector": "Utilities",
-     "sector_kr": "유틸리티",
-     "stocks": 30,
-     "eps_revision_pct_30d": 0.03,
-     "eps_revision_pct_7d": 0.0,
-     "upgrade_ratio": 0.67,
-     "momentum": "→횡보",
-     "sparkline": [
-      0.0,
-      -0.04,
-      0.03,
-      0.09,
-      0.08
      ]
     },
     {
      "sector": "Healthcare",
      "sector_kr": "헬스케어",
      "stocks": 60,
-     "eps_revision_pct_30d": 0.0,
+     "eps_revision_pct_30d": 0.01,
      "eps_revision_pct_7d": 0.0,
      "upgrade_ratio": 0.64,
      "momentum": "→횡보",
@@ -3688,6 +3382,22 @@
      ]
     },
     {
+     "sector": "Utilities",
+     "sector_kr": "유틸리티",
+     "stocks": 30,
+     "eps_revision_pct_30d": 0.0,
+     "eps_revision_pct_7d": 0.0,
+     "upgrade_ratio": 0.67,
+     "momentum": "→횡보",
+     "sparkline": [
+      0.0,
+      -0.04,
+      0.03,
+      0.09,
+      0.08
+     ]
+    },
+    {
      "sector": "Consumer Cyclical",
      "sector_kr": "경기소비재",
      "stocks": 57,
@@ -3697,7 +3407,7 @@
      "momentum": "→횡보",
      "sparkline": [
       0.0,
-      -0.06,
+      -0.12,
       -1.01,
       -1.29,
       -1.28
@@ -3713,7 +3423,7 @@
      "momentum": "→횡보",
      "sparkline": [
       0.0,
-      -0.04,
+      -0.07,
       0.26,
       0.69,
       0.15
@@ -3724,15 +3434,15 @@
      "sector_kr": "필수소비재",
      "stocks": 32,
      "eps_revision_pct_30d": -0.09,
-     "eps_revision_pct_7d": -0.01,
+     "eps_revision_pct_7d": -0.0,
      "upgrade_ratio": 0.58,
      "momentum": "→횡보",
      "sparkline": [
       0.0,
-      -0.14,
       -0.12,
-      -0.15,
-      -0.33
+      -0.1,
+      -0.22,
+      -0.23
      ]
     },
     {
@@ -3747,7 +3457,7 @@
       0.0,
       0.05,
       0.14,
-      0.2,
+      0.32,
       0.12
      ]
     },
@@ -4058,10 +3768,10 @@
      "market_cap_b": 38.4,
      "turnaround_quarter": "이번 분기 흑자 예상",
      "trailing_eps": -1.29,
-     "consensus_eps": 10.44,
+     "consensus_eps": 10.52,
      "analyst_count": 29,
      "current_price": 204.85,
-     "projected_pe": 19.6,
+     "projected_pe": 19.5,
      "sig_proj_pe": "yellow",
      "recent_eps": [
       -0.18,
@@ -4139,7 +3849,7 @@
    ]
   },
   "m5": {
-   "period": "2026-12-17 ~ 2026-12-31",
+   "period": "2026-12-18 ~ 2027-01-01",
    "buy": [
     {
      "ticker": "DAL",
@@ -4189,18 +3899,6 @@
      "signal_type": "bearish"
     },
     {
-     "ticker": "ANET",
-     "insider_name": "BECHTOLSHEIM ANDREAS",
-     "title": "10% 대주주",
-     "transaction": "매도",
-     "date": "2026-12-15",
-     "amount_usd": 57403487,
-     "shares_sold_pct": 0.2,
-     "plan_10b5_1": true,
-     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
-     "signal_type": "neutral"
-    },
-    {
      "ticker": "WDAY",
      "insider_name": "DUFFIELD DAVID A",
      "title": "10% 대주주",
@@ -4218,7 +3916,7 @@
      "title": "PRESIDENT AND CEO",
      "transaction": "매도",
      "date": "2026-12-28",
-     "amount_usd": 44204281,
+     "amount_usd": 39542411,
      "shares_sold_pct": 1.2,
      "plan_10b5_1": true,
      "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
@@ -4237,30 +3935,6 @@
      "signal_type": "neutral"
     },
     {
-     "ticker": "PANW",
-     "insider_name": "Klarich Lee",
-     "title": "EVP Chief Product & Tech Ofcr",
-     "transaction": "매도",
-     "date": "2026-12-15",
-     "amount_usd": 20717369,
-     "shares_sold_pct": 14.1,
-     "plan_10b5_1": true,
-     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
-     "signal_type": "neutral"
-    },
-    {
-     "ticker": "ADBE",
-     "insider_name": "NARAYEN SHANTANU",
-     "title": "이사",
-     "transaction": "매도",
-     "date": "2026-12-15",
-     "amount_usd": 19845474,
-     "shares_sold_pct": 41.2,
-     "plan_10b5_1": false,
-     "signal": "보유 지분의 41.2% 재량 매도 — 주의",
-     "signal_type": "bearish"
-    },
-    {
      "ticker": "VRT",
      "insider_name": "Sanghi Anand",
      "title": "Pres. Americas",
@@ -4273,18 +3947,6 @@
      "signal_type": "neutral"
     },
     {
-     "ticker": "RJF",
-     "insider_name": "JAMES THOMAS A",
-     "title": "10% 대주주",
-     "transaction": "매도",
-     "date": "2026-12-15",
-     "amount_usd": 19406897,
-     "shares_sold_pct": 0.8,
-     "plan_10b5_1": false,
-     "signal": "재량 매도 (보유분 대비 소규모)",
-     "signal_type": "neutral"
-    },
-    {
      "ticker": "SPCX",
      "insider_name": "Shotwell Gwynne",
      "title": "President and COO",
@@ -4292,6 +3954,54 @@
      "date": "2026-12-21",
      "amount_usd": 18870732,
      "shares_sold_pct": 4.8,
+     "plan_10b5_1": true,
+     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
+     "signal_type": "neutral"
+    },
+    {
+     "ticker": "AVGO",
+     "insider_name": "TAN HOCK E",
+     "title": "President and CEO",
+     "transaction": "매도",
+     "date": "2026-12-21",
+     "amount_usd": 17212647,
+     "shares_sold_pct": 5.5,
+     "plan_10b5_1": false,
+     "signal": "재량 매도 (보유분 대비 소규모)",
+     "signal_type": "neutral"
+    },
+    {
+     "ticker": "HSY",
+     "insider_name": "HERSHEY TRUST CO TRUSTEE IN TRUST FOR MILTON HERSHEY SCHOOL",
+     "title": "10% 대주주",
+     "transaction": "매도",
+     "date": "2026-12-28",
+     "amount_usd": 13795918,
+     "shares_sold_pct": 1.4,
+     "plan_10b5_1": true,
+     "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
+     "signal_type": "neutral"
+    },
+    {
+     "ticker": "CRWD",
+     "insider_name": "Sentonas Michael",
+     "title": "PRESIDENT",
+     "transaction": "매도",
+     "date": "2026-12-21",
+     "amount_usd": 12528193,
+     "shares_sold_pct": 3.9,
+     "plan_10b5_1": false,
+     "signal": "재량 매도 (보유분 대비 소규모)",
+     "signal_type": "neutral"
+    },
+    {
+     "ticker": "OKTA",
+     "insider_name": "Tighe Brett",
+     "title": "Chief Financial Officer",
+     "transaction": "매도",
+     "date": "2026-12-16",
+     "amount_usd": 11800098,
+     "shares_sold_pct": 44.0,
      "plan_10b5_1": true,
      "signal": "사전 계획 매도(10b5-1) — 경영 판단 신호 약함",
      "signal_type": "neutral"
@@ -4316,14 +4026,14 @@
      "ticker": "AVGO",
      "eps_growth_last_q": 84.5,
      "eps_growth_this_fy": 68.5,
-     "eps_growth_next_fy": 56.0,
+     "eps_growth_next_fy": 55.9,
      "trend": "지속 성장"
     },
     {
      "ticker": "AMD",
      "eps_growth_last_q": 93.8,
      "eps_growth_this_fy": 94.1,
-     "eps_growth_next_fy": 118.1,
+     "eps_growth_next_fy": 118.3,
      "trend": "가속 전망"
     },
     {
@@ -4337,7 +4047,7 @@
      "ticker": "MU",
      "eps_growth_last_q": 795.4,
      "eps_growth_this_fy": 138.6,
-     "eps_growth_next_fy": 15.2,
+     "eps_growth_next_fy": 15.4,
      "trend": "둔화 전망"
     },
     {
@@ -4799,7 +4509,7 @@
    "NEM": 0.3441,
    "NFLX": 0.5122,
    "NI": -0.3198,
-   "NKE": null,
+   "NKE": 0.0394,
    "NOC": 0.0721,
    "NOW": 0.3729,
    "NRG": 0.0396,
@@ -4983,77 +4693,77 @@
   "fcf_yield": {
    "A": 0.02225,
    "AAPL": 0.02155,
-   "ABBV": 0.03444,
+   "ABBV": 0.03442,
    "ABNB": 0.03058,
-   "ABT": 0.03185,
+   "ABT": 0.03184,
    "ACGL": 0.11616,
-   "ACN": 0.06883,
+   "ACN": 0.06882,
    "ADBE": null,
    "ADI": 0.02618,
-   "ADM": -0.03775,
+   "ADM": -0.03776,
    "ADP": 0.05153,
    "ADSK": 0.06995,
-   "AEE": -0.08564,
+   "AEE": -0.08568,
    "AEP": -0.11531,
    "AFL": 0.06574,
-   "AIG": 0.18927,
-   "AIZ": 0.16998,
-   "AJG": 0.03807,
+   "AIG": 0.18922,
+   "AIZ": 0.17003,
+   "AJG": 0.03808,
    "AKAM": 0.01075,
    "ALAB": 0.00389,
-   "ALB": 0.13061,
+   "ALB": 0.13059,
    "ALGN": 0.05706,
-   "ALL": 0.13643,
+   "ALL": 0.13639,
    "ALLE": 0.03824,
    "ALNY": 0.01432,
    "AMAT": 0.01063,
-   "AMCR": 0.0484,
+   "AMCR": 0.04841,
    "AMD": 0.00953,
-   "AME": 0.02806,
+   "AME": 0.02805,
    "AMGN": 0.029,
-   "AMP": 0.07781,
-   "AMT": 0.03321,
+   "AMP": 0.07782,
+   "AMT": 0.03322,
    "AMZN": -0.0119,
    "ANET": 0.01042,
    "AON": 0.06382,
-   "AOS": 0.05351,
+   "AOS": 0.05352,
    "APA": 0.1474,
    "APD": -0.00446,
-   "APH": 0.02287,
+   "APH": 0.02288,
    "APO": null,
    "APP": 0.02275,
-   "APTV": 0.20988,
-   "ARE": 0.19514,
+   "APTV": 0.20982,
+   "ARE": 0.19517,
    "ARES": null,
    "ARM": 0.0062,
    "ASML": 0.01988,
-   "ATO": -0.08069,
+   "ATO": -0.08068,
    "AVGO": 0.01796,
-   "AVY": 0.07437,
-   "AWK": -0.05413,
+   "AVY": 0.07435,
+   "AWK": -0.05415,
    "AXON": 0.00192,
    "AXP": null,
    "AZO": 0.02525,
    "BA": 0.0375,
    "BAC": null,
    "BALL": 0.01581,
-   "BAX": 0.09272,
+   "BAX": 0.09274,
    "BBY": 0.09267,
-   "BDX": 0.0773,
+   "BDX": 0.07735,
    "BE": -3e-05,
-   "BEN": -0.23617,
-   "BF-B": 0.06346,
-   "BG": -0.1723,
+   "BEN": -0.23625,
+   "BF-B": 0.06351,
+   "BG": -0.17224,
    "BIIB": 0.01806,
    "BKNG": 0.0704,
    "BKR": 0.10694,
-   "BLK": 0.04955,
+   "BLK": 0.04957,
    "BMY": 0.05631,
    "BNY": null,
    "BR": 0.0607,
    "BRK-B": 0.04208,
    "BRO": 0.05002,
-   "BSX": 0.03747,
+   "BSX": 0.03745,
    "BX": null,
    "BXP": 0.10151,
    "C": null,
@@ -5061,45 +4771,45 @@
    "CARR": 0.05012,
    "CASY": 0.01549,
    "CAT": 0.01529,
-   "CB": 0.08083,
-   "CBOE": 0.02111,
-   "CBRE": 0.03258,
+   "CB": 0.08084,
+   "CBOE": 0.02113,
+   "CBRE": 0.03257,
    "CCEP": 0.03165,
-   "CCI": 0.02594,
+   "CCI": 0.02595,
    "CCL": null,
    "CDNS": 0.02373,
    "CDW": 0.03718,
    "CEG": -0.0572,
-   "CF": 0.09874,
+   "CF": 0.09877,
    "CFG": null,
    "CHD": 0.03069,
    "CHRW": 0.02178,
    "CHTR": 0.10157,
-   "CI": 0.11764,
+   "CI": 0.11766,
    "CIEN": 0.00973,
    "CINF": 0.08747,
-   "CL": 0.04514,
+   "CL": 0.04512,
    "CLX": 0.01683,
    "CMCSA": 0.13502,
    "CME": 0.02633,
-   "CMG": 0.02552,
+   "CMG": 0.02551,
    "CMI": 0.03858,
-   "CMS": -0.09513,
-   "CNC": 0.09677,
-   "CNP": -0.19019,
+   "CMS": -0.09509,
+   "CNC": 0.09678,
+   "CNP": -0.1901,
    "COF": null,
    "COHR": -0.03572,
    "COIN": 0.14722,
    "COO": 0.02214,
-   "COP": 0.06957,
+   "COP": 0.06955,
    "COR": 0.02329,
    "COST": 0.04227,
-   "CPAY": 0.06748,
+   "CPAY": 0.06752,
    "CPRT": 0.02615,
    "CPT": 0.02524,
-   "CRH": 0.04017,
+   "CRH": 0.04016,
    "CRL": 0.0258,
-   "CRM": 0.14126,
+   "CRM": 0.14132,
    "CRWD": 0.0075,
    "CRWV": -0.67662,
    "CSCO": 0.01966,
@@ -5108,28 +4818,28 @@
    "CTAS": 0.01779,
    "CTSH": 0.07556,
    "CVNA": 0.00764,
-   "CVS": 0.11606,
-   "CVX": 0.06191,
-   "D": -0.13534,
-   "DAL": 0.04637,
+   "CVS": 0.11607,
+   "CVX": 0.06184,
+   "D": -0.13533,
+   "DAL": 0.04636,
    "DASH": 0.08434,
-   "DD": 0.23847,
+   "DD": 0.23842,
    "DDOG": 0.01472,
    "DE": 0.01333,
-   "DECK": 0.08423,
-   "DELL": 0.02305,
+   "DECK": 0.08424,
+   "DELL": 0.02306,
    "DG": 0.04549,
-   "DGX": 0.02898,
-   "DHI": 0.0701,
+   "DGX": 0.02899,
+   "DHI": 0.07009,
    "DHR": 0.02855,
    "DIS": 0.03277,
-   "DLR": 0.06092,
+   "DLR": 0.06094,
    "DLTR": 0.04217,
    "DOC": 0.11067,
    "DOV": 0.03394,
    "DOW": 0.04699,
    "DPZ": 0.04551,
-   "DRI": 0.04394,
+   "DRI": 0.04393,
    "DTE": -0.09672,
    "DUK": -0.06079,
    "DVA": 0.08939,
@@ -5251,7 +4961,7 @@
    "JPM": null,
    "KDP": 0.09579,
    "KEY": null,
-   "KEYS": 0.02557,
+   "KEYS": 0.02558,
    "KHC": 0.112,
    "KIM": 0.0541,
    "KKR": null,
@@ -5260,11 +4970,11 @@
    "KMI": 0.02123,
    "KO": 0.01084,
    "KR": 0.05929,
-   "L": 0.09376,
-   "LDOS": 0.06075,
+   "L": 0.09377,
+   "LDOS": 0.06074,
    "LEN": null,
-   "LH": 0.03414,
-   "LHX": 0.06744,
+   "LH": 0.03415,
+   "LHX": 0.06741,
    "LII": 0.03223,
    "LIN": 0.0183,
    "LITE": 0.0026,
@@ -5320,7 +5030,7 @@
    "NEM": 0.08314,
    "NFLX": 0.09952,
    "NI": -0.10881,
-   "NKE": null,
+   "NKE": 0.03629,
    "NOC": 0.03774,
    "NOW": 0.06792,
    "NRG": 0.06287,
@@ -5329,8 +5039,8 @@
    "NTRS": null,
    "NUE": 0.02516,
    "NVDA": 0.0239,
-   "NVR": 0.05725,
-   "NWS": 0.04757,
+   "NVR": 0.05726,
+   "NWS": 0.04758,
    "NWSA": 0.05393,
    "NXPI": 0.06194,
    "O": 0.02965,
@@ -5373,10 +5083,10 @@
    "PTC": 0.04008,
    "PWR": 0.03162,
    "PYPL": 0.09916,
-   "Q": 0.03158,
+   "Q": 0.03157,
    "QCOM": 0.05377,
    "RCL": -0.00063,
-   "RDDT": 0.04007,
+   "RDDT": 0.04008,
    "REG": 0.05594,
    "REGN": 0.02429,
    "RF": null,
@@ -5410,7 +5120,7 @@
    "SPCX": null,
    "SPG": 0.03441,
    "SPGI": 0.04463,
-   "SRE": -0.22829,
+   "SRE": -0.22825,
    "STE": 0.03448,
    "STLD": 0.0136,
    "STT": null,
@@ -5421,7 +5131,7 @@
    "SWKS": 0.01711,
    "SYF": null,
    "SYK": 0.03358,
-   "SYY": 0.06307,
+   "SYY": 0.05318,
    "T": 0.07316,
    "TDG": 0.01884,
    "TDY": 0.03171,
@@ -5434,7 +5144,7 @@
    "TMO": 0.02413,
    "TMUS": 0.09149,
    "TPL": 0.00427,
-   "TPR": 0.05269,
+   "TPR": 0.05268,
    "TRGP": 0.00243,
    "TRI": 0.02687,
    "TRMB": 0.05392,
@@ -5443,7 +5153,7 @@
    "TSCO": 0.00694,
    "TSLA": 0.00338,
    "TSN": 0.06464,
-   "TT": 0.04162,
+   "TT": 0.04161,
    "TTWO": 0.02054,
    "TWLO": 0.03995,
    "TXN": 0.01844,
@@ -5456,14 +5166,14 @@
    "ULTA": 0.03971,
    "UNH": 0.08448,
    "UNP": 0.02954,
-   "UPS": 0.06445,
+   "UPS": 0.06446,
    "URI": 0.03133,
    "USB": null,
    "V": 0.02592,
    "VEEV": 0.02771,
    "VICI": 0.01469,
    "VLO": 0.11915,
-   "VLTO": 0.02707,
+   "VLTO": 0.02708,
    "VMC": 0.0198,
    "VMRK": 0.03151,
    "VRSK": 0.0342,
@@ -5473,7 +5183,7 @@
    "VST": 0.01921,
    "VTR": 0.03124,
    "VTRS": 0.14462,
-   "VYLR": 0.04801,
+   "VYLR": 0.04802,
    "VZ": 0.07542,
    "WAB": 0.02617,
    "WAT": -0.0036,
@@ -5494,7 +5204,7 @@
    "XEL": -0.16554,
    "XOM": 0.0424,
    "XYL": 0.05539,
-   "XYZ": 0.01931,
+   "XYZ": 0.01932,
    "YUM": 0.03021,
    "ZBH": 0.07388,
    "ZBRA": 0.04594,
@@ -6023,7 +5733,7 @@
    "CRCL": "Financial Services"
   }
  },
- "finalized_at": "2027-01-01 06:39",
+ "finalized_at": null,
  "ranking": {
   "cutoff_final": 71.3,
   "eligible_count": 504,
@@ -6034,7 +5744,7 @@
     "name": "NVIDIA Corporation",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "score": 72.9,
+    "score": 73.0,
     "quality": 93,
     "health": 71,
     "value": 64,
@@ -6047,7 +5757,7 @@
     ],
     "penalty": 0,
     "penalty_items": [],
-    "final": 80.9,
+    "final": 81.0,
     "cyclical": true,
     "metrics": {
      "price": 134.85,
@@ -6064,40 +5774,6 @@
      "analysts": 59.0
     },
     "rank": 1,
-    "status": "심층분석 후보 선정"
-   },
-   {
-    "ticker": "MU",
-    "name": "Micron Technology, Inc.",
-    "sector": "Technology",
-    "industry": "Semiconductors",
-    "score": 77.3,
-    "quality": 91,
-    "health": 73,
-    "value": 76,
-    "revisions": 69,
-    "eligible": true,
-    "bonus": 0,
-    "bonus_items": [],
-    "penalty": 0,
-    "penalty_items": [],
-    "final": 77.3,
-    "cyclical": true,
-    "metrics": {
-     "price": 680.03,
-     "forward_pe": 3.2760472,
-     "peg": null,
-     "op_margin": 0.79695,
-     "gross_margin": 0.84639,
-     "revenue_growth": 3.663,
-     "growth_1y": 0.1518,
-     "rev_30d": 1.2618535212399908,
-     "rev_90d": 14.063603296615252,
-     "up_30d": 1.0,
-     "down_30d": 4.0,
-     "analysts": 46.0
-    },
-    "rank": 2,
     "status": "심층분석 후보 선정"
    },
    {
@@ -6131,7 +5807,7 @@
      "down_30d": 0.0,
      "analysts": 15.0
     },
-    "rank": 3,
+    "rank": 2,
     "status": "심층분석 후보 선정"
    },
    {
@@ -6164,6 +5840,40 @@
      "up_30d": 9.0,
      "down_30d": 0.0,
      "analysts": 13.0
+    },
+    "rank": 3,
+    "status": "심층분석 후보 선정"
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "sector": "Technology",
+    "industry": "Semiconductors",
+    "score": 74.4,
+    "quality": 91,
+    "health": 73,
+    "value": 76,
+    "revisions": 60,
+    "eligible": true,
+    "bonus": 0,
+    "bonus_items": [],
+    "penalty": 0,
+    "penalty_items": [],
+    "final": 74.4,
+    "cyclical": true,
+    "metrics": {
+     "price": 680.03,
+     "forward_pe": 3.2688854,
+     "peg": null,
+     "op_margin": 0.79695,
+     "gross_margin": 0.84639,
+     "revenue_growth": 3.663,
+     "growth_1y": 0.1543,
+     "rev_30d": 1.9789782217294878,
+     "rev_90d": 1.210018057444042,
+     "up_30d": 1.0,
+     "down_30d": 4.0,
+     "analysts": 45.0
     },
     "rank": 4,
     "status": "심층분석 후보 선정"
@@ -6209,11 +5919,11 @@
     "name": "Broadcom Inc.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "score": 68.2,
+    "score": 68.7,
     "quality": 92,
     "health": 66,
     "value": 52,
-    "revisions": 64,
+    "revisions": 66,
     "eligible": true,
     "bonus": 5,
     "bonus_items": [
@@ -6221,7 +5931,7 @@
     ],
     "penalty": 0,
     "penalty_items": [],
-    "final": 73.2,
+    "final": 73.7,
     "cyclical": true,
     "metrics": {
      "price": 386.85,
@@ -6230,12 +5940,12 @@
      "op_margin": 0.51745,
      "gross_margin": 0.74146,
      "revenue_growth": 0.967,
-     "growth_1y": 0.55979997,
-     "rev_30d": 0.9973672572826596,
-     "rev_90d": 1.699662569659794,
+     "growth_1y": 0.5589,
+     "rev_30d": 1.9875094874821586,
+     "rev_90d": 1.6893931886499545,
      "up_30d": 2.0,
      "down_30d": 3.0,
-     "analysts": 47.0
+     "analysts": 46.0
     },
     "rank": 6,
     "status": "같은 업종(Semiconductors) 후보 2개 한도 초과"
@@ -6245,7 +5955,7 @@
     "name": "Vertiv Holdings, LLC",
     "sector": "Industrials",
     "industry": "Electrical Equipment & Parts",
-    "score": 73.0,
+    "score": 72.9,
     "quality": 74,
     "health": 71,
     "value": 63,
@@ -6255,7 +5965,7 @@
     "bonus_items": [],
     "penalty": 0,
     "penalty_items": [],
-    "final": 73.0,
+    "final": 72.9,
     "cyclical": false,
     "metrics": {
      "price": 176.13,
@@ -6266,7 +5976,7 @@
      "revenue_growth": 0.612,
      "growth_1y": 0.3807,
      "rev_30d": 0.22622356056301207,
-     "rev_90d": 8.837406109822451,
+     "rev_90d": 8.220990765528127,
      "up_30d": 27.0,
      "down_30d": 1.0,
      "analysts": 30.0
@@ -6319,7 +6029,7 @@
     "quality": 60,
     "health": 78,
     "value": 22,
-    "revisions": 85,
+    "revisions": 86,
     "eligible": true,
     "bonus": 10,
     "bonus_items": [
@@ -6331,17 +6041,17 @@
     "cyclical": false,
     "metrics": {
      "price": 269.57,
-     "forward_pe": 162.42091,
+     "forward_pe": 162.38474,
      "peg": null,
      "op_margin": -0.012560001,
      "gross_margin": 0.75394,
      "revenue_growth": 0.283,
-     "growth_1y": 0.2932,
-     "rev_30d": 2.9941977721927397,
-     "rev_90d": 3.3417806641220826,
+     "growth_1y": 0.2935,
+     "rev_30d": 3.0171584597722476,
+     "rev_90d": 3.3648188390005087,
      "up_30d": 46.0,
      "down_30d": 3.0,
-     "analysts": 50.0
+     "analysts": 51.0
     },
     "rank": 9,
     "status": "심층분석 후보 선정"
@@ -6417,40 +6127,6 @@
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
-    "ticker": "KEYS",
-    "name": "Keysight Technologies Inc.",
-    "sector": "Technology",
-    "industry": "Scientific & Technical Instruments",
-    "score": 71.1,
-    "quality": 71,
-    "health": 70,
-    "value": 50,
-    "revisions": 89,
-    "eligible": true,
-    "bonus": 0,
-    "bonus_items": [],
-    "penalty": 0,
-    "penalty_items": [],
-    "final": 71.1,
-    "cyclical": false,
-    "metrics": {
-     "price": 295.16,
-     "forward_pe": 17.070913,
-     "peg": null,
-     "op_margin": 0.23236,
-     "gross_margin": 0.64496005,
-     "revenue_growth": 0.405,
-     "growth_1y": 0.1374,
-     "rev_30d": 9.672717283912318,
-     "rev_90d": 10.40385196172504,
-     "up_30d": 9.0,
-     "down_30d": 1.0,
-     "analysts": 12.0
-    },
-    "rank": 12,
-    "status": "순위 밖 (상위 8개 선정 완료 후)"
-   },
-   {
     "ticker": "HUM",
     "name": "Humana Inc.",
     "sector": "Healthcare",
@@ -6483,7 +6159,7 @@
      "down_30d": 1.0,
      "analysts": 25.0
     },
-    "rank": 13,
+    "rank": 12,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -6506,8 +6182,8 @@
     "final": 70.8,
     "cyclical": false,
     "metrics": {
-     "price": 462.173,
-     "forward_pe": 14.516487,
+     "price": 461.87,
+     "forward_pe": 14.50697,
      "peg": null,
      "op_margin": 0.49785998,
      "gross_margin": 0.80834,
@@ -6518,6 +6194,40 @@
      "up_30d": 14.0,
      "down_30d": 1.0,
      "analysts": 18.0
+    },
+    "rank": 13,
+    "status": "순위 밖 (상위 8개 선정 완료 후)"
+   },
+   {
+    "ticker": "PDD",
+    "name": "PDD Holdings Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Internet Retail",
+    "score": 70.3,
+    "quality": 55,
+    "health": 77,
+    "value": 82,
+    "revisions": 69,
+    "eligible": true,
+    "bonus": 0,
+    "bonus_items": [],
+    "penalty": 0,
+    "penalty_items": [],
+    "final": 70.3,
+    "cyclical": false,
+    "metrics": {
+     "price": 86.48,
+     "forward_pe": 6.855761,
+     "peg": null,
+     "op_margin": 0.23221001,
+     "gross_margin": 0.56679,
+     "revenue_growth": 0.001,
+     "growth_1y": 0.1714,
+     "rev_30d": 0.1508560656704652,
+     "rev_90d": 2.014046519468364,
+     "up_30d": 20.0,
+     "down_30d": 5.0,
+     "analysts": 33.0
     },
     "rank": 14,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
@@ -6540,8 +6250,8 @@
     "final": 70.2,
     "cyclical": true,
     "metrics": {
-     "price": 227.99,
-     "forward_pe": 37.586575,
+     "price": 228.02,
+     "forward_pe": 37.59152,
      "peg": null,
      "op_margin": 0.43827,
      "gross_margin": 0.62881,
@@ -6554,40 +6264,6 @@
      "analysts": 29.0
     },
     "rank": 15,
-    "status": "순위 밖 (상위 8개 선정 완료 후)"
-   },
-   {
-    "ticker": "PDD",
-    "name": "PDD Holdings Inc.",
-    "sector": "Consumer Cyclical",
-    "industry": "Internet Retail",
-    "score": 70.2,
-    "quality": 55,
-    "health": 77,
-    "value": 82,
-    "revisions": 69,
-    "eligible": true,
-    "bonus": 0,
-    "bonus_items": [],
-    "penalty": 0,
-    "penalty_items": [],
-    "final": 70.2,
-    "cyclical": false,
-    "metrics": {
-     "price": 86.48,
-     "forward_pe": 6.855761,
-     "peg": null,
-     "op_margin": 0.23221001,
-     "gross_margin": 0.56679,
-     "revenue_growth": 0.001,
-     "growth_1y": 0.1714,
-     "rev_30d": 0.1508560656704652,
-     "rev_90d": 2.014046519468364,
-     "up_30d": 20.0,
-     "down_30d": 5.0,
-     "analysts": 33.0
-    },
-    "rank": 16,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -6608,8 +6284,8 @@
     "final": 70.1,
     "cyclical": true,
     "metrics": {
-     "price": 110.06,
-     "forward_pe": 9.136005,
+     "price": 110.03,
+     "forward_pe": 9.133515,
      "peg": null,
      "op_margin": 0.38489,
      "gross_margin": 0.42519,
@@ -6619,6 +6295,40 @@
      "rev_90d": 10.46317389388483,
      "up_30d": 8.0,
      "down_30d": 2.0,
+     "analysts": 20.0
+    },
+    "rank": 16,
+    "status": "순위 밖 (상위 8개 선정 완료 후)"
+   },
+   {
+    "ticker": "TPR",
+    "name": "Tapestry, Inc.",
+    "sector": "Consumer Cyclical",
+    "industry": "Luxury Goods",
+    "score": 69.7,
+    "quality": 71,
+    "health": 54,
+    "value": 61,
+    "revisions": 86,
+    "eligible": true,
+    "bonus": 0,
+    "bonus_items": [],
+    "penalty": 0,
+    "penalty_items": [],
+    "final": 69.7,
+    "cyclical": false,
+    "metrics": {
+     "price": 132.15,
+     "forward_pe": 14.278258,
+     "peg": null,
+     "op_margin": 0.23674999,
+     "gross_margin": 0.77135,
+     "revenue_growth": 0.111,
+     "growth_1y": 0.10560001,
+     "rev_30d": 0.617599352939391,
+     "rev_90d": 3.9979639374214178,
+     "up_30d": 18.0,
+     "down_30d": 0.0,
      "analysts": 20.0
     },
     "rank": 17,
@@ -6659,40 +6369,6 @@
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
-    "ticker": "TPR",
-    "name": "Tapestry, Inc.",
-    "sector": "Consumer Cyclical",
-    "industry": "Luxury Goods",
-    "score": 69.6,
-    "quality": 71,
-    "health": 54,
-    "value": 61,
-    "revisions": 86,
-    "eligible": true,
-    "bonus": 0,
-    "bonus_items": [],
-    "penalty": 0,
-    "penalty_items": [],
-    "final": 69.6,
-    "cyclical": false,
-    "metrics": {
-     "price": 132.13,
-     "forward_pe": 14.276098,
-     "peg": null,
-     "op_margin": 0.23674999,
-     "gross_margin": 0.77135,
-     "revenue_growth": 0.111,
-     "growth_1y": 0.10560001,
-     "rev_30d": 0.617599352939391,
-     "rev_90d": 3.9979639374214178,
-     "up_30d": 18.0,
-     "down_30d": 0.0,
-     "analysts": 20.0
-    },
-    "rank": 19,
-    "status": "순위 밖 (상위 8개 선정 완료 후)"
-   },
-   {
     "ticker": "ALAB",
     "name": "Astera Labs, Inc.",
     "sector": "Technology",
@@ -6701,7 +6377,7 @@
     "quality": 76,
     "health": 77,
     "value": 27,
-    "revisions": 84,
+    "revisions": 85,
     "eligible": true,
     "bonus": 3,
     "bonus_items": [
@@ -6725,7 +6401,7 @@
      "down_30d": 1.0,
      "analysts": 24.0
     },
-    "rank": 20,
+    "rank": 19,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -6761,7 +6437,7 @@
      "down_30d": 0.0,
      "analysts": 14.0
     },
-    "rank": 21,
+    "rank": 20,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -6796,6 +6472,40 @@
      "up_30d": 9.0,
      "down_30d": 3.0,
      "analysts": 21.0
+    },
+    "rank": 21,
+    "status": "순위 밖 (상위 8개 선정 완료 후)"
+   },
+   {
+    "ticker": "KEYS",
+    "name": "Keysight Technologies Inc.",
+    "sector": "Technology",
+    "industry": "Scientific & Technical Instruments",
+    "score": 68.9,
+    "quality": 71,
+    "health": 70,
+    "value": 50,
+    "revisions": 82,
+    "eligible": true,
+    "bonus": 0,
+    "bonus_items": [],
+    "penalty": 0,
+    "penalty_items": [],
+    "final": 68.9,
+    "cyclical": false,
+    "metrics": {
+     "price": 295.01,
+     "forward_pe": 17.062237,
+     "peg": null,
+     "op_margin": 0.23236,
+     "gross_margin": 0.64496005,
+     "revenue_growth": 0.405,
+     "growth_1y": 0.1374,
+     "rev_30d": 0.2942078729401554,
+     "rev_90d": 10.40385196172504,
+     "up_30d": 9.0,
+     "down_30d": 1.0,
+     "analysts": 12.0
     },
     "rank": 22,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
@@ -6842,7 +6552,7 @@
     "score": 68.7,
     "quality": 72,
     "health": 70,
-    "value": 75,
+    "value": 76,
     "revisions": 60,
     "eligible": true,
     "bonus": 0,
@@ -6877,7 +6587,7 @@
     "quality": 46,
     "health": 60,
     "value": 59,
-    "revisions": 89,
+    "revisions": 90,
     "eligible": true,
     "bonus": 3,
     "bonus_items": [
@@ -6888,8 +6598,8 @@
     "final": 68.2,
     "cyclical": true,
     "metrics": {
-     "price": 357.77,
-     "forward_pe": 10.242464,
+     "price": 357.6,
+     "forward_pe": 10.237598,
      "peg": null,
      "op_margin": 0.11321,
      "gross_margin": 0.20131001,
@@ -7015,17 +6725,17 @@
     "name": "Hasbro, Inc.",
     "sector": "Consumer Cyclical",
     "industry": "Leisure",
-    "score": 67.5,
+    "score": 67.6,
     "quality": 65,
     "health": 55,
-    "value": 59,
+    "value": 60,
     "revisions": 85,
     "eligible": true,
     "bonus": 0,
     "bonus_items": [],
     "penalty": 0,
     "penalty_items": [],
-    "final": 67.5,
+    "final": 67.6,
     "cyclical": false,
     "metrics": {
      "price": 105.58,
@@ -7083,7 +6793,7 @@
     "name": "NXP Semiconductors N.V.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "score": 67.3,
+    "score": 67.4,
     "quality": 77,
     "health": 57,
     "value": 64,
@@ -7093,7 +6803,7 @@
     "bonus_items": [],
     "penalty": 0,
     "penalty_items": [],
-    "final": 67.3,
+    "final": 67.4,
     "cyclical": true,
     "metrics": {
      "price": 261.78,
@@ -7117,7 +6827,7 @@
     "name": "Simon Property Group, Inc.",
     "sector": "Real Estate",
     "industry": "REIT - Retail",
-    "score": 67.3,
+    "score": 67.4,
     "quality": 85,
     "health": 34,
     "value": 50,
@@ -7127,7 +6837,7 @@
     "bonus_items": [],
     "penalty": 0,
     "penalty_items": [],
-    "final": 67.3,
+    "final": 67.4,
     "cyclical": false,
     "metrics": {
      "price": 218.4,
@@ -7183,6 +6893,42 @@
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
+    "ticker": "SNDK",
+    "name": "Sandisk Corporation",
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "score": 71.8,
+    "quality": 95,
+    "health": 72,
+    "value": 83,
+    "revisions": 44,
+    "eligible": true,
+    "bonus": 0,
+    "bonus_items": [],
+    "penalty": 5,
+    "penalty_items": [
+     "M1 대가 최근분기 매도(-5점): Stan Druckenmiller"
+    ],
+    "final": 66.8,
+    "cyclical": true,
+    "metrics": {
+     "price": 83.77,
+     "forward_pe": 2.371915,
+     "peg": null,
+     "op_margin": 0.7268,
+     "gross_margin": 0.79952,
+     "revenue_growth": 3.779,
+     "growth_1y": 0.25010002,
+     "rev_30d": -1.2389484374498132,
+     "rev_90d": 7.327340037509448,
+     "up_30d": 4.0,
+     "down_30d": 9.0,
+     "analysts": 25.0
+    },
+    "rank": 34,
+    "status": "순위 밖 (상위 8개 선정 완료 후)"
+   },
+   {
     "ticker": "TEL",
     "name": "TE Connectivity plc",
     "sector": "Technology",
@@ -7200,8 +6946,8 @@
     "final": 66.8,
     "cyclical": true,
     "metrics": {
-     "price": 211.11,
-     "forward_pe": 13.755873,
+     "price": 211.1,
+     "forward_pe": 13.755221,
      "peg": null,
      "op_margin": 0.20332001,
      "gross_margin": 0.35781,
@@ -7213,7 +6959,7 @@
      "down_30d": 0.0,
      "analysts": 19.0
     },
-    "rank": 34,
+    "rank": 35,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -7225,7 +6971,7 @@
     "quality": 80,
     "health": 58,
     "value": 64,
-    "revisions": 64,
+    "revisions": 63,
     "eligible": true,
     "bonus": 0,
     "bonus_items": [],
@@ -7247,7 +6993,7 @@
      "down_30d": 10.0,
      "analysts": 34.0
     },
-    "rank": 35,
+    "rank": 36,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -7284,7 +7030,7 @@
      "down_30d": 0.0,
      "analysts": 40.0
     },
-    "rank": 36,
+    "rank": 37,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -7318,7 +7064,7 @@
      "down_30d": 4.0,
      "analysts": 16.0
     },
-    "rank": 37,
+    "rank": 38,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -7352,42 +7098,6 @@
      "down_30d": 0.0,
      "analysts": 24.0
     },
-    "rank": 38,
-    "status": "순위 밖 (상위 8개 선정 완료 후)"
-   },
-   {
-    "ticker": "SNDK",
-    "name": "Sandisk Corporation",
-    "sector": "Technology",
-    "industry": "Computer Hardware",
-    "score": 71.1,
-    "quality": 95,
-    "health": 72,
-    "value": 83,
-    "revisions": 41,
-    "eligible": true,
-    "bonus": 0,
-    "bonus_items": [],
-    "penalty": 5,
-    "penalty_items": [
-     "M1 대가 최근분기 매도(-5점): Stan Druckenmiller"
-    ],
-    "final": 66.1,
-    "cyclical": true,
-    "metrics": {
-     "price": 83.77,
-     "forward_pe": 2.371915,
-     "peg": null,
-     "op_margin": 0.7268,
-     "gross_margin": 0.79952,
-     "revenue_growth": 3.779,
-     "growth_1y": 0.2493,
-     "rev_30d": -2.253669488377808,
-     "rev_90d": 6.730844781838726,
-     "up_30d": 4.0,
-     "down_30d": 9.0,
-     "analysts": 24.0
-    },
     "rank": 39,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
@@ -7409,8 +7119,8 @@
     "final": 66.0,
     "cyclical": false,
     "metrics": {
-     "price": 262.03,
-     "forward_pe": 9.07003,
+     "price": 262.09,
+     "forward_pe": 9.072107,
      "peg": null,
      "op_margin": 0.21704,
      "gross_margin": 0.34865,
@@ -7466,7 +7176,7 @@
     "name": "Circle Internet Group, Inc.",
     "sector": "Financial Services",
     "industry": "Capital Markets",
-    "score": 33.8,
+    "score": 33.9,
     "quality": 33,
     "health": 78,
     "value": 22,
@@ -7479,7 +7189,7 @@
     ],
     "penalty": 0,
     "penalty_items": [],
-    "final": 41.8,
+    "final": 41.9,
     "cyclical": false,
     "metrics": {
      "price": 43.89,
@@ -7489,13 +7199,13 @@
      "gross_margin": 0.26576,
      "revenue_growth": 0.169,
      "growth_1y": -0.094399996,
-     "rev_30d": -5.181518659933488,
-     "rev_90d": -11.293156840998467,
+     "rev_30d": -4.534887301391798,
+     "rev_90d": -10.688204877065129,
      "up_30d": 4.0,
      "down_30d": 7.0,
      "analysts": 26.0
     },
-    "rank": 395,
+    "rank": 393,
     "status": "순위 밖 (상위 8개 선정 완료 후)"
    },
    {
@@ -7534,9 +7244,5 @@
     "status": "보유 종목 (매주 자동 재점검)"
    }
   ]
- },
- "finalized_result_at": "2027-01-01 06:38",
- "finalize_errors": [
-  "market_brief 없음"
- ]
+ }
 }
