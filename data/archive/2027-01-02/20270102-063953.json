@@ -1,0 +1,2395 @@
+{
+ "kind": "weekly",
+ "finalized_at": "2027-01-02T06:39:53.480960+09:00",
+ "request": {
+  "week": "2027-01-02",
+  "date": "2027-01-02",
+  "created_at_kst": "2027-01-02 06:14",
+  "spy_price": 723.41,
+  "held": [
+   "JBL"
+  ],
+  "new_candidates": [
+   "NVDA",
+   "NTAP",
+   "MU",
+   "FIX",
+   "APP",
+   "VRT",
+   "CRWD",
+   "NUE",
+   "MSTR",
+   "CRCL"
+  ],
+  "watchlist": [
+   "MSTR",
+   "CRCL"
+  ],
+  "fresh_reason": {
+   "JBL": null,
+   "NVDA": null,
+   "NTAP": null,
+   "MU": null,
+   "FIX": null,
+   "APP": null,
+   "VRT": "지난 분석 28일 경과",
+   "CRWD": null,
+   "NUE": null,
+   "MSTR": null,
+   "CRCL": null
+  },
+  "reused": {
+   "JBL": "2026-12-23",
+   "NVDA": "2026-12-06",
+   "NTAP": "2026-12-19",
+   "MU": "2027-01-01",
+   "FIX": "2026-12-08",
+   "APP": "2026-12-19",
+   "CRWD": "2026-12-24",
+   "NUE": "2027-01-01",
+   "MSTR": "2026-12-21",
+   "CRCL": "2027-01-01"
+  },
+  "dossiers": [
+   {
+    "ticker": "JBL",
+    "name": "Jabil Inc.",
+    "sector": "IT·기술",
+    "industry": "Electronic Components",
+    "as_of": "2027-01-02",
+    "price": 286.92,
+    "market_cap_b": 29.45,
+    "valuation": {
+     "trailing_pe": 23.34581,
+     "forward_pe": 10.342836,
+     "peg": null,
+     "pe_trailing_gaap": 23.3,
+     "pe_current_fy": 13.0,
+     "pe_next_fy": 10.3,
+     "pe_ntm_est": 12.0,
+     "eps_current_fy": 22.06734,
+     "eps_next_fy": 27.74094,
+     "eps_ntm_est": 24.0,
+     "forward_pe_yahoo": 10.3,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 5.1,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 401.22223,
+     "analyst_rating_mean_1buy_5sell": 1.6,
+     "analysts": 9.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 24.86133,
+     "mean": 27.74094,
+     "high": 29.937,
+     "spread_pct": 18.3
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 9.1,
+     "op_margin_pct": 5.2,
+     "roe_pct": 98.4,
+     "revenue_growth_last_q_yoy_pct": 51.1,
+     "eps_growth_last_q_yoy_pct": 187.4,
+     "eps_growth_est_this_fy_pct": 68.6,
+     "eps_growth_est_next_fy_pct": 25.7
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 1.37,
+     "sbc_ttm_b": null,
+     "buyback_ttm_b": 1.06,
+     "fcf_margin_pct": 3.9,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": 0.94,
+     "share_count_change_pct": -2.8,
+     "share_count_span": "2025-08→2026-08"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 27.74094,
+     "chg_7d_pct": 25.14,
+     "chg_30d_pct": 25.14,
+     "chg_90d_pct": 36.98,
+     "up_revisions_30d": 5.0,
+     "down_revisions_30d": 0.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2026-02",
+      "actual": 2.69,
+      "estimate": 2.50896,
+      "surprise_pct": 7.2
+     },
+     {
+      "quarter": "2026-05",
+      "actual": 3.16,
+      "estimate": 3.11795,
+      "surprise_pct": 1.4
+     },
+     {
+      "quarter": "2026-08",
+      "actual": 4.4,
+      "estimate": 4.07545,
+      "surprise_pct": 8.0
+     },
+     {
+      "quarter": "2026-11",
+      "actual": 4.96,
+      "estimate": 4.05397,
+      "surprise_pct": 22.4
+     }
+    ],
+    "next_earnings": "2027-03-17",
+    "return_1y_pct": 19.5,
+    "from_52w_high_pct": -25.6,
+    "quant_score": {
+     "score": 70.8,
+     "quality": 51,
+     "health": 60,
+     "value": 67,
+     "revisions": 97,
+     "score_before": 70.8
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "M3 실적 개선 기업 (+3점)"
+    ],
+    "holding": {
+     "added_date": "2026-12-23",
+     "added_price": 298.595,
+     "return_since_add_pct": -3.9,
+     "original_thesis": "Jabil은 AI 데이터센터 인프라(랙·전력·냉각·네트워킹) 제조를 맡는 EMS 1위권 기업으로, FY27 매출 가이던스를 504억달러(+40%), core EPS를 22.25달러로 27% 올렸다. 주가는 3거래일 +32% 급등 뒤 차익실현으로 298.60달러까지 밀렸지만, 회사 고유의 악재나 가이던스 변화는 확인되지 않는다. 지금 향후 12개월 EPS 기준 12.5배로 매수 기준가(303달러) 아래에 들어왔으나, AI 사이클 약세 시 하락폭(−38%)이 커서 소규모로 나눠 사기 시작할 가격이라고 본다.",
+     "thesis_breakers": [
+      "FY27 연간 매출 가이던스를 504억달러 아래로 내리거나 AI 관련 매출 전망(276억달러)을 하향하는 경우",
+      "core 영업이익률이 2개 분기 연속 6.0%를 밑돌거나 FY27 core 영업이익률 가이던스(6.5%)를 낮추는 경우",
+      "10억달러 이상 대형 고객 중 1곳 이상이 이탈하거나 물량을 크게 줄였다고 공시·보도되는 경우",
+      "주요 하이퍼스케일러 2곳 이상이 2027년 설비투자를 전년보다 줄이겠다고 가이던스하는 경우",
+      "조정 FCF가 연간 가이던스(18억달러 이상)를 30% 넘게 밑돌거나 고객 선수금이 분기 10억달러 이상 감소하는 경우",
+      "신용등급이 투자등급(Baa3) 아래로 떨어지거나 대규모 차입 인수 등으로 순차입/EBITDA가 2배를 넘는 경우"
+     ],
+     "last_thesis_status": "유효",
+     "last_conviction": 3
+    }
+   },
+   {
+    "ticker": "NVDA",
+    "name": "NVIDIA Corporation",
+    "sector": "IT·기술",
+    "industry": "Semiconductors",
+    "as_of": "2027-01-02",
+    "price": 134.85,
+    "market_cap_b": 3236.4,
+    "valuation": {
+     "trailing_pe": 14.484426,
+     "forward_pe": 8.10366,
+     "peg": null,
+     "pe_trailing_gaap": 14.5,
+     "pe_current_fy": 14.0,
+     "pe_next_fy": 8.1,
+     "pe_ntm_est": 8.3,
+     "eps_current_fy": 9.65313,
+     "eps_next_fy": 16.64063,
+     "eps_ntm_est": 16.2,
+     "forward_pe_yahoo": 8.1,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 4.4,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 231.90237,
+     "analyst_rating_mean_1buy_5sell": 1.66154,
+     "analysts": 59.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 12.27,
+     "mean": 16.64063,
+     "high": 18.785,
+     "spread_pct": 39.2
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 74.9,
+     "op_margin_pct": 66.1,
+     "roe_pct": 117.4,
+     "revenue_growth_last_q_yoy_pct": 103.2,
+     "eps_growth_last_q_yoy_pct": 107.7,
+     "eps_growth_est_this_fy_pct": 102.4,
+     "eps_growth_est_next_fy_pct": 72.4
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 127.01,
+     "sbc_ttm_b": 7.24,
+     "buyback_ttm_b": 55.31,
+     "fcf_margin_pct": 41.1,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -0.16,
+     "share_count_change_pct": -0.82,
+     "share_count_span": "2025-07→2026-07"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 16.64063,
+     "chg_7d_pct": 0.11,
+     "chg_30d_pct": -0.26,
+     "chg_90d_pct": 6.11,
+     "up_revisions_30d": 41.0,
+     "down_revisions_30d": 4.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2026-01",
+      "actual": 1.62,
+      "estimate": 1.53812,
+      "surprise_pct": 5.3
+     },
+     {
+      "quarter": "2026-04",
+      "actual": 1.87,
+      "estimate": 1.77191,
+      "surprise_pct": 5.5
+     },
+     {
+      "quarter": "2026-07",
+      "actual": 2.22,
+      "estimate": 2.09113,
+      "surprise_pct": 6.2
+     },
+     {
+      "quarter": "2026-10",
+      "actual": 2.68,
+      "estimate": 2.47508,
+      "surprise_pct": 8.3
+     }
+    ],
+    "next_earnings": "2027-02-24",
+    "return_1y_pct": -28.3,
+    "from_52w_high_pct": -43.5,
+    "quant_score": {
+     "score": 75.0,
+     "quality": 96,
+     "health": 71,
+     "value": 69,
+     "revisions": 65,
+     "score_before": 73.0
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "M1 대가 상위보유: Cathie Wood, Chase Coleman (+3점)",
+     "M1 대가 최근분기 매수: Cathie Wood (+5점)"
+    ],
+    "holding": null
+   },
+   {
+    "ticker": "NTAP",
+    "name": "NetApp, Inc.",
+    "sector": "IT·기술",
+    "industry": "Software - Infrastructure",
+    "as_of": "2027-01-02",
+    "price": 202.35,
+    "market_cap_b": 39.55,
+    "valuation": {
+     "trailing_pe": 25.80995,
+     "forward_pe": 16.030529,
+     "peg": null,
+     "pe_trailing_gaap": 25.8,
+     "pe_current_fy": 17.9,
+     "pe_next_fy": 16.0,
+     "pe_ntm_est": 16.6,
+     "eps_current_fy": 11.29138,
+     "eps_next_fy": 12.62279,
+     "eps_ntm_est": 12.21,
+     "forward_pe_yahoo": 16.0,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 5.0,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 205.8,
+     "analyst_rating_mean_1buy_5sell": 2.42105,
+     "analysts": 15.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 11.65239,
+     "mean": 12.62279,
+     "high": 13.81,
+     "spread_pct": 17.1
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 69.0,
+     "op_margin_pct": 26.1,
+     "roe_pct": 118.6,
+     "revenue_growth_last_q_yoy_pct": 34.9,
+     "eps_growth_last_q_yoy_pct": 50.3,
+     "eps_growth_est_this_fy_pct": 38.9,
+     "eps_growth_est_next_fy_pct": 11.8
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 1.65,
+     "sbc_ttm_b": 0.4,
+     "buyback_ttm_b": 0.85,
+     "fcf_margin_pct": 24.0,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -0.39,
+     "share_count_change_pct": -2.0,
+     "share_count_span": "2025-07→2026-07"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 12.62279,
+     "chg_7d_pct": 13.01,
+     "chg_30d_pct": 12.99,
+     "chg_90d_pct": 14.69,
+     "up_revisions_30d": 17.0,
+     "down_revisions_30d": 0.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2026-01",
+      "actual": 2.12,
+      "estimate": 2.06258,
+      "surprise_pct": 2.8
+     },
+     {
+      "quarter": "2026-04",
+      "actual": 2.43,
+      "estimate": 2.26646,
+      "surprise_pct": 7.2
+     },
+     {
+      "quarter": "2026-07",
+      "actual": 2.58,
+      "estimate": 2.12278,
+      "surprise_pct": 21.5
+     },
+     {
+      "quarter": "2026-10",
+      "actual": 2.84,
+      "estimate": 2.60869,
+      "surprise_pct": 8.9
+     }
+    ],
+    "next_earnings": "2027-03-04",
+    "return_1y_pct": 92.0,
+    "from_52w_high_pct": -15.4,
+    "quant_score": {
+     "score": 77.2,
+     "quality": 79,
+     "health": 73,
+     "value": 57,
+     "revisions": 95,
+     "score_before": 75.4
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [],
+    "holding": null
+   },
+   {
+    "ticker": "MU",
+    "name": "Micron Technology, Inc.",
+    "sector": "IT·기술",
+    "industry": "Semiconductors",
+    "as_of": "2027-01-02",
+    "price": 680.03,
+    "market_cap_b": 768.88,
+    "valuation": {
+     "trailing_pe": 6.1341333,
+     "forward_pe": 3.2688854,
+     "peg": null,
+     "pe_trailing_gaap": 6.1,
+     "pe_current_fy": 3.8,
+     "pe_next_fy": 3.3,
+     "pe_ntm_est": 3.6,
+     "eps_current_fy": 180.21565,
+     "eps_next_fy": 208.03116,
+     "eps_ntm_est": 189.45,
+     "forward_pe_yahoo": 3.3,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 12.3,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 1249.3112,
+     "analyst_rating_mean_1buy_5sell": 1.4375,
+     "analysts": 45.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 128.49,
+     "mean": 208.03116,
+     "high": 318.18,
+     "spread_pct": 91.2
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 84.6,
+     "op_margin_pct": 79.7,
+     "roe_pct": 104.5,
+     "revenue_growth_last_q_yoy_pct": 366.3,
+     "eps_growth_last_q_yoy_pct": 795.4,
+     "eps_growth_est_this_fy_pct": 138.6,
+     "eps_growth_est_next_fy_pct": 15.4
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 58.96,
+     "sbc_ttm_b": 1.33,
+     "buyback_ttm_b": 0.65,
+     "fcf_margin_pct": 51.8,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -0.45,
+     "share_count_change_pct": 0.8,
+     "share_count_span": "2025-08→2026-08"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 208.03116,
+     "chg_7d_pct": 1.11,
+     "chg_30d_pct": 1.98,
+     "chg_90d_pct": 1.21,
+     "up_revisions_30d": 1.0,
+     "down_revisions_30d": 4.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2026-02",
+      "actual": 12.2,
+      "estimate": 9.15866,
+      "surprise_pct": 33.2
+     },
+     {
+      "quarter": "2026-05",
+      "actual": 25.11,
+      "estimate": 20.68603,
+      "surprise_pct": 21.4
+     },
+     {
+      "quarter": "2026-08",
+      "actual": 33.42,
+      "estimate": 31.81801,
+      "surprise_pct": 5.0
+     },
+     {
+      "quarter": "2026-11",
+      "actual": 39.93,
+      "estimate": 38.44403,
+      "surprise_pct": 3.9
+     }
+    ],
+    "next_earnings": "2027-03-24",
+    "return_1y_pct": 115.8,
+    "from_52w_high_pct": -43.9,
+    "quant_score": {
+     "score": 76.5,
+     "quality": 93,
+     "health": 73,
+     "value": 82,
+     "revisions": 60,
+     "score_before": 74.4
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [],
+    "holding": null
+   },
+   {
+    "ticker": "FIX",
+    "name": "Comfort Systems USA, Inc.",
+    "sector": "산업재",
+    "industry": "Engineering & Construction",
+    "as_of": "2027-01-02",
+    "price": 1153.66,
+    "market_cap_b": 40.36,
+    "valuation": {
+     "trailing_pe": 24.917065,
+     "forward_pe": 17.138786,
+     "peg": null,
+     "pe_trailing_gaap": 24.9,
+     "pe_current_fy": 22.7,
+     "pe_next_fy": 17.1,
+     "pe_ntm_est": 17.1,
+     "eps_current_fy": 50.90677,
+     "eps_next_fy": 67.31282,
+     "eps_ntm_est": 67.31,
+     "forward_pe_yahoo": 17.1,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 6.1,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 1654.6154,
+     "analyst_rating_mean_1buy_5sell": null,
+     "analysts": 13.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 62.75,
+     "mean": 67.31282,
+     "high": 71.32,
+     "spread_pct": 12.7
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 25.7,
+     "op_margin_pct": 16.8,
+     "roe_pct": 58.6,
+     "revenue_growth_last_q_yoy_pct": 53.7,
+     "eps_growth_last_q_yoy_pct": 68.6,
+     "eps_growth_est_this_fy_pct": 76.3,
+     "eps_growth_est_next_fy_pct": 32.2
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 2.44,
+     "sbc_ttm_b": 0.04,
+     "buyback_ttm_b": 0.44,
+     "fcf_margin_pct": 19.5,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -0.81,
+     "share_count_change_pct": -0.2,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 67.31282,
+     "chg_7d_pct": 0.19,
+     "chg_30d_pct": 0.24,
+     "chg_90d_pct": 11.86,
+     "up_revisions_30d": 9.0,
+     "down_revisions_30d": 0.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": 9.37,
+      "estimate": 6.75492,
+      "surprise_pct": 38.7
+     },
+     {
+      "quarter": "2026-03",
+      "actual": 10.51,
+      "estimate": 6.80521,
+      "surprise_pct": 54.4
+     },
+     {
+      "quarter": "2026-06",
+      "actual": 12.53,
+      "estimate": 10.45514,
+      "surprise_pct": 19.9
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 13.91,
+      "estimate": 12.85102,
+      "surprise_pct": 8.2
+     }
+    ],
+    "next_earnings": "2027-02-18",
+    "return_1y_pct": 15.2,
+    "from_52w_high_pct": -44.1,
+    "quant_score": {
+     "score": 75.2,
+     "quality": 68,
+     "health": 74,
+     "value": 70,
+     "revisions": 86,
+     "score_before": 74.4
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [],
+    "holding": null
+   },
+   {
+    "ticker": "APP",
+    "name": "Applovin Corporation",
+    "sector": "커뮤니케이션",
+    "industry": "Advertising Agencies",
+    "as_of": "2027-01-02",
+    "price": 493.24,
+    "market_cap_b": 163.42,
+    "valuation": {
+     "trailing_pe": 33.214813,
+     "forward_pe": 22.80013,
+     "peg": null,
+     "pe_trailing_gaap": 33.2,
+     "pe_current_fy": 30.3,
+     "pe_next_fy": 23.7,
+     "pe_ntm_est": 23.7,
+     "eps_current_fy": 16.30225,
+     "eps_next_fy": 20.83553,
+     "eps_ntm_est": 20.84,
+     "forward_pe_yahoo": 22.8,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 3.0,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 491.27676,
+     "analyst_rating_mean_1buy_5sell": 1.5,
+     "analysts": 34.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 17.53,
+     "mean": 20.83553,
+     "high": 23.11,
+     "spread_pct": 26.8
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 88.8,
+     "op_margin_pct": 77.8,
+     "roe_pct": 210.1,
+     "revenue_growth_last_q_yoy_pct": 55.5,
+     "eps_growth_last_q_yoy_pct": 75.5,
+     "eps_growth_est_this_fy_pct": 63.2,
+     "eps_growth_est_next_fy_pct": 24.5
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 4.87,
+     "sbc_ttm_b": null,
+     "buyback_ttm_b": 3.23,
+     "fcf_margin_pct": 64.1,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": 0.06,
+     "share_count_change_pct": -2.13,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 20.83553,
+     "chg_7d_pct": 0.0,
+     "chg_30d_pct": 0.53,
+     "chg_90d_pct": 4.06,
+     "up_revisions_30d": 18.0,
+     "down_revisions_30d": 5.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": 3.24,
+      "estimate": 2.94408,
+      "surprise_pct": 10.1
+     },
+     {
+      "quarter": "2026-03",
+      "actual": 3.56,
+      "estimate": 3.44326,
+      "surprise_pct": 3.4
+     },
+     {
+      "quarter": "2026-06",
+      "actual": 3.76,
+      "estimate": 3.74407,
+      "surprise_pct": 0.4
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 4.3,
+      "estimate": 4.03057,
+      "surprise_pct": 6.7
+     }
+    ],
+    "next_earnings": "2027-02-10",
+    "return_1y_pct": -20.2,
+    "from_52w_high_pct": -26.2,
+    "quant_score": {
+     "score": 70.1,
+     "quality": 95,
+     "health": 69,
+     "value": 37,
+     "revisions": 77,
+     "score_before": 69.3
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "M1 대가 최근분기 매수: Stan Druckenmiller (+5점)"
+    ],
+    "holding": null
+   },
+   {
+    "ticker": "VRT",
+    "name": "Vertiv Holdings, LLC",
+    "sector": "산업재",
+    "industry": "Electrical Equipment & Parts",
+    "as_of": "2027-01-02",
+    "price": 176.13,
+    "market_cap_b": 67.82,
+    "valuation": {
+     "trailing_pe": 32.921497,
+     "forward_pe": 17.837992,
+     "peg": null,
+     "pe_trailing_gaap": 32.9,
+     "pe_current_fy": 24.5,
+     "pe_next_fy": 17.7,
+     "pe_ntm_est": 17.7,
+     "eps_current_fy": 7.19072,
+     "eps_next_fy": 9.92854,
+     "eps_ntm_est": 9.93,
+     "forward_pe_yahoo": 17.8,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 4.6,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 306.886,
+     "analyst_rating_mean_1buy_5sell": 1.4375,
+     "analysts": 30.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 8.729,
+     "mean": 9.92854,
+     "high": 11.89,
+     "spread_pct": 31.8
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 38.1,
+     "op_margin_pct": 21.1,
+     "roe_pct": 46.6,
+     "revenue_growth_last_q_yoy_pct": 61.2,
+     "eps_growth_last_q_yoy_pct": 91.2,
+     "eps_growth_est_this_fy_pct": 71.2,
+     "eps_growth_est_next_fy_pct": 38.1
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 3.11,
+     "sbc_ttm_b": 0.06,
+     "buyback_ttm_b": null,
+     "fcf_margin_pct": 23.9,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -0.11,
+     "share_count_change_pct": 0.72,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 9.92854,
+     "chg_7d_pct": 0.0,
+     "chg_30d_pct": 0.23,
+     "chg_90d_pct": 8.22,
+     "up_revisions_30d": 27.0,
+     "down_revisions_30d": 1.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": 1.36,
+      "estimate": 1.29646,
+      "surprise_pct": 4.9
+     },
+     {
+      "quarter": "2026-03",
+      "actual": 1.17,
+      "estimate": 1.0115,
+      "surprise_pct": 15.7
+     },
+     {
+      "quarter": "2026-06",
+      "actual": 1.52,
+      "estimate": 1.42824,
+      "surprise_pct": 6.4
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 2.21,
+      "estimate": 1.82366,
+      "surprise_pct": 21.2
+     }
+    ],
+    "next_earnings": "2027-02-10",
+    "return_1y_pct": 0.4,
+    "from_52w_high_pct": -53.1,
+    "quant_score": {
+     "score": 73.2,
+     "quality": 74,
+     "health": 71,
+     "value": 64,
+     "revisions": 82,
+     "score_before": 72.9
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [],
+    "holding": null
+   },
+   {
+    "ticker": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "sector": "IT·기술",
+    "industry": "Software - Infrastructure",
+    "as_of": "2027-01-02",
+    "price": 269.57,
+    "market_cap_b": 277.82,
+    "valuation": {
+     "trailing_pe": 2246.4167,
+     "forward_pe": 162.38474,
+     "peg": null,
+     "pe_trailing_gaap": 2246.4,
+     "pe_current_fy": 210.1,
+     "pe_next_fy": 162.4,
+     "pe_ntm_est": 165.4,
+     "eps_current_fy": 1.28336,
+     "eps_next_fy": 1.66007,
+     "eps_ntm_est": 1.63,
+     "forward_pe_yahoo": 162.4,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 0.64,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 254.80412,
+     "analyst_rating_mean_1buy_5sell": 1.63462,
+     "analysts": 51.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 1.52,
+     "mean": 1.66007,
+     "high": 2.02,
+     "spread_pct": 30.1
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 75.4,
+     "op_margin_pct": -1.3,
+     "roe_pct": 2.3,
+     "revenue_growth_last_q_yoy_pct": 28.3,
+     "eps_growth_last_q_yoy_pct": null,
+     "eps_growth_est_this_fy_pct": 37.6,
+     "eps_growth_est_next_fy_pct": 29.3
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 1.52,
+     "sbc_ttm_b": 1.24,
+     "buyback_ttm_b": null,
+     "fcf_margin_pct": 29.5,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -23.68,
+     "share_count_change_pct": 2.05,
+     "share_count_span": "2025-07→2026-07"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 1.66007,
+     "chg_7d_pct": 0.05,
+     "chg_30d_pct": 3.02,
+     "chg_90d_pct": 3.36,
+     "up_revisions_30d": 46.0,
+     "down_revisions_30d": 3.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2026-01",
+      "actual": 0.28,
+      "estimate": 0.2757,
+      "surprise_pct": 1.6
+     },
+     {
+      "quarter": "2026-04",
+      "actual": 0.275,
+      "estimate": 0.26686,
+      "surprise_pct": 3.0
+     },
+     {
+      "quarter": "2026-07",
+      "actual": 0.31,
+      "estimate": 0.29141,
+      "surprise_pct": 6.4
+     },
+     {
+      "quarter": "2026-10",
+      "actual": 0.34,
+      "estimate": 0.31141,
+      "surprise_pct": 9.2
+     }
+    ],
+    "next_earnings": "2027-03-02",
+    "return_1y_pct": 137.7,
+    "from_52w_high_pct": -3.3,
+    "quant_score": {
+     "score": 61.5,
+     "quality": 59,
+     "health": 78,
+     "value": 22,
+     "revisions": 86,
+     "score_before": 61.8
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "흑자전환 임박(다음 분기 EPS 컨센서스 흑자) (+10점)"
+    ],
+    "holding": null
+   },
+   {
+    "ticker": "NUE",
+    "name": "Nucor Corporation",
+    "sector": "소재",
+    "industry": "Steel",
+    "as_of": "2027-01-02",
+    "price": 273.97,
+    "market_cap_b": 61.63,
+    "valuation": {
+     "trailing_pe": 17.45032,
+     "forward_pe": 10.885069,
+     "peg": null,
+     "pe_trailing_gaap": 17.5,
+     "pe_current_fy": 13.5,
+     "pe_next_fy": 10.9,
+     "pe_ntm_est": 10.9,
+     "eps_current_fy": 20.32291,
+     "eps_next_fy": 25.16934,
+     "eps_ntm_est": 25.17,
+     "forward_pe_yahoo": 10.9,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 4.3,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 306.1875,
+     "analyst_rating_mean_1buy_5sell": 1.47059,
+     "analysts": 16.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 17.36,
+     "mean": 25.16934,
+     "high": 30.36,
+     "spread_pct": 51.7
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 17.4,
+     "op_margin_pct": 13.3,
+     "roe_pct": 17.6,
+     "revenue_growth_last_q_yoy_pct": 32.0,
+     "eps_growth_last_q_yoy_pct": 120.5,
+     "eps_growth_est_this_fy_pct": 163.6,
+     "eps_growth_est_next_fy_pct": 23.8
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 2.66,
+     "sbc_ttm_b": 0.16,
+     "buyback_ttm_b": 1.08,
+     "fcf_margin_pct": 6.8,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": 0.52,
+     "share_count_change_pct": -1.71,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 25.16934,
+     "chg_7d_pct": 4.04,
+     "chg_30d_pct": 9.68,
+     "chg_90d_pct": 27.57,
+     "up_revisions_30d": 6.0,
+     "down_revisions_30d": 0.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": 1.73,
+      "estimate": 1.80898,
+      "surprise_pct": -4.4
+     },
+     {
+      "quarter": "2026-03",
+      "actual": 3.23,
+      "estimate": 2.81668,
+      "surprise_pct": 14.7
+     },
+     {
+      "quarter": "2026-06",
+      "actual": 4.84,
+      "estimate": 4.52584,
+      "surprise_pct": 6.9
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 5.8,
+      "estimate": 5.82795,
+      "surprise_pct": -0.5
+     }
+    ],
+    "next_earnings": "2027-01-27",
+    "return_1y_pct": 63.4,
+    "from_52w_high_pct": -3.3,
+    "quant_score": {
+     "score": 70.1,
+     "quality": 48,
+     "health": 65,
+     "value": 64,
+     "revisions": 96,
+     "score_before": 68.3
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "M3 실적 개선 기업 (+3점)"
+    ],
+    "holding": null
+   },
+   {
+    "ticker": "MSTR",
+    "name": "Strategy Inc",
+    "sector": "IT·기술",
+    "industry": "Software - Application",
+    "as_of": "2027-01-02",
+    "price": 64.1,
+    "market_cap_b": 28.24,
+    "valuation": {
+     "trailing_pe": null,
+     "forward_pe": 3.7180974,
+     "peg": null,
+     "pe_trailing_gaap": null,
+     "pe_current_fy": null,
+     "pe_next_fy": 2.6,
+     "pe_ntm_est": 2.6,
+     "eps_current_fy": -22.8404,
+     "eps_next_fy": 25.09206,
+     "eps_ntm_est": 25.09,
+     "forward_pe_yahoo": 3.7,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": -0.1,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 204.66667,
+     "analyst_rating_mean_1buy_5sell": 1.25,
+     "analysts": 15.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": -4.28,
+     "mean": 25.09206,
+     "high": 69.86,
+     "spread_pct": 295.5
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 67.8,
+     "op_margin_pct": -1100.1,
+     "roe_pct": -21.6,
+     "revenue_growth_last_q_yoy_pct": -2.5,
+     "eps_growth_last_q_yoy_pct": 431.5,
+     "eps_growth_est_this_fy_pct": null,
+     "eps_growth_est_next_fy_pct": 199.4
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": -17.37,
+     "sbc_ttm_b": 0.05,
+     "buyback_ttm_b": null,
+     "fcf_margin_pct": -5.7,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": null,
+     "share_count_change_pct": 46.97,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 25.09206,
+     "chg_7d_pct": 4.25,
+     "chg_30d_pct": 17.55,
+     "chg_90d_pct": 90.96,
+     "up_revisions_30d": 3.0,
+     "down_revisions_30d": 2.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": -42.93,
+      "estimate": -20.99,
+      "surprise_pct": -104.5
+     },
+     {
+      "quarter": "2026-03",
+      "actual": -38.25,
+      "estimate": -15.326,
+      "surprise_pct": -149.6
+     },
+     {
+      "quarter": "2026-06",
+      "actual": -24.45,
+      "estimate": 3.07433,
+      "surprise_pct": -895.3
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 44.75,
+      "estimate": 22.88906,
+      "surprise_pct": 95.5
+     }
+    ],
+    "next_earnings": "2027-02-04",
+    "return_1y_pct": -59.2,
+    "from_52w_high_pct": -67.3,
+    "quant_score": {
+     "score": 51.3,
+     "quality": 33,
+     "health": 28,
+     "value": 51,
+     "revisions": 83,
+     "score_before": 50.9
+    },
+    "data_conflicts": [
+     {
+      "metric": "다음 회계연도 EPS",
+      "values": {
+       "forwardEps": 17.24,
+       "추정치 추이(+1y)": 25.09206
+      },
+      "why": "추정 PER 기준 EPS 불일치"
+     }
+    ],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "흑자전환 임박(다음 분기 EPS 컨센서스 흑자) (+10점)"
+    ],
+    "holding": null
+   },
+   {
+    "ticker": "CRCL",
+    "name": "Circle Internet Group, Inc.",
+    "sector": "금융",
+    "industry": "Capital Markets",
+    "as_of": "2027-01-02",
+    "price": 43.89,
+    "market_cap_b": 11.26,
+    "valuation": {
+     "trailing_pe": 26.439758,
+     "forward_pe": 35.582542,
+     "peg": null,
+     "pe_trailing_gaap": 26.4,
+     "pe_current_fy": 34.1,
+     "pe_next_fy": 35.4,
+     "pe_ntm_est": 35.4,
+     "eps_current_fy": 1.28829,
+     "eps_next_fy": 1.24013,
+     "eps_ntm_est": 1.24,
+     "forward_pe_yahoo": 35.6,
+     "forward_pe_yahoo_basis": "Yahoo forwardPE = 현재가 ÷ 다음 회계연도 컨센서스 EPS (향후 12개월 아님)",
+     "fcf_yield_pct": 5.9,
+     "fcf_yield_basis": "AI 검증 확정값",
+     "analyst_target_mean": 85.83769,
+     "analyst_rating_mean_1buy_5sell": 2.375,
+     "analysts": 26.0
+    },
+    "eps_estimate_range_next_fy": {
+     "low": 0.65,
+     "mean": 1.24013,
+     "high": 1.65,
+     "spread_pct": 80.6
+    },
+    "growth_profitability": {
+     "gross_margin_pct": 26.6,
+     "op_margin_pct": 11.3,
+     "roe_pct": 13.4,
+     "revenue_growth_last_q_yoy_pct": 16.9,
+     "eps_growth_last_q_yoy_pct": 32.1,
+     "eps_growth_est_this_fy_pct": -42.0,
+     "eps_growth_est_next_fy_pct": -9.4
+    },
+    "cash_debt_dilution": {
+     "fcf_ttm_b": 0.7,
+     "sbc_ttm_b": 0.21,
+     "buyback_ttm_b": null,
+     "fcf_margin_pct": 22.1,
+     "fcf_margin_basis": "AI 검증 확정값 (공식 현금흐름표)",
+     "revenue_ttm_b": null,
+     "net_debt_to_ebitda": -4.68,
+     "share_count_change_pct": 7.47,
+     "share_count_span": "2025-09→2026-09"
+    },
+    "estimate_revisions_next_fy_eps": {
+     "current": 1.24013,
+     "chg_7d_pct": -0.61,
+     "chg_30d_pct": -4.53,
+     "chg_90d_pct": -10.69,
+     "up_revisions_30d": 4.0,
+     "down_revisions_30d": 7.0
+    },
+    "quarterly": {
+     "periods": [],
+     "revenue_b": [],
+     "op_margin_pct": [],
+     "diluted_eps": []
+    },
+    "annual_revenue_b": [],
+    "eps_surprises": [
+     {
+      "quarter": "2025-12",
+      "actual": 0.43,
+      "estimate": 0.16199,
+      "surprise_pct": 165.5
+     },
+     {
+      "quarter": "2026-03",
+      "actual": 0.21,
+      "estimate": 0.1771,
+      "surprise_pct": 18.6
+     },
+     {
+      "quarter": "2026-06",
+      "actual": 0.18,
+      "estimate": 0.15958,
+      "surprise_pct": 12.8
+     },
+     {
+      "quarter": "2026-09",
+      "actual": 0.84,
+      "estimate": 0.39063,
+      "surprise_pct": 115.0
+     }
+    ],
+    "next_earnings": "2027-02-24",
+    "return_1y_pct": -47.4,
+    "from_52w_high_pct": -67.0,
+    "quant_score": {
+     "score": 38.6,
+     "quality": 40,
+     "health": 78,
+     "value": 34,
+     "revisions": 15,
+     "score_before": 33.9
+    },
+    "data_conflicts": [],
+    "cycle_check": null,
+    "dashboard_signals": [
+     "M1 대가 상위보유: Cathie Wood (+3점)",
+     "M1 대가 최근분기 매수: Cathie Wood (+5점)"
+    ],
+    "holding": null
+   }
+  ],
+  "scores": {
+   "JBL": {
+    "score": 70.8,
+    "quality": 51,
+    "health": 60,
+    "value": 67,
+    "revisions": 97,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 3.9,
+    "fcf_yield_pct": 5.1,
+    "net_debt_ebitda": 0.94,
+    "parts": {
+     "quality": {
+      "gross": 0.0579,
+      "op": 0.0811,
+      "roe": 0.9566,
+      "fcf_margin": 0.20910973084886128,
+      "rev_growth": 0.9266,
+      "eps_growth": 0.8496
+     },
+     "health": {
+      "net_debt": 0.6488,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.8043,
+      "fcf_yield": 0.7065217391304348,
+      "peg": 0.5
+     },
+     "revisions": 0.9715
+    },
+    "score_before": 70.8,
+    "rescored": {
+     "fcf_margin": 0.039,
+     "fcf_yield": 0.051
+    }
+   },
+   "NVDA": {
+    "score": 75.0,
+    "quality": 96,
+    "health": 71,
+    "value": 69,
+    "revisions": 65,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 41.1,
+    "fcf_yield_pct": 4.4,
+    "net_debt_ebitda": -0.16,
+    "parts": {
+     "quality": {
+      "gross": 0.8745,
+      "op": 0.9826,
+      "roe": 0.9793,
+      "fcf_margin": 0.9523809523809523,
+      "rev_growth": 0.9788,
+      "eps_growth": 0.9629
+     },
+     "health": {
+      "net_debt": 0.8595,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.9239,
+      "fcf_yield": 0.6521739130434783,
+      "peg": 0.5
+     },
+     "revisions": 0.6528
+    },
+    "score_before": 73.0,
+    "rescored": {
+     "fcf_margin": 0.41100000000000003,
+     "fcf_yield": 0.044000000000000004
+    }
+   },
+   "NTAP": {
+    "score": 77.2,
+    "quality": 79,
+    "health": 73,
+    "value": 57,
+    "revisions": 95,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 24.0,
+    "fcf_yield_pct": 5.0,
+    "net_debt_ebitda": -0.39,
+    "parts": {
+     "quality": {
+      "gross": 0.8108,
+      "op": 0.6757,
+      "roe": 0.9793,
+      "fcf_margin": 0.8146997929606625,
+      "rev_growth": 0.8813,
+      "eps_growth": 0.5938
+     },
+     "health": {
+      "net_debt": 0.8926,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.5109,
+      "fcf_yield": 0.7065217391304348,
+      "peg": 0.5
+     },
+     "revisions": 0.9521
+    },
+    "score_before": 75.4,
+    "rescored": {
+     "fcf_margin": 0.24,
+     "fcf_yield": 0.05
+    }
+   },
+   "MU": {
+    "score": 76.5,
+    "quality": 93,
+    "health": 73,
+    "value": 82,
+    "revisions": 60,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 51.8,
+    "fcf_yield_pct": 12.3,
+    "net_debt_ebitda": -0.45,
+    "parts": {
+     "quality": {
+      "gross": 0.944,
+      "op": 1.0,
+      "roe": 0.9793,
+      "fcf_margin": 0.979296066252588,
+      "rev_growth": 0.9961,
+      "eps_growth": 0.709
+     },
+     "health": {
+      "net_debt": 0.9008,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.9891,
+      "fcf_yield": 0.9782608695652174,
+      "peg": 0.5
+     },
+     "revisions": 0.5985
+    },
+    "score_before": 74.4,
+    "rescored": {
+     "fcf_margin": 0.518,
+     "fcf_yield": 0.12300000000000001
+    }
+   },
+   "FIX": {
+    "score": 75.2,
+    "quality": 68,
+    "health": 74,
+    "value": 70,
+    "revisions": 86,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 19.5,
+    "fcf_yield_pct": 6.1,
+    "net_debt_ebitda": -0.81,
+    "parts": {
+     "quality": {
+      "gross": 0.1988,
+      "op": 0.3996,
+      "roe": 0.8967,
+      "fcf_margin": 0.7432712215320911,
+      "rev_growth": 0.9363,
+      "eps_growth": 0.8926
+     },
+     "health": {
+      "net_debt": 0.9236,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.7125,
+      "fcf_yield": 0.8831168831168831,
+      "peg": 0.5
+     },
+     "revisions": 0.8636
+    },
+    "score_before": 74.4,
+    "rescored": {
+     "fcf_margin": 0.195,
+     "fcf_yield": 0.061
+    }
+   },
+   "APP": {
+    "score": 70.1,
+    "quality": 95,
+    "health": 69,
+    "value": 37,
+    "revisions": 77,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 64.1,
+    "fcf_yield_pct": 3.0,
+    "net_debt_ebitda": 0.06,
+    "parts": {
+     "quality": {
+      "gross": 0.9614,
+      "op": 0.9981,
+      "roe": 0.9793,
+      "fcf_margin": 0.9937888198757764,
+      "rev_growth": 0.945,
+      "eps_growth": 0.8398
+     },
+     "health": {
+      "net_debt": 0.8285,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.1818,
+      "fcf_yield": 0.43478260869565216,
+      "peg": 0.5
+     },
+     "revisions": 0.7702
+    },
+    "score_before": 69.3,
+    "rescored": {
+     "fcf_margin": 0.6409999999999999,
+     "fcf_yield": 0.03
+    }
+   },
+   "VRT": {
+    "score": 73.2,
+    "quality": 74,
+    "health": 71,
+    "value": 64,
+    "revisions": 82,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 23.9,
+    "fcf_yield_pct": 4.6,
+    "net_debt_ebitda": -0.11,
+    "parts": {
+     "quality": {
+      "gross": 0.3649,
+      "op": 0.5425,
+      "roe": 0.8595,
+      "fcf_margin": 0.8136645962732919,
+      "rev_growth": 0.9575,
+      "eps_growth": 0.9102
+     },
+     "health": {
+      "net_debt": 0.8533,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.6625,
+      "fcf_yield": 0.7532467532467533,
+      "peg": 0.5
+     },
+     "revisions": 0.8202
+    },
+    "score_before": 72.9,
+    "rescored": {
+     "fcf_margin": 0.239,
+     "fcf_yield": 0.046
+    }
+   },
+   "CRWD": {
+    "score": 61.5,
+    "quality": 59,
+    "health": 78,
+    "value": 22,
+    "revisions": 86,
+    "eligible": true,
+    "turnaround": true,
+    "fcf_margin_pct": 29.5,
+    "fcf_yield_pct": 0.64,
+    "net_debt_ebitda": -23.68,
+    "parts": {
+     "quality": {
+      "gross": 0.8803,
+      "op": 0.0116,
+      "roe": 0.0744,
+      "fcf_margin": 0.8757763975155279,
+      "rev_growth": 0.8407,
+      "eps_growth": 0.8711
+     },
+     "health": {
+      "net_debt": 1.0,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.0109,
+      "fcf_yield": 0.14130434782608695,
+      "peg": 0.5
+     },
+     "revisions": 0.8551
+    },
+    "score_before": 61.8,
+    "rescored": {
+     "fcf_margin": 0.295,
+     "fcf_yield": 0.0064
+    }
+   },
+   "NUE": {
+    "score": 70.1,
+    "quality": 48,
+    "health": 65,
+    "value": 64,
+    "revisions": 96,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 6.8,
+    "fcf_yield_pct": 4.3,
+    "net_debt_ebitda": 0.52,
+    "parts": {
+     "quality": {
+      "gross": 0.112,
+      "op": 0.2761,
+      "roe": 0.5103,
+      "fcf_margin": 0.3146997929606625,
+      "rev_growth": 0.862,
+      "eps_growth": 0.834
+     },
+     "health": {
+      "net_debt": 0.7459,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.7895,
+      "fcf_yield": 0.631578947368421,
+      "peg": 0.5
+     },
+     "revisions": 0.9618
+    },
+    "score_before": 68.3,
+    "rescored": {
+     "fcf_margin": 0.068,
+     "fcf_yield": 0.043
+    }
+   },
+   "MSTR": {
+    "score": 51.3,
+    "quality": 33,
+    "health": 28,
+    "value": 51,
+    "revisions": 83,
+    "eligible": true,
+    "turnaround": true,
+    "fcf_margin_pct": -5.7,
+    "fcf_yield_pct": -0.1,
+    "net_debt_ebitda": null,
+    "parts": {
+     "quality": {
+      "gross": 0.7973,
+      "op": 0.0019,
+      "roe": 0.0124,
+      "fcf_margin": 0.08695652173913043,
+      "rev_growth": 0.084,
+      "eps_growth": 0.9824
+     },
+     "health": {
+      "net_debt": 0.5,
+      "fcf_positive": 0.0
+     },
+     "value": {
+      "fwd_pe": 0.9674,
+      "fcf_yield": 0.05434782608695652,
+      "peg": 0.5
+     },
+     "revisions": 0.8285
+    },
+    "score_before": 50.9,
+    "rescored": {
+     "fcf_margin": -0.057,
+     "fcf_yield": -0.001
+    }
+   },
+   "CRCL": {
+    "score": 38.6,
+    "quality": 40,
+    "health": 78,
+    "value": 34,
+    "revisions": 15,
+    "eligible": true,
+    "turnaround": false,
+    "fcf_margin_pct": 22.1,
+    "fcf_yield_pct": 5.9,
+    "net_debt_ebitda": -4.68,
+    "parts": {
+     "quality": {
+      "gross": 0.2104,
+      "op": 0.2162,
+      "roe": 0.3967,
+      "fcf_margin": 0.7888198757763976,
+      "rev_growth": 0.721,
+      "eps_growth": 0.0625
+     },
+     "health": {
+      "net_debt": 0.9897,
+      "fcf_positive": 1.0
+     },
+     "value": {
+      "fwd_pe": 0.0411,
+      "fcf_yield": 0.4772727272727273,
+      "peg": 0.5
+     },
+     "revisions": 0.1526
+    },
+    "score_before": 33.9,
+    "rescored": {
+     "fcf_margin": 0.221,
+     "fcf_yield": 0.059000000000000004
+    }
+   }
+  },
+  "snaps": {
+   "JBL": {
+    "name": "Jabil Inc.",
+    "sector": "Technology",
+    "price": 286.92,
+    "eps_next_fy": 27.74094
+   },
+   "NVDA": {
+    "name": "NVIDIA Corporation",
+    "sector": "Technology",
+    "price": 134.85,
+    "eps_next_fy": 16.64063
+   },
+   "NTAP": {
+    "name": "NetApp, Inc.",
+    "sector": "Technology",
+    "price": 202.35,
+    "eps_next_fy": 12.62279
+   },
+   "MU": {
+    "name": "Micron Technology, Inc.",
+    "sector": "Technology",
+    "price": 680.03,
+    "eps_next_fy": 208.03116
+   },
+   "FIX": {
+    "name": "Comfort Systems USA, Inc.",
+    "sector": "Industrials",
+    "price": 1153.66,
+    "eps_next_fy": 67.31282
+   },
+   "APP": {
+    "name": "Applovin Corporation",
+    "sector": "Communication Services",
+    "price": 493.24,
+    "eps_next_fy": 20.83553
+   },
+   "VRT": {
+    "name": "Vertiv Holdings, LLC",
+    "sector": "Industrials",
+    "price": 176.13,
+    "eps_next_fy": 9.92854
+   },
+   "CRWD": {
+    "name": "CrowdStrike Holdings, Inc.",
+    "sector": "Technology",
+    "price": 269.57,
+    "eps_next_fy": 1.66007
+   },
+   "NUE": {
+    "name": "Nucor Corporation",
+    "sector": "Basic Materials",
+    "price": 273.97,
+    "eps_next_fy": 25.16934
+   },
+   "MSTR": {
+    "name": "Strategy Inc",
+    "sector": "Technology",
+    "price": 64.1,
+    "eps_next_fy": 25.09206
+   },
+   "CRCL": {
+    "name": "Circle Internet Group, Inc.",
+    "sector": "Financial Services",
+    "price": 43.89,
+    "eps_next_fy": 1.24013
+   }
+  },
+  "market_context": {
+   "as_of": "2027-01-02",
+   "sector_eps_revisions_30d": [
+    {
+     "sector": "IT·기술",
+     "chg_pct": 0.15,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "산업재",
+     "chg_pct": 0.03,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "헬스케어",
+     "chg_pct": 0.01,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "유틸리티",
+     "chg_pct": 0.0,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "경기소비재",
+     "chg_pct": -0.03,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "커뮤니케이션",
+     "chg_pct": -0.07,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "필수소비재",
+     "chg_pct": -0.09,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "금융",
+     "chg_pct": -0.12,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "부동산",
+     "chg_pct": -0.18,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "소재",
+     "chg_pct": -0.35,
+     "momentum": "→횡보"
+    },
+    {
+     "sector": "에너지",
+     "chg_pct": -2.41,
+     "momentum": "↓하락중"
+    }
+   ],
+   "cycle_indicators": {
+    "semiconductor_growth_trend": "성장 지속",
+    "capex_trend": "확대",
+    "bull_market_signal": "주의",
+    "summary": "반도체 7종목 중 3종목이 내년 EPS 성장 둔화·역성장 전망. 빅테크 5사 분기 CapEx 전년동기 대비 중앙값 +114%. (컨센서스·재무공시 기반 자동 판정)"
+   },
+   "current_portfolio": [
+    "JBL"
+   ]
+  }
+ },
+ "result": {
+  "week": "2027-01-02",
+  "analyzed_at": "2027-01-02 06:39",
+  "market_brief": {
+   "stance": "중립",
+   "stance_reason": "① 금리: 12/30 공개된 12월 FOMC 의사록에서 '거의 모든 위원'이 추가 인상이 적절할 것이라 봤고, 두 명은 0.5%p 인상도 거론했다. 정책금리는 4.00~4.25%, 10월 PCE 물가는 3.8%(근원 3.3%)이며, 시장은 2027년 말까지 0.25%p 인상 약 3회를 반영한다. 여기에 12/31 브렌트유가 하루 7% 올라 90.33달러(연간 +48%)가 됐고, 정제동 15% 관세(1/1 시행)까지 더해져 물가와 금리 위험은 위쪽이다. ② 이익 모멘텀: 11개 섹터의 30일 EPS 추정치는 IT +0.15%를 포함해 10개가 ±0.4% 안에서 횡보하고, 에너지만 −2.41%로 하향 중이다. 빅테크 5사 분기 설비투자는 전년 대비 중앙값 +114%로 AI 투자는 꺾이지 않았다. 다만 반도체 7종목 중 3종목이 내년 EPS 둔화·역성장 전망이라 강세장 신호는 '주의'다. ③ 심리·가격: 공포·탐욕 지수는 40.7(공포)이고 최근 5일 최저도 41이라 공포 단계는 0, 매수 문턱 완화는 없다. S&P 500(7,266)은 125일선(7,540) 아래에 있고, 시장 모멘텀(13.6)과 정크본드 수요(16.2)는 '극단적 공포'다. 지난 브리핑 대비 물가 위험(유가·관세)은 커졌지만 이익 추정치와 AI 투자에는 변화가 없다. 그래서 스탠스는 중립(개별주 상한 80%)을 유지하되, 인플레이션 재가속 위험을 반영해 상한을 70%로 10%p 낮출 것을 제안한다.",
+   "market_env": "통화정책은 여전히 '인상 지속' 국면이다. 연준은 12월에 9월 이후 두 번째로 0.25%p 올려 4.00~4.25%가 됐고, 의사록에서는 거의 모든 위원이 추가 인상을 예상했다. 시장은 1월 26~27일 회의에서 추가 인상 가능성을 높게 본다. 에너지 쪽에서는 트럼프 대통령이 이란에 대한 대규모 추가 공습을 검토한다는 보도가 나왔다. 12/31 브렌트유는 90.33달러, WTI는 80.87달러로 하루 7%·5.9% 뛰었고, 호르무즈 원유 수출은 전쟁 전의 약 70%에 그친다. 정제동에는 1/1부터 15% 관세가 붙었고(2028년 30%), 코멕스 구리 선물은 하루 약 10% 올랐다. 주가는 S&P 500은 12/31 7,266으로 2025년 말(6,845.50) 대비 약 6% 올라 4년 연속 상승했지만, 12/29(7,393) 이후 이틀 연속 밀렸고 10월 이후 AI·반도체주 조정으로 125일선 아래에서 한 해를 마쳤다. 중국은 12월 제조업 PMI 49.5로 3개월 연속 위축이다.",
+   "key_change": "이번 주 핵심은 '연준의 추가 인상'이 공식 문서로 확인된 데 이어, 유가·구리 급등이라는 새 물가 압력이 한 해의 마지막 날 동시에 나왔다는 점이다. 의사록은 관세·에너지·데이터센터 관련 가격을 인플레이션 상방 위험으로 꼽았다. 동시에 일부 기업이 높은 조달 비용 때문에 한계적·투기적 AI 프로젝트를 재검토한다는 언급도 실었다. AI 투자 자체는 이미 착공된 프로젝트가 당분간 수요를 떠받치지만, 금리가 더 오르면 '다음 단계' AI 투자의 문턱이 높아진다는 뜻이다. 반면 섹터 이익 추정치와 빅테크 설비투자 추세는 지난주와 같아, 스탠스를 한 단계 낮출 만한 이익 측면의 악재는 아직 없다. 보유 종목 JBL에는 24~72시간 안에 새 공시나 가이던스 변화가 없었다.",
+   "next_events": [
+    {
+     "date": "2027-01-04",
+     "event": "2027년 첫 거래일 — 연말 세금 매도 이연 물량과 연초 리밸런싱, 12/31 유가·구리 급등의 반영 여부 확인"
+    },
+    {
+     "date": "2027-01-05",
+     "event": "美 12월 ISM 서비스업 지수·11월 무역수지 — 유가 상승 이후 서비스 물가(지불가격) 지표 확인"
+    },
+    {
+     "date": "2027-01-06~09",
+     "event": "CES 2027(라스베이거스) — 엔비디아 피지컬 AI·로보틱스 전시(젠슨 황 기조연설은 미확정), AI PC·엣지 수요 신호"
+    },
+    {
+     "date": "2027-01-08",
+     "event": "美 12월 고용보고서(BLS) — 직전 실업률 4.0%, 1월 FOMC 전 마지막 고용 지표"
+    },
+    {
+     "date": "2027-01-13",
+     "event": "美 12월 CPI(BLS, 08:30 ET) — 유가 반등 전 물가 흐름과 근원 물가 둔화 여부, 1월 인상 확률의 분수령"
+    },
+    {
+     "date": "2027-01-13~15(예정)",
+     "event": "4분기 어닝시즌 개막: 대형 은행 실적(순이자마진·대손충당금, 기업 대출 수요) — 날짜는 각 사 공지 확인 필요"
+    },
+    {
+     "date": "2027-01 상순(미정)",
+     "event": "美-이란 추가 공습 여부 결정과 캐나다 승용차 관세 35% 인상의 관보 게재(게재 후 1주 이내 시행) — 유가·무역 변동성 변수"
+    },
+    {
+     "date": "2027-01-26~27",
+     "event": "FOMC — 추가 0.25%p 인상 여부와 0.5%p 인상론 확산 여부 (NUE 1/27 실적 발표도 같은 주)"
+    }
+   ],
+   "news": [
+    {
+     "id": 71,
+     "fact": "12/30 공개된 12월 8~9일 FOMC 의사록에서 연준은 만장일치로 0.25%p 인상해 정책금리를 4.00~4.25%로 정했고, '거의 모든 참석자'가 추가 인상이 적절할 것으로 봤다. 두어 명은 물가 진전이 없으면 0.25%p보다 큰 인상도 적절할 수 있다고 했고, 10월 PCE 물가는 3.8%(근원 3.3%)였다.",
+     "interpretation": "2027년에도 '인하 없는 인상 지속'이 기본 경로라는 뜻이다. 의사록은 높은 조달 비용 때문에 일부 기업이 한계적·투기적 AI 프로젝트를 재검토하고 있다고도 적어, 금리가 AI 투자 속도를 늦추는 통로가 처음 공식 문서에 나왔다.",
+     "thesis_impact": "약화",
+     "insight": "고PER 후보(APP 향후 12개월 EPS 기준 약 24배, CRWD)의 멀티플 재평가 여지를 줄이고, AI 데이터센터 투자에 기대는 JBL·VRT·FIX의 FY28 이후 수요 가정에 할인 요인을 더한다. JBL은 향후 12개월 EPS 기준 약 12배로 금리 민감도가 낮아 논리 자체가 흔들리지는 않지만, 비중 확대 근거로는 쓰기 어렵다.",
+     "summary": "12월 FOMC 의사록에서 거의 모든 위원이 추가 인상을 예상했고, 일부는 0.5%p 인상도 거론했다. 정책금리는 4.00~4.25%, 10월 PCE는 3.8%다. 금리가 AI 투자 속도를 늦출 수 있다는 언급이 처음 공식 문서에 실렸다.",
+     "stars": 5,
+     "tickers": [
+      "JBL",
+      "VRT",
+      "APP",
+      "CRWD",
+      "NVDA"
+     ]
+    },
+    {
+     "id": 39,
+     "fact": "12/31 브렌트유는 7% 올라 배럴당 90.33달러, WTI는 5.9% 올라 80.87달러에 마감했다. 2026년 연간 상승률은 브렌트 48%, WTI 약 41%다. 트럼프 대통령이 이란 추가 공습을 검토한다는 뉴욕타임스 보도가 계기였고, 최종 결정은 내려지지 않았다.",
+     "interpretation": "유가 급등은 연준이 꼽은 '에너지발 물가 상방 위험'을 바로 키운다. 12월은 전쟁 발발(2/28) 이후 선박 공격이 가장 많은 달이었고, 호르무즈 원유 수출은 전쟁 전의 약 70%(Kpler)라 공급 회복도 더디다.",
+     "thesis_impact": "약화",
+     "insight": "유가 재상승은 1월 CPI와 FOMC 인상 확률을 끌어올려 성장주 할인율에 불리하다. NUE처럼 에너지 비용 비중이 큰 제조업은 원가 부담이 커진다. 보유 종목 JBL에는 직접 영향이 작지만, 물류비와 고객 설비투자 심리를 통해 간접 영향이 있다.",
+     "summary": "이란 추가 공습 검토 보도에 브렌트유가 12/31 하루 7% 올라 90.33달러가 됐고, 2026년 연간 48% 상승했다. 호르무즈 원유 수출은 전쟁 전의 약 70%에 머물러 에너지발 물가 압력이 다시 커졌다.",
+     "stars": 5,
+     "tickers": [
+      "NUE",
+      "JBL"
+     ]
+    },
+    {
+     "id": 41,
+     "fact": "트럼프 대통령이 12/31 정제동(전기동·선재)에 1/1부터 15% 관세를 부과하고 2028년 1월 1일부터 30%로 올리기로 했다. 코멕스 구리 선물은 약 10% 올라 파운드당 6.031달러로 마감해 2025년 7월 이후 최대 일일 상승폭을 기록했다.",
+     "interpretation": "구리는 전력 장비·배선·냉각 설비의 핵심 원자재라 미국 내 데이터센터 전력 인프라의 원가를 직접 올린다. 동시에 관세 물가를 키워 연준의 인상 논리를 강화한다.",
+     "thesis_impact": "약화",
+     "insight": "VRT(전력·냉각 장비)와 FIX(기계·전기 시공)는 구리 원가 상승을 가격에 얼마나 넘길 수 있는지가 마진 가정의 새 변수가 된다. 수주 잔고가 고정가 계약이면 2027년 상반기 마진이 눌릴 수 있다. JBL은 EMS 특성상 원가 전가 구조가 있어 영향이 제한적이다.",
+     "summary": "정제동에 1/1부터 15%, 2028년부터 30% 관세가 붙는다. 코멕스 구리는 하루 약 10% 뛰어 파운드당 6.03달러가 됐다. 전력·냉각 장비의 원가 부담과 관세발 물가 압력이 함께 커졌다.",
+     "stars": 4,
+     "tickers": [
+      "VRT",
+      "FIX",
+      "JBL"
+     ]
+    },
+    {
+     "id": 0,
+     "fact": "Circle은 12/31 8-K(항목 5.02)로 CFO Jeremy Fox-Geen이 예정대로 퇴임하고 최고회계책임자 Tamara Schulz가 임시 CFO를 맡는다고 공시했다(회사와 이견 없음 명시). 앞서 12/22 8-K(항목 3.02)로는 Variational과 약 3억달러 규모 제휴를 맺으며 그중 최대 2억달러를 미등록 신주로 지급할 수 있다고 밝혔다.",
+     "interpretation": "CFO 교체는 예고된 것이라 회계 문제 신호는 아니지만, 신주를 대가로 쓰는 제휴와 겹쳐 정규 CFO 선임 전까지 자본 정책(희석 관리)에 공백이 생긴다.",
+     "thesis_impact": "약화",
+     "insight": "CRCL은 USDC 유통량 정체(12/28 기준 679억달러)에 최대 2억달러 신주 발행 가능성과 CFO 공백이 더해져 '주당 이익 성장' 가정이 약해졌다. 준비금 수익 증가로 희석을 상쇄할 근거가 아직 없어 확신도 2·관찰을 유지한다.",
+     "summary": "Circle CFO가 예정대로 퇴임해 최고회계책임자가 임시 CFO를 맡았고, 12/22에는 최대 2억달러를 신주로 낼 수 있는 3억달러 제휴를 공시했다. 희석 위험과 자본 정책 공백이 함께 늘었다.",
+     "stars": 3,
+     "tickers": [
+      "CRCL"
+     ]
+    },
+    {
+     "id": 1,
+     "fact": "Strategy는 12/28 8-K에서 12/21~27 주간 비트코인을 사거나 팔지 않았고(보유 855,000 BTC), 보통주 487만765주를 ATM으로 팔아 3억달러를 조달했다고 공시했다. 그중 2억4,260만달러로 STRC 우선주 247만7,886주를 되샀고, 5,740만달러는 달러 현금으로 뒀다.",
+     "interpretation": "보통주를 희석해 우선주를 갚는 구조가 2주 넘게 이어지고 있다. 레버리지는 줄지만 주당 비트코인 보유량은 계속 감소한다.",
+     "thesis_impact": "약화",
+     "insight": "MSTR의 핵심 가정인 'BTC Yield 플러스(주당 BTC 증가)'가 이번 주에도 깨졌다. 확신도 1·관찰을 유지하고, 비트코인 매수 재개나 주당 BTC 증가가 확인되기 전에는 재평가할 이유가 없다.",
+     "summary": "Strategy가 한 주 동안 비트코인을 사지 않고, 보통주 3억달러어치를 팔아 STRC 우선주 2억4,260만달러어치를 되샀다. 레버리지는 줄지만 주당 BTC는 줄었다.",
+     "stars": 3,
+     "tickers": [
+      "MSTR"
+     ]
+    },
+    {
+     "id": 60,
+     "fact": "중국 12월 공식 제조업 PMI는 49.5로 예상과 같았고 3개월 연속 50 아래였다. 비제조업 PMI는 50으로 2개월 연속 위축에서 벗어났다. 신규 주문이 줄었고, 투입·산출 가격지수는 47.1·45.2로 떨어졌다.",
+     "interpretation": "중국 수요 부진과 출고가 하락은 글로벌 제조업·원자재 수요에 부담이지만, 미국으로 수출되는 상품 가격을 낮춰 물가를 일부 상쇄할 수 있다.",
+     "thesis_impact": "변화 없음",
+     "insight": "NUE의 철강 가격 가정에는 중국산 저가 물량 압력이 이어진다는 점을 재확인한다(미국 관세로 직접 유입은 제한적). AI 인프라 후보(JBL·VRT·MU)의 수요 가정과는 관련이 적다.",
+     "summary": "중국 12월 제조업 PMI가 49.5로 3개월 연속 위축이었고, 출고가 지수도 45.2로 떨어졌다. 비제조업은 50으로 회복했다. 글로벌 제조업 수요는 여전히 약하다.",
+     "stars": 3,
+     "tickers": [
+      "NUE"
+     ]
+    },
+    {
+     "id": 5,
+     "fact": "AppLovin은 12/18 8-K(항목 8.01)로 12월 18일자로 본사 법인 소재지를 델라웨어에서 네바다로 옮겼다고 공시했다. 주식은 1:1로 전환되며 사업·경영진·자산·부채에는 변화가 없고, 일부 주주 권리는 바뀌었다.",
+     "interpretation": "네바다 이전은 경영진·지배주주에 대한 소송 위험을 줄이는 대신 소수주주 보호를 약하게 만든다는 평가가 일반적이다. 실적에는 영향이 없다.",
+     "thesis_impact": "변화 없음",
+     "insight": "APP의 투자 논리(광고 플랫폼 수익성)에는 변화가 없다. 다만 Culper 공매도 보고서로 지배구조 할인이 거론되는 상황이라, 멀티플 확대의 근거는 약해진다. '관찰'과 매수 기준가 318달러를 유지한다.",
+     "summary": "AppLovin이 법인 소재지를 델라웨어에서 네바다로 옮겼다. 사업에는 변화가 없지만 일부 주주 권리가 바뀌어 지배구조 할인 논의가 붙을 수 있다.",
+     "stars": 2,
+     "tickers": [
+      "APP"
+     ]
+    },
+    {
+     "id": 28,
+     "fact": "뉴욕주 AI 안전법(RAISE Act)이 1/1 시행돼 OpenAI·Anthropic·구글·메타 등 대형 AI 개발사 6곳에 안전 프로토콜 공개와 사고 보고 의무가 생겼다.",
+     "interpretation": "주 단위 AI 규제가 실제 시행 단계에 들어가 대형 모델 개발사의 준법 비용이 늘어난다. 다만 설비투자 규모를 바꿀 만한 수준은 아니다.",
+     "thesis_impact": "변화 없음",
+     "insight": "AI 인프라 수요(NVDA·MU·JBL·VRT)의 최종 고객인 대형 AI 개발사의 투자 계획을 바꿀 규제는 아니다. 연방 차원 규제로 번지는지는 지켜본다.",
+     "summary": "뉴욕주 AI 안전법이 1/1 시행돼 대형 AI 개발사 6곳에 안전 프로토콜 공개와 사고 보고 의무가 생겼다. 준법 비용은 늘지만 AI 투자 규모를 바꿀 수준은 아니다.",
+     "stars": 2,
+     "tickers": [
+      "NVDA"
+     ]
+    },
+    {
+     "title": "S&P 500 Up 8% in 2026, Set for Longest Yearly Run Since 2007",
+     "source": "Gotrade News (AP 인용)",
+     "url": "https://www.heygotrade.com/en/news/sp-500-longest-yearly-run-since-2007/",
+     "published": "2026-12-30",
+     "kind": "뉴스",
+     "fact": "AP 집계로 S&P 500은 12/29 7,393.40(연초 대비 약 +8%)에 마감했고, 대시보드 기준 12/31에는 7,266으로 밀려 2025년 말(6,845.50) 대비 약 +6%로 한 해를 마쳤다. 4년 연속 상승으로, 가격 기준 2007년 이후 가장 긴 연속 상승이다.",
+     "interpretation": "연간으로는 플러스지만 마지막 이틀 동안 약 1.7% 밀려 125일선(7,540) 아래에서 끝났다. 10월 이후 AI·반도체 주도주가 빠지고 나머지 종목이 버틴 '좁아진 시장'이 연초로 이어진다.",
+     "thesis_impact": "변화 없음",
+     "insight": "지수가 125일선 아래라 공포·탐욕의 '시장 모멘텀'(13.6)이 극단적 공포에 머물러 있지만, 공포 단계 0이라 매수 문턱 완화는 없다. 후보 종목은 지수 흐름이 아니라 개별 매수 기준가(JBL 303·MU 660·VRT 165달러) 도달 여부로 판단한다는 원칙을 유지한다.",
+     "summary": "S&P 500은 2026년을 약 6% 상승으로 마쳐 4년 연속 올랐지만, 마지막 이틀 밀리며 125일선 아래에서 끝났다. AI 주도주 조정 뒤 좁아진 시장이 연초로 이어진다.",
+     "stars": 3,
+     "tickers": [
+      "JBL",
+      "MU",
+      "VRT"
+     ]
+    }
+   ]
+  },
+  "analyses": {
+   "VRT": {
+    "one_line_thesis": "AI 데이터센터 전력·냉각 1위권 업체로 3분기 매출 +61%, 조정 EPS +78%, 연간 가이던스 전 항목 상향까지 실적은 여전히 최상위입니다. 12/5 분석(191.54달러) 이후 주가는 12/9 FOMC 금리 인상(4.00~4.25%) 다음 날 −7.9%, 12/15 168달러 저점, 12/16 +7.7% 반등을 거쳐 176.13달러(−8%)로 내려왔고, 2027년 EPS 컨센서스는 9.91→9.93달러로 그대로입니다. 향후 12개월 기준 PER 17.7배로 기준 시나리오 기대수익이 +4%에서 +13%로 좋아졌지만, 금리 인상이라는 반대 근거는 현실화됐고 텍사스 모라토리엄(1/19 취임)은 미해소라 매수 기준가 165달러를 유지하는 '관찰·매수 보류' 종목입니다.",
+    "quality": {
+     "score": 4,
+     "moat": "UPS·배전(전력)과 정밀 공조·CDU 액체냉각(열관리)을 설계·생산·설치·서비스까지 한 회사가 묶어 제공하는 '전력+냉각 통합 인프라'가 해자의 실체입니다. NVIDIA 와의 차세대 랙 규격 공동 개발, 800V DC 전력 제품군처럼 칩 출시 전에 규격을 맞추는 능력이 Schneider·Eaton·ABB 대비 강점이고, 3분기 서비스·부품 매출 7.19억달러(+41.5%)로 설치 기반이 반복 매출로 이어집니다. 10/27 완료한 UtilityInnovation Group(UIG, 선지급 14.5억달러·2027년 EBITDA 약 13배) 인수로 마이크로그리드·계통 연계 전 단계까지 영역을 넓혔지만, 매출 대부분이 하드웨어라 가격결정력은 소프트웨어 기업보다 약합니다.",
+     "growth_durability": "3분기 매출 43.13억달러(+61%, 유기적 +55%, 인수 기여 약 6%p), 조정 영업이익률 25.2%, 영업현금흐름 7.94억달러였고 연간 가이던스를 매출 144.5~148.5억달러·조정 EPS 7.10~7.20달러·조정 FCF 26~28억달러로 올렸습니다. 4분기 가이던스는 매출 43.13~45.13억달러(유기적 +49~51%)·조정 EPS 2.22~2.28달러로 성장률이 둔화되는 구간입니다. 12/5 이후 회사의 새 실적·가이던스 공시는 없고(12/13~16 공시 없음 확인), 수주 공시 중단으로 2027년 성장 속도는 2/10 첫 연간 가이던스 전까지 외부 검증이 불가능합니다.",
+     "summary": "업계 최고 수준의 성장과 마진 개선이 이어지는 질 좋은 사업이지만, 수요가 미국 AI 데이터센터 건설 속도라는 단일 변수에 묶여 있고 수주 공시 중단으로 둔화를 미리 확인할 수단이 없어 5점은 아닙니다. 12/5 이후 사업의 질을 바꾸는 새 사실은 없습니다."
+    },
+    "financial_health": {
+     "score": 4,
+     "cash_flow": "3분기 8-K 기준 2026년 9개월 영업현금흐름 26.61억달러 − 설비투자 4.25억달러 − 소프트웨어 0.05억 = 조정 FCF 22.30억달러, 4Q25 9.10억달러를 더한 TTM FCF 31.40억달러로 TTM 매출 131.2억달러 대비 23.9%, 현재 시가총액 678.2억달러 대비 4.6%입니다. 연간 조정 FCF 가이던스 26~28억달러는 4분기 FCF 3.7~5.7억달러를 뜻해 3분기(6.52억)보다 낮을 수 있습니다. 같은 9개월 이연매출(고객 선수금)이 23.1억달러 늘어 FCF 보다 컸고 재고도 14.6억→32.9억달러로 늘어, 주문이 둔화되면 운전자본이 현금을 빨아들일 수 있습니다.",
+     "debt": "9월 말 현금 35.13억 + 단기투자 1.99억달러 vs 장기차입 29.25억달러로 약 7.9억달러 순현금이었지만, 10/27 완료된 UIG 인수 선지급 14.5억달러가 9월 말 이후 빠져나가 4분기 FCF 를 감안하면 연말 기준 순부채는 0 안팎으로 바뀐 것으로 추정됩니다(대시보드 순부채/EBITDA −0.11 은 인수 전 수치). 여기에 EBITDA 목표 연동 최대 11.5억달러의 조건부 대가(12·24개월)가 남아 있습니다. TTM EBITDA 약 30억달러 대비 부담은 작지만, 12/9 금리 인상은 고객의 데이터센터 차입 비용을 올립니다.",
+     "dilution": "자사주 매입은 없고 연간 배당을 주당 0.25→0.40달러로 올렸습니다. 발행주식은 1년간 +0.72%, 주식보상 TTM 0.06억달러로 희석은 미미합니다. 12/1 이사 Edward Monser 의 주당 200달러 15,287주(약 306만달러) 매도 이후 추가 대형 내부자 매도 보도는 찾지 못했습니다.",
+     "summary": "낮은 레버리지·미미한 주식보상으로 재무는 양호합니다. 감점 요인은 선수금·재고에 기댄 FCF 의 질과 UIG 인수로 순현금이 사라지고 조건부 대가 11.5억달러가 남은 점으로, 수요가 꺾이면 FCF 급감과 인수 부담이 겹칠 수 있습니다."
+    },
+    "valuation": {
+     "score": 3,
+     "current_view": "현재가 176.13달러는 향후 12개월(≈2027년) 컨센서스 조정 EPS 9.93달러 기준 17.7배, 2026년 조정 EPS 가이던스 중간값 7.15달러 기준 24.6배, 트레일링 GAAP 기준 32.9배입니다. 12/5(191.54달러, 19.3~19.7배) 대비 주가 −8%는 이익 추정 변화가 아니라 멀티플 하락(2027년 EPS 9.91→9.93달러, 30일 +0.23%)입니다. 52주 고점(376달러, 2026-05-14) 대비 −53%, 1년 수익률 +0.4%이며 TTM 매출 대비 5.3배입니다.",
+     "upside_scenario": "2027년 컨센서스 EPS 9.93달러(+38%)가 유지되고 텍사스 조치가 신규 승인 지연 수준으로 정리되면 21~26배로 210~260달러대(+19~48%)가 가능합니다. 애널리스트 평균 목표가는 307~320달러지만 12/4 BMO(331→279), 12/14 Citi(362→275)가 목표가를 낮췄고 Baird 는 중립·200달러를 유지 중이라 목표가는 하향 추세입니다. 정당화 조건은 2/10 가이던스에서 유기적 매출 +20% 이상·조정 EPS 9달러 이상입니다.",
+     "summary": "12개월 기준 17.7배는 +38% 이익 성장 대비 비싸지 않고, 기준 시나리오(9.5달러×21배=200달러) 상승 여지가 +14%로 12/5(+4%)보다 커졌습니다. 그러나 약세 시 −37% 하락 가능성은 그대로이고 확률가중 기대수익 약 +13%는 20% 기준에 못 미쳐 가격 매력은 3점, 165달러 이하에서 탐색 매수 가치가 생긴다는 판단을 유지합니다."
+    },
+    "catalysts": [
+     {
+      "event": "텍사스 주 의회 개회·히노호사 주지사 취임",
+      "timing": "2027-01-12(의회 개회) / 2027-01-19(취임)",
+      "impact": "부정",
+      "detail": "히노호사 당선인은 의회가 보호 법안을 만들 때까지 데이터센터 승인 중단을 공약했고, ERCOT 는 Batch Zero 관련 최종 계획 보고를 2027년 가을로 제시했습니다. 텍사스는 미국 계획 데이터센터 용량의 약 4분의 1이라 모라토리엄이 승인·착공 프로젝트까지 미치는지가 핵심이며, 12/17 PUCT 회의 결과는 확인하지 못했습니다."
+     },
+     {
+      "event": "1월 FOMC",
+      "timing": "2027-01-26~27",
+      "impact": "부정",
+      "detail": "12/9 Fed 는 12-0 만장일치로 25bp 인상(4.00~4.25%)했고 점도표 중간값은 2027년 말 4.6%, 시장은 2027년 2회 추가 인상을 반영 중입니다. 추가 인상 신호는 데이터센터 프로젝트 기준 수익률과 Vertiv 멀티플 모두에 부담입니다."
+     },
+     {
+      "event": "하이퍼스케일러 4분기 실적·2027년 설비투자 가이던스",
+      "timing": "2027년 1월 말~2월 초",
+      "impact": "불확실",
+      "detail": "Morningstar 는 대형 6개사+Oracle 의 2027년 설비투자를 약 1.2조달러(+30%)로 보지만 2026년(+87%)보다 증가율이 크게 둔화되고, 2026년은 처음으로 영업현금흐름이 설비투자를 다 감당하지 못한 해입니다. 2027년 계획이 컨센서스를 밑돌면 Vertiv 에 직접 타격입니다."
+     },
+     {
+      "event": "4분기 실적 및 2027년 첫 연간 가이던스",
+      "timing": "2027-02-10",
+      "impact": "불확실",
+      "detail": "4분기 가이던스(매출 중간값 44.13억달러, 유기적 +49~51%, 조정 EPS 2.22~2.28달러) 달성 여부와 UIG 포함 2027년 매출 성장률·마진이 가장 중요한 검증 지점입니다. 수주 공시가 없어 가이던스가 수요의 사실상 유일한 공식 신호입니다."
+     },
+     {
+      "event": "UIG 인수 통합·조건부 대가",
+      "timing": "2027년 연중(12·24개월 EBITDA 목표)",
+      "impact": "불확실",
+      "detail": "회사는 첫해 조정 EPS 증가(accretive)를 제시했고 behind-the-meter 전력 수요가 전력 병목의 대안으로 부각되면 긍정적입니다. 반면 최대 11.5억달러 조건부 대가와 통합 비용이 2027년 가이던스에 어떻게 반영되는지 확인이 필요합니다."
+     },
+     {
+      "event": "연방 에너지 인허가 간소화 법안·미중 칩 수출 완화",
+      "timing": "2027년 상반기",
+      "impact": "긍정",
+      "detail": "12/1 업종 반등(인허가 법안 기대)과 12/16 +7.7%(미중 칩 수출 완화 신호에 AI주 반등)처럼 정책 기대가 주가를 크게 움직입니다. 실제 통과·시행 시 전력 병목 완화로 착공 속도에 긍정적이지만 아직 기대 단계입니다."
+     }
+    ],
+    "bear_case": {
+     "summary": "가장 강한 약세 논리는 '실적이 정점에서 정책·금리·자금조달 사이클을 동시에 맞는다'는 것이며, 12/5 이후 그중 금리는 실제로 인상(12/9)되며 현실화됐고 텍사스 모라토리엄(1/19)과 네오클라우드 신용 경색은 해소되지 않았습니다. 12/15 Stocktwits 는 칩·네오클라우드주가 4분기 나스닥100 최악 성과군이고 민주당 중간선거 약진으로 AI·데이터센터 규제 강화 우려가 커졌다고 전했습니다. 애널리스트들도 등급은 유지하되 목표가를 연이어 낮추고 있으며(BMO·Citi), 수주 공시 중단, 선수금에 기댄 현금흐름, 두 배로 늘어난 재고, UIG 인수로 사라진 순현금은 주문이 꺾일 때 반대로 작동합니다.",
+     "key_risks": [
+      "정책 리스크: 1/19 취임하는 히노호사 주지사의 모라토리엄이 기존 승인·착공 프로젝트와 전력 연계까지 미치면 2027년 텍사스 프로젝트가 지연·이전될 수 있고, 민주당 중간선거 약진으로 다른 주·연방 규제로 번질 수 있음.",
+      "금리·자금조달: 12/9 25bp 인상에 이어 점도표가 2027년 말 4.6%를 가리켜, 네오클라우드·개발사의 차입 비용 상승으로 2027년 프로젝트 연기가 늘 수 있음.",
+      "공시 투명성: 2026년부터 수주·수주잔고 수치 공시를 중단해 둔화 신호를 늦게 알게 됨.",
+      "현금흐름의 질·인수 부담: 9개월 이연매출 +23.1억달러가 FCF 22.3억달러를 웃돌고 재고 +18.3억달러, 여기에 UIG 선지급 14.5억달러와 조건부 대가 최대 11.5억달러로 수요 둔화 시 재무 완충이 얇아짐.",
+      "변동성: 12/10 −7.9%, 12/16 +7.7% 등 지난 1년 5% 이상 움직임이 55회로, 반등 직후 매수는 추가 변동에 크게 노출됨."
+     ],
+     "thesis_breakers": [
+      "4분기 유기적 매출 성장률이 40% 미만이거나 4분기 조정 EPS 가 2.15달러 미만인 경우.",
+      "2027년 가이던스가 유기적 매출 성장 15% 미만 또는 조정 EPS 8.5달러 미만(컨센서스 9.93달러 대비 −14% 이상)으로 제시되는 경우.",
+      "이연매출(고객 선수금)이 전분기 대비 감소로 돌아서고 분기 FCF 가 같은 분기 조정 순이익의 60% 미만으로 떨어지는 경우.",
+      "텍사스 모라토리엄이 이미 승인·착공된 프로젝트까지 적용되거나 다른 주요 주·연방 차원으로 확산되는 경우.",
+      "주요 하이퍼스케일러 2곳 이상이 2027년 설비투자를 2026년 수준 이하로 제시하거나 주요 네오클라우드 고객의 채무불이행·대형 프로젝트 취소가 확인되는 경우.",
+      "조정 영업이익률이 2개 분기 연속 23% 아래로 하락하는 경우."
+     ]
+    },
+    "thesis_status": "해당없음",
+    "thesis_status_reason": "미보유 신규 후보라 기존 보유 논리가 없습니다. 편입한다면 기준점은 'AI 데이터센터 수요로 유기적 성장 30% 이상 + 조정 영업이익률 24% 이상 + FCF 전환율 90% 안팎 유지'이며, 12/5 이후 이 기준을 바꾼 회사 공시는 없습니다.",
+    "verdict": "관찰",
+    "verdict_reason": "주가 −8%(191.54→176.13달러)는 실적 변화가 아니라 금리 인상과 AI 인프라주 심리 악화에 따른 멀티플 하락이고, 2027년 EPS 컨센서스는 9.93달러로 그대로여서 12개월 기준 PER 은 19.7배→17.7배로 낮아졌습니다. 기준 시나리오 200달러까지 +14%, 약세 111달러까지 −37%, 확률가중(25·50·25) 기대수익 약 +13%로 12/5(+3.6%)보다 개선됐지만 20% 기준에는 못 미칩니다. 반대 근거 중 금리는 인상으로 현실화됐고 텍사스 모라토리엄(1/19)은 미해소이며, UIG 인수로 순현금이 사라져 가격 기준을 완화할 근거가 없습니다. 사업의 질은 그대로라 '부적합'은 아니지만 매수 기준가 165달러보다 6.7% 높아 '관찰·매수 보류'를 유지합니다.",
+    "conviction": 3,
+    "sources": [
+     {
+      "title": "Vertiv Holdings Co - Form 8-K Exhibit 99.1 (Q3 2026 실적, 2026-10-28)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm"
+     },
+     {
+      "title": "Vertiv Holdings Co - Form 8-K (UIG 인수, 2026-10-27)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067393/vrt-20261027.htm"
+     },
+     {
+      "title": "Vertiv Completes Acquisition of UtilityInnovation Group (Vertiv IR)",
+      "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Completes-Acquisition-of-UtilityInnovation-Group/default.aspx"
+     },
+     {
+      "title": "Federal Reserve press release: FOMC statement (2026-12-09)",
+      "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+     },
+     {
+      "title": "Fed's Interest Rate Decision: December 9, 2026 (Advisor Perspectives)",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026?topic=inflation"
+     },
+     {
+      "title": "What Is Behind The Move In Vertiv Stock? (Trefis, 2026-12-17)",
+      "url": "https://www.trefis.com/stock/vrt/articles/635902/what-is-behind-the-move-in-vertiv-stock-2/2026-12-17"
+     },
+     {
+      "title": "Why Vertiv Stock Is Trading Up Today (StockStory)",
+      "url": "https://stockstory.org/us/stocks/nyse/vrt/news/why-up-down/why-vertiv-stock-is-trading-up-today"
+     },
+     {
+      "title": "60% Upside for Vertiv? Citi Thinks So, and Here's How (TIKR, Citi 목표가 362→275달러)",
+      "url": "https://www.tikr.com/blog/60-upside-for-vertiv-citi-thinks-so-and-heres-how"
+     },
+     {
+      "title": "Vertiv Is Down 50% From Its May High. BMO Still Sees $279 (TIKR)",
+      "url": "https://www.tikr.com/blog/vertiv-is-down-50-from-its-may-high-bmo-still-sees-279"
+     },
+     {
+      "title": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 (Stocktwits, 2026-12-15)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nbis-crwv-sndk-intc-tumble-over-50-in-q4-retail-traders-say-ai-pullback-is-a-buying-opportunity/cN5UsKqRaGS"
+     },
+     {
+      "title": "AI Capex Growth To Slow Substantially Next Year, Morningstar Says (Stocktwits)",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-nvda-mu-in-focus-ai-capex-growth-to-slow-substantially-next-year-morningstar-says/cNdcBM2Racz"
+     },
+     {
+      "title": "Texas governor-elect Gina Hinojosa promises continued data center moratorium (DatacenterDynamics)",
+      "url": "https://datacenterdynamics.com/en/news/texas-governor-elect-gina-hinojosa-promises-continued-data-center-moratorium-further-legislation"
+     },
+     {
+      "title": "Texas agencies outline plans to balance affordability with data center growth (Community Impact)",
+      "url": "https://communityimpact.com/central-austin/texas-legislature/texas-agencies-outline-plans-to-balance-affordability-with-data-center-growth/"
+     }
+    ],
+    "alert_level": "해당없음",
+    "data_checks": [
+     {
+      "metric": "FCF 마진(TTM)",
+      "dashboard_value": "22.6% (Yahoo 요약, FCF 31.1억달러)",
+      "verified_value": "23.9% (조정 FCF 31.40억달러 = 4Q25 9.10억 + 2026년 9개월 22.30억[OCF 26.61억 − CapEx 4.25억 − SW 0.05억] / TTM 매출 131.17억달러). 차이 1.3%p 는 분모(매출) 기준 차이로 판단에 영향 없음",
+      "source": "Q3 2026 8-K Exhibit 99.1 현금흐름표·FCF 조정표 + Q4 2025 실적 자료",
+      "status": "불일치(수정)"
+     },
+     {
+      "metric": "PER 기준",
+      "dashboard_value": "pe_ntm_est 17.7 / pe_current_fy 24.5 / pe_next_fy 17.7 / trailing GAAP 32.9",
+      "verified_value": "판단 근거는 향후 12개월(≈2027년) 컨센서스 조정 EPS 9.93달러 기준 17.7배. 2026년 조정 EPS 가이던스 7.10~7.20달러(중간 7.15) 기준 24.6배로 대시보드 7.19달러와 사실상 일치",
+      "source": "Q3 2026 8-K 가이던스 표 + dossier 컨센서스",
+      "status": "일치"
+     },
+     {
+      "metric": "순부채/EBITDA",
+      "dashboard_value": "−0.11 (순현금)",
+      "verified_value": "9월 말 순현금 약 7.9억달러(현금 35.13억 + 단기투자 1.99억 − 차입 29.29억)는 일치하나, 10/27 완료된 UIG 인수 선지급 14.5억달러 반영 시 연말 순부채 0 안팎(4분기 FCF 3.7~5.7억달러 가정)으로 추정. 조건부 대가 최대 11.5억달러 별도",
+      "source": "Q3 2026 8-K 대차대조표 + UIG 인수 8-K·IR 보도자료",
+      "status": "불일치(수정)"
+     },
+     {
+      "metric": "2027년 EPS 컨센서스 변화(12/5 → 1/2)",
+      "dashboard_value": "9.93달러 (30일 +0.23%, 90일 +8.22%, 30일 상향 27·하향 1)",
+      "verified_value": "12/5 캐시 9.91달러 → 9.93달러(+0.2%). 주가 −8%는 이익 추정이 아니라 멀티플 하락(12개월 기준 19.7배→17.7배)",
+      "source": "dossier 와 12/5 분석 캐시 비교",
+      "status": "일치"
+     },
+     {
+      "metric": "최근 분기 매출 성장률(전년 대비)",
+      "dashboard_value": "61.2%",
+      "verified_value": "61% (43.13억달러, 유기적 55%), 4분기 가이던스 매출 43.13~45.13억달러·유기적 +49~51%",
+      "source": "Q3 2026 8-K Exhibit 99.1",
+      "status": "일치"
+     }
+    ],
+    "verified_metrics": {
+     "fcf_margin_pct": 23.9,
+     "fcf_yield_pct": 4.6,
+     "pe_ntm": 17.7,
+     "pe_basis_note": "향후 12개월(≈2027년) 컨센서스 조정 EPS 9.93달러 기준 17.7배 (2026년 가이던스 중간 7.15달러 기준 24.6배, 트레일링 GAAP 32.9배)"
+    },
+    "evidence": {
+     "data_verified": "검증 완료",
+     "bear_case_status": "미해소",
+     "estimate_dispersion": "2027년 EPS 추정치 저 8.73달러·평균 9.93달러·고 11.89달러로 분산 31.8%입니다. 30일 상향 27건·하향 1건이지만 30일 변화 +0.23%, 7일 0%로 상향 흐름은 멈췄고 첫 하향이 나왔습니다. 추정치가 12/9 금리 인상·텍사스 모라토리엄을 아직 반영하지 않았을 수 있어 하단(8.7달러) 쪽 이동 위험이 남아 있습니다.",
+     "reward_risk": "현재가 176.13달러 기준 기준 +14%(200달러) / 강세 +61%(283달러) vs 약세 −37%(111달러) → 기준 대비 손익비 0.37, 확률가중(25·50·25) 기대수익 약 +12.7%. 12/5(191.54달러, +3.6%)보다 개선됐으나 165달러(+20%)에는 못 미침. 약세 손실 −37% 기준 전체 자산 손실 6% 이내 비중 상한은 약 16%.",
+     "conviction_basis": "핵심 수치는 공식 8-K 로 검증 완료이고 실행력·추정치 방향은 양호하지만, 가장 강한 반대 근거 중 금리는 인상으로 현실화되고 텍사스 모라토리엄·네오클라우드 신용은 미해소이며, 수주 공시 중단으로 반증 수단이 없고 추정치 분산 32%, UIG 인수로 순현금 소멸 → 4가 아닌 3. 주가 하락은 확신도가 아니라 기대수익 개선(+4%→+13%)으로만 반영."
+    },
+    "decision_table": {
+     "action": "매수 보류",
+     "buy_below": 165,
+     "price_logic": "기준 시나리오 2027년 조정 EPS 9.5달러(컨센서스 9.93달러에서 정책·금리 지연 반영 약 −4%) × 적정 PER 21배 = 200달러, 15% 안전마진 → 170달러, 텍사스 모라토리엄·금리 불확실성으로 165달러로 내림. 12/5 이후 컨센서스는 +0.2%로 그대로이고 금리 인상 현실화·UIG 인수로 순현금 소멸 등 기준가를 올릴 근거가 없어 165달러 유지. 165달러에서 확률가중 기대수익 약 +20%, 현재가 176.13달러에서는 약 +12.7%.",
+     "scenarios": [
+      {
+       "name": "약세",
+       "eps": 7.4,
+       "pe": 15,
+       "price": 111,
+       "horizon": "12개월",
+       "assumption": "1/19 이후 텍사스 모라토리엄이 착공분까지 확산되고 추가 금리 인상·네오클라우드 신용 경색으로 고객이 2027년 프로젝트를 연기해 2027년 조정 EPS 가 컨센서스보다 25% 낮은 7.4달러에 그치고, AI 투자 사이클 후반부 인식으로 멀티플이 15배로 낮아짐."
+      },
+      {
+       "name": "기준",
+       "eps": 9.5,
+       "pe": 21,
+       "price": 200,
+       "horizon": "12개월",
+       "assumption": "텍사스 조치는 신규 승인 지연에 그치고 프로젝트가 다른 주로 일부 이전되며, 하이퍼스케일러 설비투자 +25~30%가 이어져 2027년 매출 +25~30%(UIG 포함)·조정 EPS 9.5달러를 달성하되 금리·정책 부담으로 멀티플은 21배에 머묾."
+      },
+      {
+       "name": "강세",
+       "eps": 10.9,
+       "pe": 26,
+       "price": 283,
+       "horizon": "12개월",
+       "assumption": "텍사스 규제가 완화된 형태로 정리되고 연방 인허가 간소화가 진전되며, 수주 +100% 이상과 UIG 기여가 2027년 매출 +35% 이상·조정 영업이익률 26%로 이어져 EPS 10.9달러로 컨센서스를 넘고 26배로 재평가됨."
+      }
+     ],
+     "next_checks": [
+      {
+       "metric": "히노호사 주지사 취임 후 모라토리엄 적용 범위",
+       "threshold": "신규 승인만 대상이면 영향 제한, 착공·승인 프로젝트나 전력 연계까지 포함이면 약세 확률 상향",
+       "date": "2027-01-19"
+      },
+      {
+       "metric": "1월 FOMC 결과·가이던스",
+       "threshold": "추가 인상 또는 인상 가속 신호 시 AI 인프라 멀티플 재하락 가능성 → 165달러 접근 여부 관찰",
+       "date": "2027-01-27"
+      },
+      {
+       "metric": "하이퍼스케일러 2027년 설비투자 가이던스",
+       "threshold": "합산 2027년 증가율 +25% 이상이면 기준 시나리오 유지, 2곳 이상 2026년 수준 이하면 관망 전환",
+       "date": "2027-02-05"
+      },
+      {
+       "metric": "4분기 실적·2027년 가이던스",
+       "threshold": "4분기 유기적 성장 ≥49%·조정 EPS ≥2.22달러, 2027년 유기적 성장 ≥20%·조정 EPS ≥9.0달러",
+       "date": "2027-02-10"
+      }
+     ],
+     "change_triggers": [
+      {
+       "condition": "주가 165달러 이하 AND (텍사스 조치가 신규 승인 지연에 그친다는 확인 OR 공포·탐욕 10 미만 구간). 충족 시에도 비중은 탐색 편입(16% 이하)으로 제한",
+       "new_action": "신규 매수"
+      },
+      {
+       "condition": "4분기 실적이 가이던스 상단(EPS 2.28달러) 초과 AND 2027년 매출 +30% 이상·조정 EPS 10달러 이상 가이던스 (가격 조건 없이 재심사해 buy_below 상향 검토)",
+       "new_action": "신규 매수"
+      },
+      {
+       "condition": "2027년 가이던스 유기적 성장 15% 미만 OR 조정 EPS 8.5달러 미만 (가격과 무관)",
+       "new_action": "관망"
+      },
+      {
+       "condition": "모라토리엄이 착공분까지 확대되거나 다른 주·연방으로 확산 OR 주요 하이퍼스케일러 2곳 이상 2027 설비투자 하향 OR 주요 네오클라우드 고객 부도 (가격과 무관)",
+       "new_action": "관망"
+      }
+     ]
+    }
+   }
+  },
+  "target_weights": {
+   "JBL": 10
+  },
+  "weights_reason": "JBL 10%: 보유 비중 유지. 12/23 편입·1/1 매수 기준가 재심사 후 24~72시간 안에 새 공시·가이던스 변화가 없고, 가중 기대가 344.5달러로 현재가 286.92달러 대비 약 +20%(약세 184달러 −36%·기준 357달러 +24%·강세 480달러 +67%)로 최소 기준 10%는 넘지만 확신도 3·손익비 0.51이라 비중 확대 근거는 부족하다. 약세 −36% 기준 손실 한도(8%) 비중 상한은 약 22%로 여유가 있으나, 금리 인상 지속과 AI 설비투자 사이클 위험을 감안해 늘리지 않는다. 경고 단계 해당없음(가격조건 info만). VRT 0%: 오늘 재분석 결과 관찰·확신도 3·매수 보류. 현재가 176.13달러가 매수 기준가 165달러보다 6.7% 높아 탐색 편입 가격 조건을 충족하지 못한다(가중 기대수익 약 +12.7%, 약세 −37%). MU(680.03달러, 기준가 660달러 대비 +3.0%)를 포함한 나머지 후보도 '편입 적합'·확신도 4 이상이거나 기준가 이하인 종목이 없어 신규 편입은 없다. 남는 비중은 원화 현금이다.",
+  "allocation": {
+   "equity_pct": 70,
+   "reason": "중립 스탠스 상한 80%에서 10%p 낮춘다. 연준 의사록상 거의 모든 위원이 추가 인상을 예상하고, 12/31 유가(+7%, 브렌트 90달러)와 정제동 15% 관세가 물가 상방 위험을 키웠다. 공포 단계 0이라 매수 문턱 완화도 없다. 현재 제안 비중은 JBL 10%뿐이라 실제 현금 비중에는 영향이 작고, 새 후보 편입 시 한도를 보수적으로 두려는 것이다."
+  }
+ },
+ "decisions": [
+  {
+   "ticker": "JBL",
+   "action": "유지",
+   "reason": "[2026-12-23 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] 재심사 결과 12월 18일 종가 312.96달러에서 298.60달러로의 하락(−4.6%)은 펀더멘털 변화 때문이 아닙니다. 3일간 +32% 급등 뒤의 차익실현, Baird의 밸류에이션 기반 하향(목표가 300달러), 임원 매도 공시가 겹친 결과로 판단합니다. 8-K·가이던스 수정, 고객 이탈 보도, 신용등급 변동 같은 비가격 위험은 새로 확인되지 않았습니다. 따라서 직전 분석의 보류 사유는 '가격 때문'이었고, 그 조건(303달러 이하 AND FY27 가이던스 유지)이 모두 충족되었습니다. 향후 12개월 EPS 기준 12.5배에서 기준 시나리오는 +20%, 가중 기대수익은 +15%로 직전보다 개선됐습니다. 다만 약세 하락률이 −38%로 기준 상승률보다 크므로(손익비 0.51), 전액 매수가 아니라 목표 비중의 1/3만 1차로 사고, 나머지는 2월 하이퍼스케일러 설비투자와 3월 2분기 실적을 확인한 뒤 나눠 사는 소규모 편입을 권합니다."
+  },
+  {
+   "ticker": "NVDA",
+   "action": "미편입",
+   "reason": "[2026-12-06 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [부적합] 이번 판정은 가격 때문이 아니라 비가격 위험 때문입니다. 138.81달러는 직전 기준가 144달러 아래이지만, 미리 정한 비가격 붕괴 조건(NT 10-Q 내부통제 결함 기재)이 충족됐으므로 가격 조건은 판단에 쓰지 않습니다. 기준가 도달만으로는 사지 않는다는 원칙대로, 더 싸졌다는 이유로 보유를 정당화하지도 않습니다. 결론은 비중 5% 전량 제외입니다. 12/7~12/9 사이 분할 매도는 가능하지만, 12/9 10-Q가 깨끗하게 나와도 이 결정을 되돌리지 않습니다. 재편입은 신규 후보 심사로만 하며 네 조건을 모두 충족해야 합니다(AND). ① 10-Q가 8-K 수치 그대로 제출되고 재작성이 없을 것 ② 대만 재검토 규모가 공개되고 4분기 가이던스(1,300억달러±3%)가 유지될 것 ③ 결함 시정 계획이 실행될 것(4분기 실적 또는 10-K에서 확인) ④ 그때 다시 계산한 기준가 이하일 것. 가이던스 확인과 가격 조건 가운데 하나만으로는 사지 않습니다."
+  },
+  {
+   "ticker": "NTAP",
+   "action": "미편입",
+   "reason": "[2026-12-19 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] 재분석 사유를 하나씩 보면 근거가 강해지지 않았다. 최근 분기 실적(EPS 2.84달러, 서프라이즈 +8.9%)은 이미 12월 3일 분석에 반영되어 있다. 이후 2주간 기업 고유 뉴스는 Morgan Stanley 상향 보도 외에 없었고, 주가 +18%는 대부분 12월 중순 AI 인프라 섹터 랠리에서 나왔다. FY28 EPS 추정치는 12.25달러에서 12.62달러로 3% 올랐지만, 같은 기간 TrendForce가 NAND 계약가 하락 전환을 예고해 반대 근거는 오히려 구체화됐다. 시나리오는 기준 189달러(−4%), 강세 248달러(+25%), 약세 102달러(−48%)이며, 확률가중 기대값은 약 182달러(−8%)로 마이너스다. 그래서 편입하지 않는다."
+  },
+  {
+   "ticker": "MU",
+   "action": "미편입",
+   "reason": "[2027-01-01 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] 현재 이익·현금흐름·대차대조표는 사상 최고이고 NTM PER 3.6배, TTM FCF 수익률 약 12%, 순현금이 시가총액의 15%라는 수치는 매력적입니다. 그러나 메모리 사이클에서 정점 이익에 붙은 저PER은 함정인 경우가 많고, 총마진 정체·NAND 전망 하향·가격 정점 예측·다음 연도 EPS 추정 분산 91%가 겹쳐 약세 논리가 해소되지 않았습니다. 기준 시나리오 기대수익(+22%) 대비 약세 하락(−38%)이 커 손익비가 0.6 수준이므로, 지금 신규 편입보다는 3월 24일 실적에서 3분기 가이던스·총마진·계약가 동향을 확인하거나 660달러 이하로 가격이 내려올 때 소규모 분할 접근을 검토하는 것이 합리적입니다."
+  },
+  {
+   "ticker": "FIX",
+   "action": "미편입",
+   "reason": "[2026-12-08 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] 52주 고점 대비 −45%의 원인은 회사 펀더멘털 악화가 아니라 CFO 은퇴 발표·첫 마진 희석에 대한 실적 반응(10/23 −9%)과 선거 후 텍사스 모라토리엄·AI 인프라 매도(11/4~5 −25%)이며, 공식 3분기 실적(매출 +53.7%, 백로그 178.1억달러)은 여전히 강합니다. 지난 분석 이후 새 사실은 대규모 자사주 매입(11/4~16 약 68만 주)과 TCEQ 승인 재개라는 긍정, UBS의 2028년 capex 증가율 +6% 전망이라는 부정으로 엇갈렸고, 핵심 반대 근거인 1/19 이후 텍사스 신규 승인 공백은 해소되지 않았습니다. 기준 EPS를 자사주 효과만큼 $64로 올려도 현재가 확률가중 기대수익은 약 +3%, 약세 시 −45%로 손익비가 불리하고, NVDA와의 테마 중복도 있어 지금 편입할 이유가 없습니다. 매수 기준가는 $900을 유지합니다."
+  },
+  {
+   "ticker": "APP",
+   "action": "미편입",
+   "reason": "[2026-12-19 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] +20% 상승 원인을 확인한 결과, 새 분기 실적이나 가이던스 변화는 없고 FY27 EPS 추정치도 +0.3%에 그쳤습니다. 상승은 12/8 Stifel 신규 매수(550달러)와 기술주 반등, 12/10 Wedbush 최선호주(600달러), 12/11 JPMorgan 상향(525달러), 12/16 Criteo 15억달러 현금 인수 제안과 12/18 +9.2% 급등이 겹친 멀티플 확대입니다. 반면 12/8 Culper 공매도 보고서로 전자상거래 성장의 질이라는 핵심 반대 근거가 강해졌고 회사의 구체적 반박은 없습니다. 현재가 491.71달러는 기준 가치 374달러보다 31% 높고 강세 가치 564달러와의 거리도 15%에 불과해 가중 기대수익이 약 −22%이므로 '관찰'을 유지하고, 펀더멘털 추정치가 사실상 그대로이므로 매수 기준가 318달러도 올리지 않습니다."
+  },
+  {
+   "ticker": "VRT",
+   "action": "미편입",
+   "reason": "[관찰] 주가 −8%(191.54→176.13달러)는 실적 변화가 아니라 금리 인상과 AI 인프라주 심리 악화에 따른 멀티플 하락이고, 2027년 EPS 컨센서스는 9.93달러로 그대로여서 12개월 기준 PER 은 19.7배→17.7배로 낮아졌습니다. 기준 시나리오 200달러까지 +14%, 약세 111달러까지 −37%, 확률가중(25·50·25) 기대수익 약 +13%로 12/5(+3.6%)보다 개선됐지만 20% 기준에는 못 미칩니다. 반대 근거 중 금리는 인상으로 현실화됐고 텍사스 모라토리엄(1/19)은 미해소이며, UIG 인수로 순현금이 사라져 가격 기준을 완화할 근거가 없습니다. 사업의 질은 그대로라 '부적합'은 아니지만 매수 기준가 165달러보다 6.7% 높아 '관찰·매수 보류'를 유지합니다."
+  },
+  {
+   "ticker": "CRWD",
+   "action": "미편입",
+   "reason": "[2026-12-24 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] 기업의 질(ARR +27%, 순신규 ARR +58%, 구독 총마진 82%, FCF 마진 약 30%)은 소프트웨어 최상위권이지만, 현재가 257달러는 NTM EPS 기준 159배로 기준 시나리오에서도 12개월 기대수익이 약 0%이고 약세 시 −50% 가까운 하락이 가능해 손익비가 불리합니다. 전액 주식 Zscaler 인수에 따른 약 19% 희석과 통합 불확실성이 종결 시점(FY28 하반기)까지 주가에 오버행으로 작용할 수 있어, 편입은 가격이 217달러 이하로 내려오거나 3월 2일 FY28 가이던스로 성장 지속성이 추가 확인될 때까지 보류하는 것이 합리적입니다."
+  },
+  {
+   "ticker": "NUE",
+   "action": "미편입",
+   "reason": "[2027-01-01 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관찰] 회사의 질(원가우위·수직계열화)과 재무(순부채/EBITDA 0.52배, FCF 급개선, 배당 인상)는 우수하지만, 주가가 이미 52주 고점 부근에서 FY27 고점 이익을 반영하고 있습니다. 기준 시나리오(EPS $25 × 11.5배 = $288) 기대수익은 +5%인 반면, 관세 완화·가격 하락 시 약세(EPS $17 × 11배 = $187)는 -32%로 손익비가 0.2 수준에 불과합니다. 사이클 기업은 이익 고점에서 사지 말라는 원칙에 따라 관찰로 두고, 주가가 $245 이하로 내려오거나 관세 불확실성이 해소된 채 2027년 상반기 이익 지속성이 확인될 때 재검토를 권합니다."
+  },
+  {
+   "ticker": "MSTR",
+   "action": "미편입",
+   "reason": "[2026-12-21 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관심종목] [관찰] 재분석 사유인 내년 EPS 추정치 -9.6%는 회사 실적이나 공시 변화가 아닙니다. Yahoo EPS 추이에서 2027년 추정치는 7일 전 $24.07 → 현재 $25.09로 오히려 +4.2%이고, 직전 캐시의 $27.76은 다른 시점·집계 값으로 보입니다. 8명 추정의 범위가 -$4.28~$69.86(분산 295%)이라 이 정도 변화는 의미가 없고, 애초에 이 종목은 PER로 평가하지 않습니다. 12/16 배당 선언 이후 새 8-K는 없고 BTC는 $46,640으로 직전 분석 때와 거의 같아, 재계산 조건(BTC $55,000 이상 2주, $40,000 미만, 주식 4.7억 주 초과, 1.3배 이상)도 걸리지 않습니다. 기준가 $46을 유지하며, 현재가 $59.15는 기준가보다 약 29% 높고 기준 시나리오 $55보다도 높아 '가격 때문에 매수 보류 + 비가격 조건 일부 미충족'입니다. 확신도는 1을 유지합니다."
+  },
+  {
+   "ticker": "CRCL",
+   "action": "미편입",
+   "reason": "[2027-01-01 분석 재사용 — 이후 실적 발표·큰 주가 변동·추정치 급변 없음] [관심종목] [관찰] 12/31 8-K는 예고된 CFO 퇴임과 내부 인사(최고회계책임자)의 임시 CFO 선임입니다. 회사와 이견이 없다고 명시돼 있어 논리를 흔드는 공시는 아닙니다. 다만 정규 CFO가 없는 상태로 4분기 실적과 첫 연간 가이던스를 내야 하는 점은 감점입니다. 펀더멘털 쪽에서는 금리 인상(4.00~4.25%, 2027년 추가 인상 신호)이 긍정적이지만, USDC가 679억달러로 회복하지 못했고 Variational 제휴로 최대 2억달러 신주 희석과 현금 1억달러 비영업 투자가 생겼습니다. 이를 반영한 기준 시나리오는 2027년 EPS 0.68달러 × 60배 = 41달러로 현재가보다 약 7% 낮습니다. 약세 28·강세 85달러를 가중한 기대수익은 약 +11%이고 약세 하락폭은 −36%라 손익비가 매수 쪽에 있지 않습니다. GENIUS법 시행과 고금리라는 옵션은 살아 있어 부적합으로 내리지는 않고, 관찰·매수 보류를 유지하며 매수 기준가는 35달러로 둡니다."
+  }
+ ],
+ "weights": {
+  "JBL": 10
+ },
+ "allocation": {
+  "stance": "중립",
+  "equity_pct": 70,
+  "stock_pct": 10,
+  "core_etf": null,
+  "core_pct": 0,
+  "cash_pct": 90,
+  "reason": "스탠스 '중립' 주식 합계 상한 80% → Agent 조정 70%: 중립 스탠스 상한 80%에서 10%p 낮춘다. 연준 의사록상 거의 모든 위원이 추가 인상을 예상하고, 12/31 유가(+7%, 브렌트 90달러)와 정제동 15% 관세가 물가 상방 위험을 키웠다. 공포 단계 0이라 매수 문턱 완화도 없다. 현재 제안 비중은 JBL 10%뿐이라 실제 현금 비중에는 영향이 작고, 새 후보 편입 시 한도를 보수적으로 두려는 것이다.",
+  "notes": [],
+  "per_stock": {
+   "JBL": {
+    "new": false,
+    "proposed": 10,
+    "expected_return_pct": 20.1,
+    "downside_pct": -35.9,
+    "risk_cap": 20,
+    "final": 10,
+    "portfolio_impact_pct": -3.6
+   }
+  },
+  "expected_return_pct": 4.3,
+  "staged": {},
+  "fear_base": null,
+  "fear_hold_until": "2027-02-21",
+  "fear": {
+   "tier": 0,
+   "level": null,
+   "name": null,
+   "score": 40.7,
+   "low": 40.7,
+   "crossed": null,
+   "note": "공포·탐욕 최근 5일 최저 41 — 매수 가중 없음 (10 미만부터 적용)"
+  },
+  "rules": {
+   "max_holdings": 5,
+   "max_position_loss_pct": 8,
+   "max_single_weight": 30,
+   "max_theme_pct": 50,
+   "min_expected_return_pct": 10,
+   "conviction_weight": {
+    "3": 10,
+    "4": 20,
+    "5": 30
+   }
+  },
+  "agent_reason": "JBL 10%: 보유 비중 유지. 12/23 편입·1/1 매수 기준가 재심사 후 24~72시간 안에 새 공시·가이던스 변화가 없고, 가중 기대가 344.5달러로 현재가 286.92달러 대비 약 +20%(약세 184달러 −36%·기준 357달러 +24%·강세 480달러 +67%)로 최소 기준 10%는 넘지만 확신도 3·손익비 0.51이라 비중 확대 근거는 부족하다. 약세 −36% 기준 손실 한도(8%) 비중 상한은 약 22%로 여유가 있으나, 금리 인상 지속과 AI 설비투자 사이클 위험을 감안해 늘리지 않는다. 경고 단계 해당없음(가격조건 info만). VRT 0%: 오늘 재분석 결과 관찰·확신도 3·매수 보류. 현재가 176.13달러가 매수 기준가 165달러보다 6.7% 높아 탐색 편입 가격 조건을 충족하지 못한다(가중 기대수익 약 +12.7%, 약세 −37%). MU(680.03달러, 기준가 660달러 대비 +3.0%)를 포함한 나머지 후보도 '편입 적합'·확신도 4 이상이거나 기준가 이하인 종목이 없어 신규 편입은 없다. 남는 비중은 원화 현금이다."
+ }
+}
